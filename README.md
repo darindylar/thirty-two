@@ -33,6 +33,15 @@ Each module gives 50 new cards a day, key cards first. The student can pick anot
 - Notes, Cards and Questions each have a search box. The searching is `searchItems` in `js/notes.js`, and the box is `finder` in `js/views/ui.js`.
 - Progress has two pages: Overview (`js/views/progress.js`) and My log (`js/views/log.js`), where the student writes down study time, marks, practicals and things to do. The log is saved with their own cards, in `data/mine`.
 
+## The timer, games, brain dump and their own questions
+
+- Focus timer: `js/views/timer.js` (what it looks like) and `js/focus.js` (its sums). It floats on every page. The hourglass at the top opens it, and brings it back when it's hidden. The time runs on the device, and each device adds one line a day to My log, `focus-<day>-<device>`.
+- Games: `js/games.js` makes "Put it in order", "Fill in the table" and "Matching pairs" out of the notes' own steps and tables, so there's nothing extra to write. A steps list needs clear steps in a fixed order. A few lists that aren't in one are named in `NO_ORDER`. The pages are in `js/views/play.js`.
+- Brain dump: `js/views/dump.js`. They write what they remember, then tick it off against the lecture's key points and headings. The latest one for each lecture is kept.
+- Questions they write or delete: `js/views/own.js`. Both are kept in their account in `data/mine`, and `tailor` in `js/logic.js` adds them or leaves them out everywhere. Mocks only use the site's own questions.
+
+Each table in the notes needs its own part. Two tables in a row without a heading between them become one, which spoils the notes and the games.
+
 ## Opening a new semester or year
 
 1. Make the folder, for example `content/year1/semester2/`, with one file per module. Copy an existing one to start. `colour` can be blue, green, yellow, orange, teal or red.
@@ -45,6 +54,7 @@ Any number of topics works. Old years stay open and keep their progress.
 ## Saving and syncing
 
 - Nothing opens until someone signs in, and everything saves to their account. A change is held on the device only until the account confirms it. Once signed in, the site also works offline.
+- Each day's totals are added up in the account, so work on two devices at once all counts.
 - `js/cloud.js` lists what is saved where. Progress is split up by lecture, so nothing gets too big.
 - `js/firebase-config.js`: which Firebase project to use. These values are public by design.
 - `firestore.rules`: only the owner of each account can read or change its data. After changing it, run `npx firebase-tools deploy --only firestore`.
@@ -59,7 +69,10 @@ The site is on GitHub Pages. Commit and push to `main`, and the live site update
 - The browser tests need the site on port 4173 (`node tools/serve.mjs 4173`) and the local test database (`npx firebase-tools emulators:start --only auth,firestore --project demo-thirty-two`). They make practice accounts there and never touch the real project.
   - `node tests/pages.mjs <folder>`: layouts, with screenshots.
   - `node tests/flows.mjs <folder>`: every feature. It also saves `one.apkg` and `two.apkg`.
+  - `node tests/practise.mjs`: the timer, the games, the brain dump, and deleting and writing questions.
+  - `node tests/games.mjs`: plays every game with every lecture to the end.
   - `node tests/sync.mjs`: signing in, two devices, offline and privacy rules.
+  - Run `pages` and `games` one after the other. Together they can be too much for the test database.
 - `node tests/update.mjs`: an update reaches a browser that still holds the old version. It needs neither the site nor the test database running.
 - `python tests/anki-import.py one.apkg two.apkg` with `EXTRA=1` set: opens the decks with Anki's own code (needs `pip install anki`).
 

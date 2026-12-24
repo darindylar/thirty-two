@@ -88,13 +88,13 @@ export function logPage(course) {
   const out = h('div', { class: 'logged' });
   const remove = (x) => {
     if (editing?.id === x.id) close();
-    const { id, ...item } = x;
-    write(id, { del: true, what: '', note: '' });
-    put(said, 'Deleted ', h('button', { class: 'text-button', type: 'button', onclick: () => { write(id, { ...item, del: false }); said.textContent = 'It\'s back'; } }, 'Undo'));
+    const old = (x.ids || [x.id]).map((id) => [id, getState().log[id]]);
+    for (const [id] of old) write(id, { del: true, what: '', note: '' });
+    put(said, 'Deleted ', h('button', { class: 'text-button', type: 'button', onclick: () => { for (const [id, item] of old) write(id, { ...item, del: false }); said.textContent = 'It\'s back'; } }, 'Undo'));
   };
   const finish = (x, done) => { const { id, ...item } = x; write(id, { ...item, done }); out.querySelector('.tick-button')?.focus({ preventScroll: true }); };
   const actions = (x) => h('div', { class: 'small-actions' },
-    x.done ? h('button', { class: 'text-button', 'aria-label': `Put ${x.what} back on your list`, onclick: () => finish(x, '') }, 'Not done yet') : h('button', { class: 'text-button', 'aria-label': `Edit ${x.what}`, onclick: () => edit(x) }, 'Edit'),
+    x.done ? h('button', { class: 'text-button', 'aria-label': `Put ${x.what} back on your list`, onclick: () => finish(x, '') }, 'Not done yet') : !x.ids && h('button', { class: 'text-button', 'aria-label': `Edit ${x.what}`, onclick: () => edit(x) }, 'Edit'),
     h('button', { class: 'text-button', 'aria-label': `Delete ${x.what}`, onclick: () => remove(x) }, 'Delete'));
   const facts = (x) => [
     x.kind === 'study' ? L.lasted(x.mins) : x.kind === 'mark' ? `${x.got} out of ${x.of}` : x.kind === 'practical' ? 'Practical' : 'Done',
@@ -102,7 +102,7 @@ export function logPage(course) {
 
   function draw() {
     const { log } = getState(), now = Date.now();
-    const todo = L.toDo(log), past = L.logged(log).filter((x) => x.kind !== 'todo' || x.done), mark = L.averageMark(log);
+    const todo = L.toDo(log), past = L.joinFocus(L.logged(log)).filter((x) => x.kind !== 'todo' || x.done), mark = L.averageMark(log);
     const all = L.minutes(L.logged(log, 'study'));
     put(out,
       (todo.length > 0 || past.length > 0) && h('ul', { class: 'numbers' },
@@ -119,6 +119,6 @@ export function logPage(course) {
   close();
   draw();
   return { title: 'My log', onData: draw, el: h('div', { class: 'narrow progress' }, progressTabs('log'),
-    pageHead('My log', 'A place for what you do away from this site.'), form,
+    pageHead('My log', 'What you do away from this site goes here. The focus timer adds its time by itself.'), form,
     tip('log', 'Study time you add here counts in your week on the Progress page. Your marks and to-do list stay here too, on all your devices.'), out) };
 }

@@ -1,5 +1,6 @@
 // Sign-in and syncing, using Firebase. Loaded only when firebase-config.js is filled in.
 import { firebaseConfig } from './firebase-config.js';
+import { timerKey } from './focus.js';
 import { forgetLook } from './look.js';
 import { attachCloud, detachCloud } from './store.js';
 
@@ -41,19 +42,21 @@ export async function startCloud() {
 // Every change sends its whole document to each device, and one document can hold 1 MB at most,
 // so saved data is split up under users/{uid}:
 //   data/progress    settings, how sure they feel, lectures read and days
-//   data/mine        cards they wrote, and their log
-//   learn/{lecture}  answers and card timings for one lecture ("my" for their own cards)
+//   data/mine        cards and questions they wrote, questions they deleted, brain dumps, and their log
+//   learn/{lecture}  answers, games and card timings for one lecture ("my" for their own cards and questions)
 //   notes/{section}  one changed part of the notes
 //   mocks/{mock}     one mock
 const PROGRESS = ['settings', 'conf', 'days'], MINE = ['mine', 'log'];
-const lectureOf = (id) => (id.startsWith('my-') ? 'my' : id.replace(/-q?\d+$/, ''));
+const lectureOf = (id) => (id.startsWith('my-') ? 'my' : id.includes('--') ? id.split('--')[0] : id.replace(/-q?\d+$/, '')); // Games have ids like enamel--steps-how-it-forms.
 
 function connect(uid) {
   const { fs, db } = api;
   const at = (...path) => fs.doc(db, 'users', uid, ...path);
   const filled = (change, parts) => Object.fromEntries(parts.filter((p) => Object.keys(change[p] || {}).length).map((p) => [p, change[p]]));
   return {
-    async write(change) {
+    // "days" holds what to add to each day's totals. Everything else is written as it is.
+    async write({ days = {}, ...rest }) {
+      const change = { ...rest, days: Object.fromEntries(Object.entries(days).map(([key, day]) => [key, Object.fromEntries(Object.entries(day).map(([k, by]) => [k, fs.increment(by)]))])) };
       // Writing an empty group would wipe that group in the account, so only filled ones are sent.
       const sets = [];
       for (const [name, parts] of [['progress', PROGRESS], ['mine', MINE]]) {
@@ -105,6 +108,7 @@ export async function signOutHere() {
   await Promise.race([fs.waitForPendingWrites(db), timeout]);
   history.replaceState(null, '', '#/');
   leaving = true;
+  try { localStorage.removeItem(timerKey(a.currentUser.uid)); for (const key of Object.keys(sessionStorage)) if (key.startsWith('thirty-two:')) sessionStorage.removeItem(key); } catch { /* Nothing was stored. */ }
   forgetLook();
   await auth.signOut(a);
   await fs.terminate(db);

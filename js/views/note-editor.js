@@ -1,6 +1,6 @@
 // Editing notes right where they are. Every line can be tapped and typed in.
 import { h } from '../dom.js';
-import { rich } from './ui.js';
+import { bare, rich } from './ui.js';
 
 const line = (tag, text, hint, { cls = '', plain = false } = {}) => h(tag, { class: `line ${cls}`, contenteditable: 'true', role: 'textbox', 'aria-label': hint, 'data-hint': hint, 'data-plain': plain }, text ? rich(text) : null);
 
@@ -50,7 +50,7 @@ export function noteEditor(section, { onChange, onDone, onRemove }) {
     }
     if (p.table) {
       const { head, rows } = p.table;
-      const row = (cells) => h('tr', {}, cells.map((x, i) => h(i ? 'td' : 'th', { 'data-label': i ? head[i] : undefined }, line('span', x, head[i] || 'Write here'))));
+      const row = (cells) => h('tr', {}, cells.map((x, i) => h(i ? 'td' : 'th', { 'data-label': i ? bare(head[i]) : undefined }, line('span', x, head[i] || 'Write here'))));
       const body = h('tbody', {}, rows.map(row));
       box.append(h('div', { class: `table-box${head.length > 2 ? ' wide' : ''}`, 'data-lists': p.table.lists ? '' : undefined }, h('table', {}, h('thead', {}, h('tr', {}, head.map((x) => h('th', {}, line('span', x, 'Column', { plain: true }))))), body)),
         adder('Add a row', () => { const tr = row(head.map(() => '')); body.append(tr); return [tr, tr.querySelector('.line')]; }));

@@ -44,7 +44,7 @@ function startHere(state, next) {
   const steps = [
     ['Read a lecture', 'The notes for every lecture are in Notes.', `#/notes/${lecture.id}`, Object.values(state.conf).some((x) => x.read)],
     ['Learn its cards', 'Flip a card, then say how well you knew it.', `#/cards/study/lecture/${lecture.id}`, any(state.c)],
-    ['Take its quiz', 'You see why each answer is right.', `#/quiz/lecture/${lecture.id}`, any(state.q)],
+    ['Take its quiz', 'You see why each answer is right.', `#/quiz/lecture/${lecture.id}`, Object.keys(state.q).some((q) => !q.includes('--'))],
     ['Brush once a day', 'A quick mix of old and new, so it sticks.', '#/brush', Object.values(state.days).some((d) => d.b)],
   ];
   if (steps.every(([, , , done]) => done)) return null;

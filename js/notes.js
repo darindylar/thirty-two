@@ -24,8 +24,8 @@ export function tidy({ name, parts } = {}) {
   }).filter((p) => Object.keys(p).length) };
 }
 
-// A short stand-in for some text, to notice when the site's own notes have changed.
-function mark(text) {
+// A short stand-in for some text, to notice when it has changed.
+export function mark(text) {
   let n = 5381;
   for (let i = 0; i < text.length; i++) n = ((n * 33) ^ text.charCodeAt(i)) >>> 0;
   return n.toString(36);

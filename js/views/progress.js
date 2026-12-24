@@ -16,7 +16,7 @@ const until = (days) => (days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : `${day
 // This week next to last week.
 function weeks(state, now) {
   const a = L.weekTotals(state, now), b = L.weekTotals(state, now, 1);
-  const rows = [['Days revised', 'days'], ['Cards', 'c'], ['Questions', 'q'], ['New cards met', 'n'], ['Study time logged', 'mins', (x) => (x ? L.lasted(x) : 0)]];
+  const rows = [['Days revised', 'days'], ['Cards', 'c'], ['Questions', 'q'], ['Games', 'g'], ['New cards met', 'n'], ['Study time logged', 'mins', (x) => (x ? L.lasted(x) : 0)]];
   return h('table', { class: 'weeks' }, h('thead', {}, h('tr', {}, h('td', {}), h('th', { scope: 'col' }, 'This week'), h('th', { scope: 'col' }, 'Last week'))),
     h('tbody', {}, rows.map(([name, key, text = tally]) => h('tr', {}, h('th', { scope: 'row' }, name), h('td', {}, text(a[key])), h('td', {}, text(b[key]))))));
 }
@@ -79,7 +79,7 @@ const overview = (course) => livePage('Progress', 'narrow progress', () => {
         href: `#/mocks/${m.id}`, 'aria-label': `Mock ${m.n}, ${shortDate(m.finished)}: ${m.score} out of ${m.items.length}`, 'data-tip': `${shortDate(m.finished)}: ${m.score} out of ${m.items.length}` },
         h('span', { class: 'column-space' }, h('strong', { class: 'column-value' }, `${percent(m)}%`), h('span', { class: `column${percent(m) === best ? ' best' : ''}`, style: `height:${Math.max(2, percent(m) * 0.8)}%` })),
         h('span', {}, `Mock ${m.n}`))))) : h('p', { class: 'hint' }, link('#/mocks', 'Take a mock'), ' and your score will show here.')),
-    h('section', {}, h('h2', {}, 'Days you revised'), h('p', { class: 'hint' }, `The last ${WEEKS} weeks. Darker means more cards and questions.`),
+    h('section', {}, h('h2', {}, 'Days you revised'), h('p', { class: 'hint' }, `The last ${WEEKS} weeks. Darker means you did more.`),
       h('ol', { class: 'days' }, days.map((d) => {
         const date = new Date(`${d.key}T12:00`).getTime();
         const text = `${shortDate(date)}: ${d.done ? `${plural(d.done, 'answer')}` : 'none'}`;

@@ -1,6 +1,6 @@
 // Holds the signed-in person's progress, and syncs it through cloud.js.
 // This device only holds changes until the account confirms them, in case the page closes first.
-import { emptyState, lateChanges, mergeStates, same } from './logic.js';
+import { dayChanges, emptyState, lateChanges, mergeStates, same } from './logic.js';
 
 const listeners = new Set();
 let state = emptyState();
@@ -40,10 +40,11 @@ function apply(to, change) {
 // Saves some changes, for example save({ conf: { cells: { v: 2, at } } }).
 export function save(change) {
   if (!cloud) return;
+  const days = dayChanges(state.days, change.days);
   state = apply(state, change);
   unsent.push(change);
   holdUnsent();
-  cloud.write(change).catch((e) => setStatus({ error: explain(e) })).finally(() => { unsent = unsent.filter((x) => x !== change); holdUnsent(); setStatus({}); });
+  cloud.write({ ...change, days }).catch((e) => setStatus({ error: explain(e) })).finally(() => { unsent = unsent.filter((x) => x !== change); holdUnsent(); setStatus({}); });
   listeners.forEach((fn) => fn('data'));
 }
 

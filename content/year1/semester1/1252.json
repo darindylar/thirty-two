@@ -13057,11 +13057,19 @@
          [
           "Host defences, hormones, antimicrobial agents, diet, outside species",
           "Negative feedback, and microbes helping or opposing each other"
-         ],
-         [
-          "Immune causes of oral dysbiosis",
-          "Other causes"
-         ],
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Causes of dysbiosis",
+       "table": {
+        "head": [
+         "Immune causes of oral dysbiosis",
+         "Other causes"
+        ],
+        "rows": [
          [
           "**sIgA deficiency**",
           "**Xerostomia** (dry mouth)"
@@ -13361,11 +13369,18 @@
          [
           "**In vitro**: organ cultures",
           "Specialised tissues"
-         ],
-         [
-          "Detect by",
-          "What you see"
-         ],
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Detecting viruses",
+       "table": {
+        "head": [
+         "Detect by",
+         "What you see"
+        ],
+        "rows": [
          [
           "**Cytopathic effect**",
           "Cell rounding, syncytia, inclusion bodies"
@@ -13521,12 +13536,19 @@
           "**Fermentation**",
           "An organic molecule from the pathway",
           "About **2 ATP**"
-         ],
-         [
-          "Anaerobic respiration",
-          "Acceptor",
-          "Product"
-         ],
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Kinds of anaerobic respiration",
+       "table": {
+        "head": [
+         "Kind",
+         "Acceptor",
+         "Product"
+        ],
+        "rows": [
          [
           "**Denitrification**",
           "Nitrate (NO₃⁻)",
@@ -13836,11 +13858,18 @@
          [
           "**High**",
           "Some anaerobes, such as **P. gingivalis**. Linked with periodontal disease"
-         ],
-         [
-          "Food in plaque",
-          "Effect on pH"
-         ],
+         ]
+        ]
+       }
+      },
+      {
+       "title": "What food does to plaque pH",
+       "table": {
+        "head": [
+         "Food in plaque",
+         "Effect on pH"
+        ],
+        "rows": [
          [
           "**Mucin** (from saliva)",
           "Slow acid, small fall"
@@ -35348,11 +35377,18 @@
          [
           "**Third order**",
           "**Gustatory cortex**"
-         ],
-         [
-          "Area",
-          "Nerve"
-         ],
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Which nerve carries taste",
+       "table": {
+        "head": [
+         "Area",
+         "Nerve"
+        ],
+        "rows": [
          [
           "**Fungiform papillae**",
           "CN VII"

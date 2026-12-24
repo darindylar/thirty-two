@@ -3,7 +3,7 @@ import { mkdirSync } from 'node:fs';
 import { launch, open, go, check, assert, change, inside } from './lib.mjs';
 const out = process.argv[2]; mkdirSync(out, { recursive: true });
 const sizes = { phone: { width: 375, height: 812, }, small: { width: 320, height: 640 }, tablet: { width: 820, height: 1180 }, laptop: { width: 1366, height: 768 } };
-const routes = { home: '#/', brush: '#/brush', topic: '#/topic/mouth-neck', topic2: '#/topic/staying-safe', questions: '#/questions', quiz: '#/quiz/topic/mouth-neck', label: '#/quiz/label', teeth: '#/quiz/teeth', notes: '#/notes', reading: '#/notes/an-trigem', reading2: '#/notes/perio', reading3: '#/notes/blood', cards: '#/cards', study: '#/cards/study/all', mine: '#/cards/mine', export: '#/cards/export', mocks: '#/mocks', paper: '#/mocks/2', review: '#/mocks/1', log: '#/progress/log', progress: '#/progress', settings: '#/settings', missing: '#/nope' };
+const routes = { home: '#/', brush: '#/brush', topic: '#/topic/mouth-neck', topic2: '#/topic/staying-safe', questions: '#/questions', quiz: '#/quiz/topic/mouth-neck', label: '#/quiz/label', teeth: '#/quiz/teeth', notes: '#/notes', reading: '#/notes/an-trigem', reading2: '#/notes/perio', reading3: '#/notes/blood', cards: '#/cards', study: '#/cards/study/all', mine: '#/cards/mine', export: '#/cards/export', mocks: '#/mocks', paper: '#/mocks/2', review: '#/mocks/1', own: '#/questions/mine', 'game-start': '#/play/steps', steps: '#/play/steps/enamel', table: '#/play/table/oral-2', lists: '#/play/table/perio', pairs: '#/play/pairs/an-trigem', dump: '#/play/dump/blood', 'dump-check': '#/play/dump/perio', log: '#/progress/log', progress: '#/progress', settings: '#/settings', missing: '#/nope' };
 import { seed } from './seed.mjs';
 const browser = await launch();
 // The things that go wrong on some screens: too wide, tab names or tables cut off, buttons too small to tap.
@@ -15,7 +15,7 @@ const faults = (page) => page.evaluate(() => {
   const bar = document.querySelector('.bar'); if (bar.scrollWidth > bar.clientWidth) bad.push('the top bar overflows');
   const cut = [...document.querySelectorAll('.table-box')].filter((b) => b.scrollWidth > b.clientWidth).length;
   if (cut) bad.push(`${cut} tables cut off`);
-  const tiny = [...document.querySelectorAll('main button, main .button, main select, .place-row a, .tabs a, .gear, main summary, .look label:has(input[type=radio]), .segments label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
+  const tiny = [...document.querySelectorAll('main button, main .button, main .chip, main select, .focus button, .place-row a, .tabs a, .gear, main summary, .look label:has(input[type=radio]), .segments label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
   if (tiny.length) bad.push(`small buttons: ${tiny}`);
   return bad;
 });
@@ -79,7 +79,7 @@ await Promise.all([...sweep, ...themes, ...[...Object.entries(sizes).map(([n, v]
     await go(page, hash);
     bad.push(...(await faults(page)).map((x) => `${r}: ${x}`));
     if (['notes', 'reading', 'progress'].includes(r)) await page.waitForTimeout(500); // Let the movement finish for the picture.
-    if (name !== 'small') await page.screenshot({ path: `${out}/${name}-${r}.png`, fullPage: ['home', 'topic', 'reading', 'questions', 'notes', 'mocks', 'cards', 'settings', 'progress'].includes(r) });
+    if (name !== 'small') await page.screenshot({ path: `${out}/${name}-${r}.png`, fullPage: ['home', 'topic', 'reading', 'questions', 'notes', 'mocks', 'cards', 'settings', 'progress', 'own', 'table', 'lists', 'dump-check'].includes(r) });
     if (r === 'quiz') { await page.click('.option'); await page.screenshot({ path: `${out}/${name}-quiz-answered.png` }); }
     if (r === 'study') { await page.click('text=Show answer'); await page.screenshot({ path: `${out}/${name}-study-open.png` }); }
     if (r === 'settings') await page.locator('.look:has(.look-stage)').screenshot({ path: `${out}/${name}-look.png` });

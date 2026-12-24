@@ -21,6 +21,36 @@ test('sorting by lecture finds every page, card and question, under the uni\'s o
     for (const part of ['cards', 'questions']) for (const x of m.series.flatMap((one) => [one, ...one.lectures])) assert.equal(new Set(x[part].map((c) => c.id)).size, x[part].length, `${x.title} asks each of its ${part} once`);
   }
 });
+test('questions they delete or write change every list at once, and can be undone', () => {
+  const lecture = named('an-chest'), topic = L.allTopics(modules).find((x) => x.topic.lectures.includes(lecture)).topic, two = L.allSeries(modules).find((x) => x.id === 'anatomy').lectures[1];
+  const before = [lecture, topic, two].map((x) => x.questions.length), first = lecture.questions[0];
+  const own = { kind: 'q', l: 'an-chest', q: 'Mine?', a: 'Yes', x: ['No'], why: '', del: false, at: 2 }, gone = (del) => ({ [`gone-${first.id}`]: { kind: 'gone', del, at: 1 } });
+  L.tailor(modules, gone(false));
+  assert.deepEqual([lecture, topic, two].map((x) => x.questions.length), before.map((n) => n - 1)); assert.ok(!L.allQuestions(modules).includes(first));
+  assert.deepEqual(L.deleted(modules, gone(false)), [first]);
+  L.tailor(modules, { ...gone(true), 'my-q1': own, 'my-q2': { ...own, del: true }, 'my-1': { f: 'a', b: 'b', place: '1-1', at: 1 } });
+  assert.deepEqual([lecture, topic, two].map((x) => x.questions.length), before.map((n) => n + 1)); assert.deepEqual(L.deleted(modules, gone(true)), []);
+  assert.deepEqual(lecture.questions.at(-1), { id: 'my-q1', l: 'an-chest', q: 'Mine?', a: 'Yes', x: ['No'], why: '', mine: true });
+  assert.ok(!L.buildMock(modules, L.emptyState(), 5000, 60, now).items.some((x) => x.id === 'my-q1'), 'a mock only uses the site\'s own');
+  L.tailor(modules, {}); assert.deepEqual([lecture, topic, two].map((x) => x.questions.length), before); assert.equal(lecture.questions[0], first);
+});
+test('questions they deleted can be found again, their own too', () => {
+  const own = { kind: 'q', l: 'an-chest', q: 'Mine?', a: 'Yes', x: ['No'], why: '', del: true, at: 5 }, id = modules[0].topics[0].given[0].id;
+  assert.deepEqual(L.deleted(modules, { 'my-q1': own, 'my-q2': { ...own, l: 'not-there' }, 'my-q3': { ...own, del: false }, [`gone-${id}`]: { kind: 'gone', del: false, at: 9 } }).map((x) => x.id), [id, 'my-q1']);
+  assert.deepEqual(L.written({ 'my-q1': own, 'my-q3': { ...own, del: false } }).map((x) => x.id), ['my-q3']);
+});
+test('only what changed is added to a day\'s totals', () => {
+  assert.deepEqual(L.dayChanges({ a: { c: 2, q: 5 } }, { a: { c: 3, q: 5 }, b: { g: 1 } }), { a: { c: 1 }, b: { g: 1 } });
+  assert.deepEqual(L.dayChanges({ a: { c: 2 } }, { a: { c: 1 } }), { a: { c: -1 } }); assert.deepEqual(L.dayChanges({ a: { c: 2 } }, { a: { c: 2 } }), {}); assert.deepEqual(L.dayChanges({}, undefined), {});
+});
+test('the focus timer reads as one line a day, whatever device it ran on', () => {
+  const x = (id, day, mins) => ({ id, day, mins }), rows = L.joinFocus([x('focus-1-a', '1', 25), x('log-1', '1', 10), x('focus-1-b', '1', 15), x('focus-0-a', '0', 5)]);
+  assert.deepEqual(rows.map((r) => [r.id, r.mins, r.ids]), [['focus-1-a', 40, ['focus-1-a', 'focus-1-b']], ['log-1', 10, undefined], ['focus-0-a', 5, ['focus-0-a']]]);
+});
+test('a game counts as revising for the day', () => {
+  const days = { '2027-01-10': { g: 1 }, '2027-01-09': { q: 2 }, '2027-01-08': { n: 3 } };
+  assert.equal(L.streak(days, now), 2); assert.equal(L.weekTotals({ days, log: {} }, now).g, 1);
+});
 test('a topic is learned when its questions are right and its cards are remembered', () => {
   const t = modules[0].topics[0], state = L.emptyState();
   assert.equal(L.level(t, state), 0); assert.equal(L.started(t, state), false);
@@ -104,7 +134,7 @@ test('the next exam comes first, and a date saved the old way still counts', () 
 test('weeks, best run and card stages are counted right', () => { // now is Sunday 10 January 2027
   const state = L.emptyState(); state.days = { '2026-12-31': { c: 1 }, '2027-01-01': { q: 1 }, '2027-01-03': { c: 5, n: 2 }, '2027-01-04': { c: 7, n: 3 }, '2027-01-10': { q: 4 } };
   state.log = { a: { kind: 'study', day: '2027-01-10', mins: 50, at: 1 }, b: { kind: 'study', day: '2027-01-03', mins: 20, at: 1 }, c: { del: true, kind: 'study', day: '2027-01-10', mins: 99, at: 1 } };
-  assert.deepEqual(L.weekTotals(state, now), { days: 2, c: 7, q: 4, n: 3, mins: 50 }); assert.deepEqual(L.weekTotals(state, now, 1), { days: 3, c: 6, q: 1, n: 2, mins: 20 });
+  assert.deepEqual(L.weekTotals(state, now), { days: 2, c: 7, q: 4, g: 0, n: 3, mins: 50 }); assert.deepEqual(L.weekTotals(state, now, 1), { days: 3, c: 6, q: 1, g: 0, n: 2, mins: 20 });
   assert.equal(L.bestStreak(state.days), 2); assert.equal(L.daysRevised(state.days), 5); assert.equal(L.bestStreak({}), 0);
   const cards = ['a', 'b', 'c', 'd'].map((id) => ({ id })), today = Math.floor(Date.UTC(2027, 0, 10) / 864e5); state.c = { a: { s: 'review', ivl: 30, due: today + 2 }, b: { s: 'review', ivl: 3, due: today - 9 }, c: { s: 'learning', due: now } };
   assert.deepEqual(L.cardStages(cards, state), { unmet: 1, learning: 1, kept: 1, well: 1 }); assert.deepEqual(L.comingBack(cards, state, now), [2, 0, 1, 0, 0, 0, 0]);

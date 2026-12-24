@@ -10,6 +10,7 @@ export const keyFirst = (cards) => [...cards].sort((a, b) => (b.k || 0) - (a.k |
 // "series" are the uni's own lectures, such as Anatomy 1 to 6. One can be split over several lectures of notes, its "pages".
 export function prepare(module) {
   for (const topic of module.topics) {
+    topic.given ??= topic.questions; // Every question that came with the site. "questions" leaves out the ones they deleted and adds their own.
     topic.cards = keyFirst(topic.cards);
     for (const card of topic.cards) card.m = module.code;
     for (const lecture of topic.lectures) {
@@ -29,6 +30,25 @@ export function prepare(module) {
   }
   return module;
 }
+
+// Leaves out the questions they deleted and adds the ones they wrote, everywhere at once: topics, lectures and series.
+export function tailor(modules, mine) {
+  const own = written(mine);
+  for (const { topic } of allTopics(modules)) {
+    const lectures = new Set(topic.lectures.map((l) => l.id));
+    topic.questions = [...topic.given.filter((q) => !isGone(q, mine)), ...own.filter((q) => lectures.has(q.l))];
+    for (const lecture of topic.lectures) lecture.questions = topic.questions.filter((q) => q.l === lecture.id);
+  }
+  for (const x of allSeries(modules).flatMap((one) => [one, ...one.lectures])) x.questions = x.pages.flatMap((p) => p.questions);
+}
+const isGone = (q, mine) => mine[`gone-${q.id}`]?.del === false;
+// Their own questions, or the ones of them they've deleted.
+export const written = (mine, gone = false) => Object.entries(mine).filter(([, x]) => x.kind === 'q' && Boolean(x.del) === gone).sort(([a], [b]) => (a < b ? -1 : 1)).map(([id, x]) => ({ id, l: x.l, q: x.q, a: x.a, x: x.x, why: x.why || '', mine: true }));
+// Every question they've deleted, the latest first.
+export const deleted = (modules, mine) => {
+  const at = (q) => mine[q.mine ? q.id : `gone-${q.id}`].at, known = new Set(allLectures(modules).map(({ lecture }) => lecture.id));
+  return [...allTopics(modules).flatMap(({ topic }) => topic.given).filter((q) => isGone(q, mine)), ...written(mine, true).filter((q) => known.has(q.l))].sort((a, b) => at(b) - at(a));
+};
 
 export const allTopics = (modules) => modules.flatMap((module) => module.topics.map((topic) => ({ topic, module })));
 export const allLectures = (modules) => allTopics(modules).flatMap(({ topic, module }) => topic.lectures.map((lecture) => ({ lecture, topic, module })));
@@ -120,7 +140,9 @@ export function dailyQuestions(modules, state, random = Math.random) {
   return shuffle(out, random);
 }
 
-const active = (day) => Boolean(day && ((day.c || 0) + (day.q || 0) > 0));
+// Cards, questions and games all count.
+const done = (day) => (day?.c || 0) + (day?.q || 0) + (day?.g || 0);
+const active = (day) => done(day) > 0;
 
 // Days in a row up to today. Today not being done yet doesn't break it.
 export function streak(days, now) {
@@ -137,7 +159,7 @@ export function calendar(days, now, weeks) {
   return Array.from({ length: weeks * 7 }, (_, i) => {
     const key = new Date((monday + i) * DAY).toISOString().slice(0, 10);
     const day = days[key] || {};
-    return { key, done: (day.c || 0) + (day.q || 0), active: active(day), today: monday + i === today, future: monday + i > today };
+    return { key, done: done(day), active: active(day), today: monday + i === today, future: monday + i > today };
   });
 }
 
@@ -174,11 +196,11 @@ export const daysRevised = (days) => Object.values(days).filter(active).length;
 // Everything done in one week, Monday to Sunday. back = 1 is last week.
 export function weekTotals(state, now, back = 0) {
   const today = dayNumber(now), first = today - ((today + 3) % 7) - back * 7, inWeek = (key) => dayOf(key) >= first && dayOf(key) < first + 7;
-  const out = { days: 0, c: 0, q: 0, n: 0, mins: 0 };
+  const out = { days: 0, c: 0, q: 0, g: 0, n: 0, mins: 0 };
   for (const [key, day] of Object.entries(state.days)) {
     if (!inWeek(key)) continue;
     if (active(day)) out.days++;
-    for (const k of ['c', 'q', 'n']) out[k] += day[k] || 0;
+    for (const k of ['c', 'q', 'g', 'n']) out[k] += day[k] || 0;
   }
   out.mins = minutes(logged(state.log, 'study').filter((x) => inWeek(x.day)));
   return out;
@@ -218,6 +240,18 @@ export function comingBack(cards, state, now, count = 7) {
 // Newest first. Deleted ones stay as a marker, so they go from every device.
 export const logged = (log, kind) => Object.entries(log).filter(([, x]) => !x.del && (!kind || x.kind === kind)).map(([id, x]) => ({ ...x, id }))
   .sort((a, b) => (b.done || b.day).localeCompare(a.done || a.day) || b.at - a.at);
+// The focus timer keeps one line for each day on each device. They read as one line a day.
+export function joinFocus(entries) {
+  const days = new Map(), out = [];
+  for (const x of entries) {
+    const there = x.id.startsWith('focus-') && days.get(x.day);
+    if (there) { there.mins += x.mins; there.ids.push(x.id); continue; }
+    const one = x.id.startsWith('focus-') ? { ...x, ids: [x.id] } : x;
+    if (one !== x) days.set(x.day, one);
+    out.push(one);
+  }
+  return out;
+}
 export const minutes = (entries) => entries.reduce((sum, x) => sum + (x.mins || 0), 0);
 export const lasted = (mins) => (mins < 60 ? `${mins}m` : `${Math.floor(mins / 60)}h${mins % 60 ? ` ${mins % 60}m` : ''}`);
 // Things still to do, the soonest first and the ones without a date last.
@@ -235,11 +269,13 @@ export function shuffle(list, random = Math.random) {
 
 /* Mocks */
 
+// A mock is like the real paper, so their own questions stay out of it.
+const forMocks = (module) => module.topics.flatMap((t) => t.questions).filter((q) => !q.mine);
 // Splits a mock between modules by credits, like the real paper.
 // If one module runs out of questions, the paper gets shorter so the split still holds.
 export function mockCounts(modules, wanted) {
   const credits = modules.reduce((sum, m) => sum + m.credits, 0);
-  const available = (m) => m.topics.reduce((sum, t) => sum + t.questions.length, 0);
+  const available = (m) => forMocks(m).length;
   const total = Math.min(wanted, ...modules.map((m) => Math.floor((available(m) * credits) / m.credits)));
   const parts = modules.map((m) => ({ code: m.code, exact: (total * m.credits) / credits, max: available(m) }));
   for (const p of parts) p.n = Math.min(Math.floor(p.exact), p.max);
@@ -258,7 +294,7 @@ export function buildMock(modules, state, wanted, minutes, now, random = Math.ra
   for (const mock of Object.values(state.mocks)) for (const item of mock.items || []) used[item.id] = (used[item.id] || 0) + 1;
   const sizes = mockCounts(modules, wanted);
   const items = modules.flatMap((m) =>
-    shuffle(m.topics.flatMap((t) => t.questions), random)
+    shuffle(forMocks(m), random)
       .sort((a, b) => (used[a.id] || 0) - (used[b.id] || 0)) // questions from earlier mocks come last
       .slice(0, sizes[m.code])
       .map((q) => {
@@ -297,6 +333,13 @@ export function mergeStates(account, device, { addDays = true } = {}) {
     for (const [k, v] of Object.entries(day)) out.days[key][k] = addDays ? (out.days[key][k] || 0) + v : Math.max(out.days[key][k] || 0, v);
   }
   out.settings = { ...(device.settings || {}), ...(account.settings || {}) };
+  return out;
+}
+
+// How much each day's totals went up or down. The account adds this on, so work on two devices at once is all counted.
+export function dayChanges(before, after = {}) {
+  const out = {};
+  for (const [key, day] of Object.entries(after)) for (const [k, v] of Object.entries(day)) { const by = v - (before[key]?.[k] || 0); if (by) (out[key] ??= {})[k] = by; }
   return out;
 }
 

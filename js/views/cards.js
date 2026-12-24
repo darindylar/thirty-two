@@ -21,7 +21,7 @@ const letIn = (cards) => {
 const placeOf = (course) => `${course.year}-${course.semester}`;
 // Cards the student wrote. Deleted ones stay as a marker so they go from every device.
 export const ownCards = (course) => Object.entries(getState().mine)
-  .filter(([, c]) => !c.del && c.place === placeOf(course)).map(([id, c]) => ({ id, f: c.f, b: c.b }));
+  .filter(([, c]) => !c.kind && !c.del && c.place === placeOf(course)).map(([id, c]) => ({ id, f: c.f, b: c.b }));
 
 // Every card, with the student's own first.
 export const everyCard = (course, fair) => [...ownCards(course), ...newOrder(course.modules, getState(), fair)];

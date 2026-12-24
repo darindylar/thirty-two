@@ -6,15 +6,18 @@ import { questionsPage, quiz, brush } from './views/questions.js';
 import { notesPage } from './views/notes.js';
 import { cardsPage } from './views/cards.js';
 import { mocksPage } from './views/mocks.js';
+import { playPage } from './views/play.js';
 import { progressPage } from './views/progress.js';
 import { settings } from './views/settings.js';
 import { missing } from './views/ui.js';
-import { prepare } from './logic.js';
+import { prepare, tailor } from './logic.js';
 import { setLook } from './look.js';
+import { focusTimer } from './views/timer.js';
 import { waiting, welcome } from './views/welcome.js';
 
 const main = document.querySelector('main');
 const sync = document.querySelector('.sync');
+const timer = focusTimer(document.querySelector('.hourglass'));
 let site = null;
 let course = null; // The year and semester on show, with its modules.
 let cloud = null;
@@ -51,6 +54,16 @@ async function loadCourse({ year, semester }) {
   const load = (codes) => Promise.all(codes.map((code) => json(pathOf({ year, semester }, code)).then(prepare)));
   const [upper, lower] = await Promise.all([load(plan.upper), load(plan.lower)]);
   course = { year, semester, site, upper, lower, modules: [...upper, ...lower], mock: plan.mock, moduleMock: plan.moduleMock, exams: plan.exams || [], open: openPlace };
+  fit();
+}
+
+// Puts in the questions they wrote and takes out the ones they deleted, whenever either changes.
+let fitted = {};
+function fit() {
+  const { mine } = getState();
+  if (!course || (fitted.course === course && fitted.mine === mine)) return;
+  tailor(course.modules, mine);
+  fitted = { course, mine };
 }
 
 async function openPlace(year, semester) {
@@ -88,8 +101,9 @@ function route() {
     brush: () => brush(course),
     topic: () => topicPage(course, rest[0]),
     notes: () => notesPage(course, ...rest),
-    questions: () => questionsPage(course),
+    questions: () => questionsPage(course, ...rest),
     quiz: () => quiz(course, rest[0], rest[1]),
+    play: () => playPage(course, ...rest),
     cards: () => cardsPage(course, ...rest),
     mocks: () => mocksPage(course, ...rest),
     progress: () => progressPage(course, ...rest),
@@ -97,7 +111,7 @@ function route() {
   };
   view = Object.hasOwn(pages, page) ? pages[page]() : missing();
   draw();
-  const tab = { topic: '', brush: '', quiz: 'questions' }[page] ?? page;
+  const tab = { topic: '', brush: '', quiz: 'questions', play: 'questions' }[page] ?? page;
   document.querySelectorAll('.bar a').forEach((a) => {
     if (a.getAttribute('href') === `#/${tab}` && !a.matches('.brand')) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -149,7 +163,7 @@ async function show() {
   if (shown === 'waiting' && error) view.problem(error);
 }
 
-subscribe((what) => { showLook(); showSync(); if (what === 'data') { if (shown === 'site') view?.onData?.(); } else show(); });
+subscribe((what) => { showLook(); showSync(); timer(); if (what === 'data') { fit(); if (shown === 'site') view?.onData?.(); } else show(); });
 addEventListener('hashchange', route);
 addEventListener('online', showSync);
 addEventListener('offline', showSync);

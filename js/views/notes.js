@@ -4,7 +4,8 @@ import { allLectures, taughtOrder, wasRead } from '../logic.js';
 import { MAX_SECTION, indexNotes, newSection, noteToSave, searchNotes, sectionsOf, slug } from '../notes.js';
 import { getState, save } from '../store.js';
 import { noteEditor } from './note-editor.js';
-import { byLecture, finder, findLecture, link, lit, markRead, missing, pageHead, readTick, rich, sortSwitch, tip } from './ui.js';
+import { gameLinks } from './play.js';
+import { bare, byLecture, finder, findLecture, link, lit, markRead, missing, pageHead, readTick, rich, sortSwitch, tip } from './ui.js';
 
 export const notesPage = (course, id, at) => (id ? reading(course, id, at) : list(course));
 
@@ -57,8 +58,8 @@ const cell = (x) => (x ? rich(x) : h('span', { class: 'none', 'aria-label': 'Not
 const lists = ({ head, rows }) => h('div', { class: 'side-lists' }, head.map((name, i) => h('div', {}, name && h('h4', {}, rich(name)),
   h('ul', { class: 'points' }, rows.map((r) => r[i]).filter(Boolean).map((x) => h('li', {}, rich(x)))))));
 const table = ({ head, rows }, name) => h('div', { class: `table-box${head.length > 2 ? ' wide' : ''}`, role: 'region', 'aria-label': name },
-  h('table', {}, h('thead', {}, h('tr', {}, head.map((x) => h('th', { scope: 'col' }, x)))),
-    h('tbody', {}, rows.map(([first, ...rest]) => h('tr', {}, h('th', { scope: 'row' }, h('span', {}, cell(first))), rest.map((x, i) => h('td', { 'data-label': head[i + 1], class: x ? undefined : 'empty' }, h('span', {}, cell(x)))))))));
+  h('table', {}, h('thead', {}, h('tr', {}, head.map((x) => h('th', { scope: 'col' }, rich(x))))),
+    h('tbody', {}, rows.map(([first, ...rest]) => h('tr', {}, h('th', { scope: 'row' }, h('span', {}, cell(first))), rest.map((x, i) => h('td', { 'data-label': bare(head[i + 1]), class: x ? undefined : 'empty' }, h('span', {}, cell(x)))))))));
 
 const part = (p, name) => h('section', { class: 'note-part' },
   p.title && h('h3', {}, p.title),
@@ -154,7 +155,8 @@ function reading(course, id, at) {
       h('section', { class: 'sheet test-yourself' }, h('h2', {}, 'Now test yourself'),
         h('div', { class: 'actions' },
           lecture.cards.length > 0 && link(`#/cards/study/lecture/${id}`, `Learn ${plural(lecture.cards.length, 'card')}`, 'button'),
-          lecture.questions.length > 0 && link(`#/quiz/lecture/${id}`, `Answer ${plural(lecture.questions.length, 'question')}`, 'button quiet'), read)),
+          lecture.questions.length > 0 && link(`#/quiz/lecture/${id}`, `Answer ${plural(lecture.questions.length, 'question')}`, 'button quiet'), read),
+        h('p', { class: 'hint' }, 'Or play a game with it'), h('div', { class: 'game-links' }, gameLinks(lecture))),
       h('nav', { class: 'next-lecture', 'aria-label': 'Other lectures' }, side(every[place - 1], 'Before'), side(every[place + 1], 'Next')));
   }
   draw();

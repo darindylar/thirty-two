@@ -14,6 +14,7 @@ export function rich(text) {
   if (bits.length % 2 === 0) bits.push(`${bits.splice(-2).join('**')}`);
   return bits.map((bit, i) => (i % 2 ? h('strong', {}, bit) : bit));
 }
+export const bare = (text) => text?.replaceAll('**', ''); // For labels, which can't be bold.
 export const shortDate = (at) => new Date(at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
 
 export const findTopic = (course, id) => L.allTopics(course.modules).find((e) => e.topic.id === id);
@@ -38,17 +39,19 @@ export function notesFor(course, q) {
 
 export const today = () => getState().days[dayKey(Date.now())] || {};
 
-// Adds to today's totals: c cards, q questions, n new cards, b brushes. n1251 and more1251 are the new cards met and the extra ones allowed in one module.
+// Adds to today's totals: c cards, q questions, g games, f focus sessions, n new cards, b brushes. n1251 and more1251 are the new cards met and the extra ones allowed in one module.
 export function bump(change) {
   const day = { ...today() };
   for (const [k, v] of Object.entries(change)) day[k] = Math.max(0, (day[k] || 0) + v);
   return { days: { [dayKey(Date.now())]: day } };
 }
 
-export function record(q, right) {
-  const old = getState().q[q.id] || {};
-  save({ q: { [q.id]: { n: (old.n || 0) + 1, r: (old.r || 0) + (right ? 1 : 0), last: right ? 'right' : 'wrong', at: Date.now() } }, ...bump({ q: 1 }) });
+function mark(id, right, day) {
+  const old = getState().q[id] || {};
+  save({ q: { [id]: { n: (old.n || 0) + 1, r: (old.r || 0) + (right ? 1 : 0), last: right ? 'right' : 'wrong', at: Date.now() } }, ...bump(day) });
 }
+export const record = (q, right) => mark(q.id, right, { q: 1 });
+export const played = (id, right) => mark(id, right, { g: 1 }); // One list or table in a game.
 
 // Notes, Questions and Cards can be sorted by topic or by the uni's own lectures. It's one choice for all three, saved in their account.
 export const byLecture = () => getState().settings.sort === 'lecture';
@@ -58,6 +61,12 @@ export function sortSwitch() {
   return h('fieldset', { class: 'segments sort' }, h('legend', {}, 'Sort by'), h('div', {}, [['topic', 'Topic'], ['lecture', 'Lecture']].map(([id, name]) => h('label', {},
     h('input', { type: 'radio', name: 'sort', value: id, checked: id === now, onchange: () => choose(id) }), h('span', {}, h('span', {}, name))))));
 }
+
+// A list to pick one lecture from. "only" leaves out the ones that don't fit.
+export const lectureSelect = (course, { value, first, only = () => true, ...props }) => h('select', props, h('option', { value: '' }, first), course.modules.map((m) => {
+  const some = (byLecture() ? L.taughtOrder(m) : L.allLectures([m]).map((x) => x.lecture)).filter(only);
+  return some.length > 0 && h('optgroup', { label: m.name }, some.map((x) => h('option', { value: x.id, selected: x.id === value }, x.name)));
+}));
 
 /* Searching */
 
@@ -115,12 +124,12 @@ export const progressTabs = (now) => h('nav', { class: 'place-row', 'aria-label'
 export const runHead = (back, text, value, max) => h('div', { class: 'run-head' }, link(back, 'Leave', 'back'), h('p', {}, text),
   h('progress', { max, value, 'aria-label': 'Progress' }));
 
-export function options(list, right, { chosen, reveal, onPick }) {
+export function options(list, right, { chosen, reveal, off, onPick }) {
   return h('div', { class: 'options' }, list.map((text, i) => {
     const isRight = i === right, isChosen = i === chosen;
     const mark = reveal && isRight ? 'right' : reveal && isChosen ? 'wrong' : isChosen ? 'chosen' : '';
     const verdict = reveal && (isRight ? (isChosen ? 'Your answer, correct' : 'Correct answer') : isChosen && 'Your answer');
-    return h('button', { class: `option ${mark}`, disabled: reveal, 'aria-pressed': reveal ? undefined : String(isChosen), onclick: () => onPick(i) },
+    return h('button', { class: `option ${mark}`, disabled: reveal || off, 'aria-pressed': reveal ? undefined : String(isChosen), onclick: () => onPick(i) },
       h('span', { class: 'letter', 'aria-hidden': 'true' }, LETTERS[i]), h('span', {}, text), verdict && h('span', { class: 'verdict' }, verdict));
   }));
 }

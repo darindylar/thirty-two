@@ -100,7 +100,7 @@ await Promise.all([
   check('quiz: a wrong answer becomes a bug with a link to its notes, fixing it clears it', async () => {
     const page = await open(browser); const answers = await bank(page);
     await go(page, '#/quiz/lecture/clin-intro'); const count = 4; let stem, right;
-    for (let n = 0; n < count; n++) { const q = await page.textContent('.stem'); if (n === 0) { stem = q; right = answers[q]; } await page.locator('.option').nth(await optionIs(page, answers[q], n > 0)).click(); if (n === 0) assert.match(await page.textContent('.feedback'), /It's /); await page.click('.feedback .button'); }
+    for (let n = 0; n < count; n++) { const q = await page.textContent('.stem'); if (n === 0) { stem = q; right = answers[q]; } await page.locator('.option').nth(await optionIs(page, answers[q], n > 0)).click(); if (n === 0) assert.match(await page.textContent('.feedback'), /Answer: /); await page.click('.feedback .button'); }
     await page.waitForSelector('text=3 out of 4'); await page.click('.go-over a'); await page.waitForSelector('h1:text-is("Introduction to clinical dentistry and the module")');
     await go(page, '#/'); assert.equal(await page.locator('.tooth .bug').count(), 1);
     await page.click('text=Clear 1 bug'); await page.waitForSelector('.stem'); assert.equal(await page.textContent('.stem'), stem);
@@ -179,7 +179,7 @@ await Promise.all([
     for (const bad of ['0', '501', '2.5', '']) { await page.fill('#pace-own', bad); await page.press('#pace-own', 'Tab'); await page.waitForSelector('text=Write a whole number from 1 to 500.'); assert.equal((await saved(page)).settings.pace, 35, bad); }
     await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 140 cards');
     await synced(page); await page.reload(); await page.waitForSelector('.decks'); await go(page, '#/settings'); assert.ok(await page.getByLabel('My own', { exact: true }).isChecked()); assert.equal(await page.inputValue('#pace-own'), '35');
-    await page.getByLabel('50', { exact: true }).check(); assert.equal(await page.isVisible('#pace-own'), false); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 200 cards'); assert.deepEqual(page.problems, []);
+    await page.locator('[name=pace][value="50"]').check(); assert.equal(await page.isVisible('#pace-own'), false); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 200 cards'); assert.deepEqual(page.problems, []);
   }),
   check('exams: several dates, the next one counts down, and one can be removed', async () => {
     const page = await open(browser), on = (days) => { const d = new Date(Date.now() + days * 864e5); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
