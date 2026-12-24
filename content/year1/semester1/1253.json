@@ -5003,5 +5003,78 @@
     }
    ]
   }
+ ],
+ "series": [
+  {
+   "id": "ppd",
+   "name": "Personal and Professional Development",
+   "lectures": [
+    {
+     "id": "ppd-1",
+     "name": "Introduction to PPD1",
+     "from": [
+      "ppd-gdc"
+     ]
+    },
+    {
+     "id": "ppd-2",
+     "name": "Shaping the student dental professional",
+     "from": [
+      "ppd-prof"
+     ]
+    },
+    {
+     "id": "ppd-3",
+     "name": "Development of your PDP",
+     "from": [
+      "reflect"
+     ]
+    },
+    {
+     "id": "ppd-4",
+     "name": "Strategies for learning 1, part 1",
+     "from": [
+      "study-1",
+      "study-2",
+      "study-3"
+     ]
+    },
+    {
+     "id": "ppd-5",
+     "name": "Strategies for learning 1, part 2",
+     "from": [
+      "study-4"
+     ]
+    },
+    {
+     "id": "ppd-6",
+     "name": "Introduction to academic integrity",
+     "from": [
+      "integrity"
+     ]
+    },
+    {
+     "id": "ppd-7",
+     "name": "Professionalism and ethics",
+     "from": [
+      "ppd-ethics"
+     ]
+    },
+    {
+     "id": "ppd-8",
+     "name": "Trust and professionalism",
+     "from": [
+      "ppd-trust"
+     ]
+    },
+    {
+     "id": "ppd-9",
+     "name": "Strategies for wellbeing 1",
+     "from": [
+      "wellbeing"
+     ]
+    }
+   ]
+  }
  ]
 }

@@ -15,10 +15,16 @@ const faults = (page) => page.evaluate(() => {
   const bar = document.querySelector('.bar'); if (bar.scrollWidth > bar.clientWidth) bad.push('the top bar overflows');
   const cut = [...document.querySelectorAll('.table-box')].filter((b) => b.scrollWidth > b.clientWidth).length;
   if (cut) bad.push(`${cut} tables cut off`);
-  const tiny = [...document.querySelectorAll('main button, main .button, .tabs a, .gear, main summary, .look label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
+  const tiny = [...document.querySelectorAll('main button, main .button, .tabs a, .gear, main summary, .look label, .sort label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
   if (tiny.length) bad.push(`small buttons: ${tiny}`);
   return bad;
 });
+// Notes, questions and cards sorted by lecture, with everything folded open.
+const sorted = { 'notes-by-lecture': '#/notes', 'questions-by-lecture': '#/questions', 'cards-by-lecture': '#/cards' };
+async function unfold(page) {
+  await page.evaluate(() => document.querySelectorAll('.notes-module').forEach((x) => { x.open = true; }));
+  for (const id of ['1252', 'anatomy', '1251']) if (await page.locator(`.toggle[data-id="${id}"][aria-expanded=false]`).count()) await page.click(`.toggle[data-id="${id}"]`);
+}
 // Every page on every common screen, at the normal and the biggest text size.
 const screens = [[320, 568], [360, 740], [390, 844], [430, 932], [844, 390], [600, 960], [744, 1133], [768, 1024], [820, 1180], [1024, 768], [1180, 820], [1280, 720], [1536, 864], [1920, 1080]];
 const sweep = ['normal', 'biggest'].map((size) => check(`every page fits ${screens.length} screen sizes with ${size} text`, async () => {
@@ -26,6 +32,11 @@ const sweep = ['normal', 'biggest'].map((size) => check(`every page fits ${scree
   await change(page, `(s) => { Object.assign(s, ${JSON.stringify(seed())}); s.settings.look = { size: '${size}', wear: 'bow', backdrop: 'teeth' }; }`);
   for (const [r, hash] of Object.entries({ ...routes, editing: '#/notes/blood' })) {
     await go(page, hash); if (r === 'editing') await page.locator('.lecture:has(table) .edit').first().click();
+    for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `${r} at ${width}: ${x}`)); }
+  }
+  await change(page, "(s) => { s.settings.sort = 'lecture'; }");
+  for (const [r, hash] of Object.entries(sorted)) {
+    await go(page, hash); await unfold(page);
     for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `${r} at ${width}: ${x}`)); }
   }
   assert.deepEqual([...bad, ...page.problems], []);
@@ -65,6 +76,11 @@ await Promise.all([...sweep, ...themes, ...[...Object.entries(sizes).map(([n, v]
       if (box) bad.push(`chart text overlaps ${box} teeth`);
       if (name !== 'small') await page.locator('.mouth').screenshot({ path: `${out}/${name}-chart-picked.png` });
     }
+  }
+  await change(page, "(s) => { s.settings.sort = 'lecture'; }");
+  for (const [r, hash] of Object.entries(sorted)) {
+    await go(page, hash); await unfold(page); bad.push(...(await faults(page)).map((x) => `${r}: ${x}`)); await page.waitForTimeout(500);
+    await page.screenshot({ path: `${out}/${name}-${r}.png`, fullPage: true });
   }
   bad.push(...page.problems);
   assert.deepEqual(bad, []);

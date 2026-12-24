@@ -40743,5 +40743,457 @@
     }
    ]
   }
+ ],
+ "series": [
+  {
+   "id": "anatomy",
+   "name": "Anatomy",
+   "lectures": [
+    {
+     "id": "anatomy-1",
+     "label": "Lecture 1",
+     "name": "Anatomical terminology",
+     "from": [
+      "an-terms"
+     ]
+    },
+    {
+     "id": "anatomy-2",
+     "label": "Lecture 2",
+     "name": "Overview of the respiratory and cardiovascular system",
+     "from": [
+      "an-airway",
+      "an-chest",
+      "an-heart"
+     ]
+    },
+    {
+     "id": "anatomy-3",
+     "label": "Lecture 3",
+     "name": "The skull, bony neck and mastication",
+     "from": [
+      "an-skull",
+      "an-jaw"
+     ]
+    },
+    {
+     "id": "anatomy-4",
+     "label": "Lecture 4",
+     "name": "Tongue, pharynx and the hyoid muscles",
+     "from": [
+      "an-tongue",
+      "an-swallow"
+     ]
+    },
+    {
+     "id": "anatomy-5",
+     "label": "Lecture 5",
+     "name": "Innervations of the oral cavity",
+     "from": [
+      "an-trigem"
+     ]
+    },
+    {
+     "id": "anatomy-6",
+     "label": "Lecture 6",
+     "name": "The muscles of facial expression",
+     "from": [
+      "an-face"
+     ]
+    },
+    {
+     "id": "anatomy-7",
+     "label": "Lectures 7 and 8",
+     "name": "The neck, and blood supply to the head and neck",
+     "from": [
+      "an-neck"
+     ]
+    },
+    {
+     "id": "anatomy-8",
+     "label": "Lectures 9, 10 and 12",
+     "name": "The brain, its blood supply and the cranial nerves",
+     "from": [
+      "an-brain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embryology",
+   "name": "Embryology",
+   "lectures": [
+    {
+     "id": "embryology-1",
+     "label": "Lecture 1",
+     "name": "Fertilisation and implantation",
+     "from": [
+      "embryo-1"
+     ]
+    },
+    {
+     "id": "embryology-2",
+     "label": "Lecture 2",
+     "name": "Gastrulation and neural tube formation",
+     "from": [
+      "embryo-2"
+     ]
+    },
+    {
+     "id": "embryology-3",
+     "name": "Tooth development 1",
+     "from": [
+      "tooth-1",
+      "tooth-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histology",
+   "name": "Histology",
+   "lectures": [
+    {
+     "id": "histology-1",
+     "label": "Lecture 1",
+     "name": "Introduction to histology",
+     "from": [
+      "histo-intro"
+     ]
+    },
+    {
+     "id": "histology-2",
+     "label": "Lecture 2",
+     "name": "Epithelial tissues",
+     "from": [
+      "epith"
+     ]
+    },
+    {
+     "id": "histology-3",
+     "name": "Connective (support) tissue",
+     "from": [
+      "connect"
+     ]
+    },
+    {
+     "id": "histology-4",
+     "name": "Dental pulp histology",
+     "from": [
+      "pulp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physiology",
+   "name": "Physiology",
+   "lectures": [
+    {
+     "id": "physiology-1",
+     "name": "Introduction to physiological regulations",
+     "from": [
+      "homeo"
+     ]
+    },
+    {
+     "id": "physiology-2",
+     "name": "Cardiovascular physiology",
+     "from": [
+      "cvs"
+     ]
+    },
+    {
+     "id": "physiology-3",
+     "name": "Respiratory system and pulmonary ventilation",
+     "from": [
+      "breath-1"
+     ]
+    },
+    {
+     "id": "physiology-4",
+     "name": "Gas exchange and control of ventilation",
+     "from": [
+      "breath-2"
+     ]
+    },
+    {
+     "id": "physiology-5",
+     "name": "Practical: ECG, blood pressure and exercise",
+     "from": [
+      "ecg"
+     ]
+    },
+    {
+     "id": "physiology-6",
+     "name": "Organisation of the nervous system",
+     "from": [
+      "nervous"
+     ]
+    },
+    {
+     "id": "physiology-7",
+     "name": "The senses",
+     "from": [
+      "senses"
+     ]
+    },
+    {
+     "id": "physiology-8",
+     "name": "Introduction to blood physiology",
+     "from": [
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pathology",
+   "name": "Pathology",
+   "lectures": [
+    {
+     "id": "pathology-1",
+     "name": "What pathology is",
+     "from": [
+      "path-intro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cell-biology",
+   "name": "Cell Biology",
+   "lectures": [
+    {
+     "id": "cell-biology-1",
+     "label": "Part A",
+     "name": "Cells, membranes and the nucleus",
+     "from": [
+      "cell-a"
+     ]
+    },
+    {
+     "id": "cell-biology-2",
+     "label": "Part B",
+     "name": "Organelles, the cell cycle, cell death and the cytoskeleton",
+     "from": [
+      "cell-b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biomolecules-series",
+   "name": "Biomolecules",
+   "lectures": [
+    {
+     "id": "biomolecules-series-1",
+     "label": "Part A",
+     "name": "Carbohydrates in the body",
+     "from": [
+      "carbs"
+     ]
+    },
+    {
+     "id": "biomolecules-series-2",
+     "label": "Part B",
+     "name": "Lipids in the body",
+     "from": [
+      "lipids"
+     ]
+    },
+    {
+     "id": "biomolecules-series-3",
+     "name": "Protein structure and function",
+     "from": [
+      "proteins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biochemistry",
+   "name": "Biochemistry",
+   "lectures": [
+    {
+     "id": "biochemistry-1",
+     "label": "Part A",
+     "name": "Membrane channels and pumps",
+     "from": [
+      "transport"
+     ]
+    },
+    {
+     "id": "biochemistry-2",
+     "label": "Part B",
+     "name": "Glycolysis and the TCA cycle",
+     "from": [
+      "glycolysis"
+     ]
+    },
+    {
+     "id": "biochemistry-3",
+     "name": "Anaerobic metabolism: regulation of glycolysis and the TCA cycle",
+     "from": [
+      "anaerobic"
+     ]
+    },
+    {
+     "id": "biochemistry-4",
+     "name": "Electron transport and oxidative phosphorylation",
+     "from": [
+      "oxphos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "molecular-biology",
+   "name": "Molecular Biology",
+   "lectures": [
+    {
+     "id": "molecular-biology-1",
+     "label": "Part A",
+     "name": "Nucleic acid structure and function",
+     "from": [
+      "mol-a"
+     ]
+    },
+    {
+     "id": "molecular-biology-2",
+     "label": "Part B",
+     "name": "DNA transcription and translation",
+     "from": [
+      "mol-b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genetics-series",
+   "name": "Genetics",
+   "lectures": [
+    {
+     "id": "genetics-series-1",
+     "name": "DNA replication",
+     "from": [
+      "dna-rep"
+     ]
+    },
+    {
+     "id": "genetics-series-2",
+     "name": "Genetic inheritance",
+     "from": [
+      "inherit"
+     ]
+    },
+    {
+     "id": "genetics-series-3",
+     "name": "Analysis of amelogenesis imperfecta",
+     "from": [
+      "ai-genes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "immune-system",
+   "name": "Immune System",
+   "lectures": [
+    {
+     "id": "immune-system-1",
+     "label": "Part A",
+     "name": "Barriers, innate and adaptive",
+     "from": [
+      "imm-a"
+     ]
+    },
+    {
+     "id": "immune-system-2",
+     "label": "Part B",
+     "name": "Complement and innate cells",
+     "from": [
+      "imm-b"
+     ]
+    },
+    {
+     "id": "immune-system-3",
+     "label": "Part C",
+     "name": "How innate cells recognise and kill",
+     "from": [
+      "imm-c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oral-microbiology",
+   "name": "Oral Microbiology",
+   "lectures": [
+    {
+     "id": "oral-microbiology-1",
+     "label": "Lecture 1",
+     "name": "Oral microbiology and the microbial habitat",
+     "from": [
+      "oral-1"
+     ]
+    },
+    {
+     "id": "oral-microbiology-2",
+     "label": "Lecture 2",
+     "name": "Host-microbe interactions",
+     "from": [
+      "oral-2"
+     ]
+    },
+    {
+     "id": "oral-microbiology-3",
+     "label": "Lecture 3",
+     "name": "Environmental and physiological influences",
+     "from": [
+      "oral-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mineralised-tissues",
+   "name": "Mineralised Tissues",
+   "lectures": [
+    {
+     "id": "mineralised-tissues-1",
+     "label": "Lecture 1",
+     "name": "Introduction to biomineralisation",
+     "from": [
+      "biomin"
+     ]
+    },
+    {
+     "id": "mineralised-tissues-2",
+     "label": "Lecture 2",
+     "name": "Enamel",
+     "from": [
+      "enamel"
+     ]
+    },
+    {
+     "id": "mineralised-tissues-3",
+     "label": "Lecture 3",
+     "name": "Dentine and cementum",
+     "from": [
+      "dentine",
+      "cementum"
+     ]
+    },
+    {
+     "id": "mineralised-tissues-4",
+     "label": "Lecture 4",
+     "name": "Bone",
+     "from": [
+      "bone"
+     ]
+    }
+   ]
+  }
  ]
 }

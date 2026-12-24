@@ -1,14 +1,14 @@
 import { h, put, plural } from '../dom.js';
 import { toothStatus } from '../chart.js';
-import { allLectures, wasRead } from '../logic.js';
+import { allLectures, taughtOrder, wasRead } from '../logic.js';
 import { MAX_SECTION, indexNotes, newSection, noteToSave, searchNotes, sectionsOf, slug, wordsIn } from '../notes.js';
 import { getState, save } from '../store.js';
 import { noteEditor } from './note-editor.js';
-import { findLecture, link, markRead, missing, pageHead, readTick, rich, tip } from './ui.js';
+import { byLecture, findLecture, link, markRead, missing, pageHead, readTick, rich, sortSwitch, tip } from './ui.js';
 
 export const notesPage = (course, id, at) => (id ? reading(course, id, at) : list(course));
 
-/* Every lecture, by module and topic, with a search */
+/* Every lecture, by module, then by topic or by the uni's own lectures, with a search */
 
 const opened = new Map(); // Which modules are folded open, kept while the site is open.
 let asked = ''; // The last search, so coming back from a result shows the others again.
@@ -39,14 +39,18 @@ function list(course) {
     oninput: () => { clearTimeout(timer); timer = setTimeout(find, 120); }, onkeydown: (e) => { if (e.key === 'Enter') { find(); input.blur(); } } });
   const said = h('p', { class: 'hint', role: 'status' }), found = h('ul', { class: 'found' });
   const all = h('div', {});
-  const lecture = (x, state) => h('li', {}, readTick(x, state), link(`#/notes/${x.id}`, x.name));
+  const lecture = (x, state, name = x.name) => h('li', {}, readTick(x, state), link(`#/notes/${x.id}`, name));
+  const topics = (m, state) => m.topics.map((t) => h('section', {}, h('h3', {}, link(`#/topic/${t.id}`, t.name)), h('ul', { class: 'rows' }, t.lectures.map((x) => lecture(x, state)))));
+  // A uni lecture that is split over several pages shows them underneath.
+  const series = (m, state) => m.series.map((one) => h('section', {}, m.series.length > 1 && h('h3', {}, one.name), h('ul', { class: 'rows' }, one.lectures.map((x) => (x.pages.length === 1 ? lecture(x.pages[0], state, x.heading)
+    : h('li', { class: 'split' }, h('p', {}, x.heading), h('ul', {}, x.pages.map((p) => lecture(p, state)))))))));
   function draw() {
     const state = getState();
-    put(all, course.modules.map((m, i) => {
+    put(all, sortSwitch(), course.modules.map((m, i) => {
       const count = m.topics.reduce((sum, t) => sum + t.lectures.length, 0), read = m.topics.reduce((sum, t) => sum + t.lectures.filter((x) => wasRead(x, state)).length, 0);
       const box = h('details', { class: 'notes-module', 'data-colour': m.colour, open: opened.get(m.code) ?? i === 0 },
         h('summary', {}, h('h2', { class: 'key' }, m.name), h('span', { class: 'hint' }, `${read} of ${count} read`)),
-        m.topics.map((t) => h('section', {}, h('h3', {}, link(`#/topic/${t.id}`, t.name)), h('ul', { class: 'rows' }, t.lectures.map((x) => lecture(x, state))))));
+        (byLecture() ? series : topics)(m, state));
       box.addEventListener('toggle', () => opened.set(m.code, box.open));
       return box;
     }));
@@ -90,7 +94,7 @@ function reading(course, id, at) {
   const hit = findLecture(course, id);
   if (!hit) return missing();
   const { lecture, topic, module } = hit;
-  const every = allLectures([module]).map((x) => x.lecture), place = every.indexOf(lecture);
+  const every = byLecture() ? taughtOrder(module) : allLectures([module]).map((x) => x.lecture), place = every.indexOf(lecture);
   const el = h('article', { class: 'narrow notes', 'data-colour': module.colour });
   let editor = null, section = null, timer = null, shown = '';
 
@@ -164,7 +168,7 @@ function reading(course, id, at) {
     shown = JSON.stringify(sections);
     tellRead();
     put(el,
-      h('header', { class: 'page-head' }, link(`#/topic/${topic.id}`, topic.name, 'back'), h('h1', {}, lecture.name), h('p', { class: 'key' }, module.name), status),
+      h('header', { class: 'page-head' }, byLecture() ? link('#/notes', 'All lectures', 'back') : link(`#/topic/${topic.id}`, topic.name, 'back'), h('h1', {}, lecture.name), h('p', { class: 'key' }, module.name), status),
       tip('notes', 'Read it once, then test yourself. Testing is what makes it stick. Tap Edit on any part to change it or add to it.'),
       sections.length > 2 && h('details', { class: 'lecture-list' }, h('summary', {}, h('h2', {}, 'What\'s in this lecture')),
         h('ul', {}, sections.map((x) => h('li', {}, h('button', { class: 'text-button', onclick: () => jump(x.key) }, x.name))))),

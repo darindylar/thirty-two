@@ -6,7 +6,7 @@ import * as L from '../logic.js';
 import { sortDeck } from '../anki.js';
 import { getState, save } from '../store.js';
 import { everyCard, newLeft, studyRun } from './cards.js';
-import { LETTERS, bump, empty, findLecture, findTopic, keys, link, livePage, missing, mistakesIn, notesFor, options, pageHead, record, runHead, tip } from './ui.js';
+import { LETTERS, bump, byLecture, empty, findLecture, findSeries, findTopic, keys, link, livePage, missing, mistakesIn, notesFor, options, pageHead, record, runHead, sortSwitch, tip } from './ui.js';
 
 const MIXED = 10;
 const opened = new Set(); // Which modules are folded open, kept while the site is open.
@@ -21,6 +21,10 @@ export function questionsPage(course) {
   return livePage('Questions', 'narrow', () => {
     const state = getState(), wrong = mistakesIn(course).length, going = known(course, state).length < L.allQuestions(course.modules).length;
     const right = (questions) => { const n = questions.filter((q) => state.q[q.id]?.last === 'right').length; return n ? `${n} of ${questions.length} right` : plural(questions.length, 'question'); };
+    const row = (href, name, questions) => h('li', {}, link(href, name), h('span', {}, right(questions)));
+    const topics = (m) => m.topics.filter((t) => t.questions.length).map((t) => row(`#/quiz/topic/${t.id}`, t.name, t.questions));
+    const lectures = (one) => one.lectures.filter((x) => x.questions.length).map((x) => row(`#/quiz/series/${x.id}`, x.heading, x.questions));
+    const series = (m) => m.series.filter((one) => one.questions.length).map((one) => h('section', {}, h('h4', {}, link(`#/quiz/series/${one.id}`, one.name)), h('ul', { class: 'rows' }, lectures(one))));
     return [
       pageHead('Questions', 'Pick the best answer. You\'ll see why straight away.'),
       h('div', { class: 'choices two' },
@@ -28,12 +32,13 @@ export function questionsPage(course) {
         link('#/quiz/mistakes', [h('strong', {}, bugIcon(), 'Sugar bugs'), h('span', {}, wrong ? `${plural(wrong, 'mistake')} to fix` : 'No mistakes to fix')], 'choice'),
         link('#/quiz/label', [h('strong', {}, 'Label the tooth'), h('span', {}, '7 parts to name')], 'choice'),
         link('#/quiz/teeth', [h('strong', {}, 'Name that tooth'), h('span', {}, 'Palmer and FDI numbers')], 'choice')),
-      h('h2', {}, 'By topic'),
+      h('h2', {}, 'Choose what to practise'), sortSwitch(),
       course.modules.map((m) => {
         const box = h('details', { class: 'notes-module', 'data-colour': m.colour, open: opened.has(m.code) },
           h('summary', {}, h('h3', { class: 'key' }, m.name), h('span', { class: 'hint' }, right(m.topics.flatMap((t) => t.questions)))),
           h('ul', { class: 'rows' }, h('li', {}, link(`#/quiz/module/${m.code}`, 'All of it, mixed up'), h('span', {}, `${L.QUIZ_SIZE} at a time`)),
-            m.topics.filter((t) => t.questions.length).map((t) => h('li', {}, link(`#/quiz/topic/${t.id}`, t.name), h('span', {}, right(t.questions))))));
+            !byLecture() ? topics(m) : m.series.length === 1 && lectures(m.series[0])),
+          byLecture() && m.series.length > 1 && series(m));
         box.addEventListener('toggle', () => { if (box.open) opened.add(m.code); else opened.delete(m.code); });
         return box;
       }),
@@ -96,6 +101,7 @@ export function quiz(course, kind, id) {
     teeth: () => ['Name that tooth', toothQuestions(), '#/questions'],
     module: () => { const m = course.modules.find((x) => x.code === id); return m && [m.name, pick(m.topics.flatMap((t) => t.questions)), '#/questions']; },
     topic: () => { const t = findTopic(course, id); return t && [t.topic.name, pick(t.topic.questions), `#/topic/${id}`]; },
+    series: () => { const x = findSeries(course, id); return x && [x.title, pick(x.questions), '#/questions']; },
     lecture: () => { const x = findLecture(course, id); return x && [x.lecture.name, pick(x.lecture.questions), `#/topic/${x.topic.id}`]; },
   };
   const set = Object.hasOwn(sets, kind || '') && sets[kind]();

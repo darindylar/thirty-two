@@ -7,6 +7,7 @@ export const emptyState = () => Object.fromEntries(PARTS.map((p) => [p, {}]));
 export const keyFirst = (cards) => [...cards].sort((a, b) => (b.k || 0) - (a.k || 0));
 
 // Puts key cards first, and gives every lecture its own cards and questions, so a lecture and a topic can be asked the same things.
+// "series" are the uni's own lectures, such as Anatomy 1 to 6. One can be split over several lectures of notes, its "pages".
 export function prepare(module) {
   for (const topic of module.topics) {
     topic.cards = keyFirst(topic.cards);
@@ -16,11 +17,24 @@ export function prepare(module) {
       lecture.questions = topic.questions.filter((q) => q.l === lecture.id);
     }
   }
+  const notes = new Map(allLectures([module]).map(({ lecture }) => [lecture.id, lecture]));
+  const fill = (x, pages) => Object.assign(x, { pages, cards: keyFirst(pages.flatMap((p) => p.cards)), questions: pages.flatMap((p) => p.questions) });
+  for (const one of module.series || []) {
+    for (const x of one.lectures) {
+      fill(x, x.from.map((id) => notes.get(id)));
+      x.heading = x.label ? `${x.label}: ${x.name}` : x.name;
+      x.title = x.label ? `${one.name} ${x.label[0].toLowerCase()}${x.label.slice(1)}` : x.name; // Anatomy lecture 2
+    }
+    fill(one, [...new Set(one.lectures.flatMap((x) => x.pages))]).title = one.name;
+  }
   return module;
 }
 
 export const allTopics = (modules) => modules.flatMap((module) => module.topics.map((topic) => ({ topic, module })));
 export const allLectures = (modules) => allTopics(modules).flatMap(({ topic, module }) => topic.lectures.map((lecture) => ({ lecture, topic, module })));
+export const allSeries = (modules) => modules.flatMap((m) => m.series || []);
+// A module's notes in the order of the uni's own lectures.
+export const taughtOrder = (module) => [...new Set(module.series.flatMap((x) => x.pages))];
 export const allQuestions = (modules) => allTopics(modules).flatMap(({ topic }) => topic.questions);
 
 /* Progress. "x" is a topic or a lecture. */

@@ -4,7 +4,7 @@ import { celebrate } from '../confetti.js';
 import * as A from '../anki.js';
 import { allLectures, keyFirst, newOrder } from '../logic.js';
 import { getState, save } from '../store.js';
-import { bump, download, empty, findLecture, findTopic, keys, link, livePage, missing, pageHead, runHead, tip, today } from './ui.js';
+import { bump, byLecture, download, empty, findLecture, findSeries, findTopic, keys, link, livePage, missing, pageHead, runHead, sortSwitch, tip, today } from './ui.js';
 
 // New cards a day. Each module has its own count, and so do the student's own cards ("mine").
 export const perDay = () => getState().settings.pace || A.NEW_PER_DAY;
@@ -37,6 +37,10 @@ function deckFor(course, kind, id) {
     const hit = findLecture(course, id);
     return hit && { title: hit.lecture.name, back: `#/topic/${hit.topic.id}`, cards: () => hit.lecture.cards, quiz: hit.lecture.questions.length > 0 && `#/quiz/lecture/${id}` };
   }
+  if (kind === 'series') {
+    const x = findSeries(course, id);
+    return x && { title: x.title, back: '#/cards', cards: () => x.cards, quiz: x.questions.length > 0 && `#/quiz/series/${id}` };
+  }
   const hit = kind === 'topic' && findTopic(course, id);
   return hit ? { title: hit.topic.name, back: `#/topic/${id}`, cards: () => hit.topic.cards } : null;
 }
@@ -65,16 +69,22 @@ function deckList(course) {
     const mine = ownCards(course), all = everyCard(course), set = perDay();
     const folder = (id, label) => h('button', { class: 'toggle', 'data-id': id, 'aria-expanded': String(open.has(id)), 'aria-label': label,
       onclick: () => { if (!open.delete(id)) open.add(id); draw(); document.querySelector(`.toggle[data-id="${id}"]`)?.focus(); } });
+    // What's inside a module: its topics and their lectures, or the uni's own lectures by series.
+    const topics = (m) => m.topics.filter((t) => t.cards.length).map((t) => [
+      row(`#/cards/study/topic/${t.id}`, t.name, t.cards, { cls: 'sub', most: set, toggle: folder(t.id, `Lectures in ${t.name}`) }),
+      open.has(t.id) && t.lectures.filter((l) => l.cards.length).map((l) => row(`#/cards/study/lecture/${l.id}`, l.name, l.cards, { cls: 'sub deep', most: set }))]);
+    const lectures = (one) => one.lectures.filter((x) => x.cards.length).map((x) => row(`#/cards/study/series/${x.id}`, x.heading, x.cards, { cls: 'sub deep', most: set }));
+    const series = (m) => (m.series.length === 1 ? lectures(m.series[0]) : m.series.filter((one) => one.cards.length).map((one) => [
+      row(`#/cards/study/series/${one.id}`, one.name, one.cards, { cls: 'sub', most: set, toggle: folder(one.id, `Lectures in ${one.name}`) }), open.has(one.id) && lectures(one)]));
     const waiting = Object.values(A.counts(A.sortDeck(all, c, now, newLeft))).reduce((a, b) => a + b, 0);
     return [
       pageHead('Cards', waiting ? 'Think of the answer, flip the card, say how it went.' : 'You\'re all caught up. More cards will come back soon.'),
       h('div', { class: 'actions' }, link('#/cards/study/all', waiting ? `Study ${plural(waiting, 'card')}` : 'Study all cards', 'button big')),
+      sortSwitch(),
       h('table', { class: 'decks' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Deck'), ['New', 'Learn', 'Due'].map((x) => h('th', { scope: 'col' }, x)))),
         h('tbody', {}, course.modules.map((m) => [
-          row(`#/cards/study/module/${m.code}`, m.name, m.topics.flatMap((t) => t.cards), { colour: m.colour, toggle: folder(m.code, `Topics in ${m.name}`) }),
-          open.has(m.code) && m.topics.filter((t) => t.cards.length).map((t) => [
-            row(`#/cards/study/topic/${t.id}`, t.name, t.cards, { cls: 'sub', most: set, toggle: folder(t.id, `Lectures in ${t.name}`) }),
-            open.has(t.id) && t.lectures.filter((l) => l.cards.length).map((l) => row(`#/cards/study/lecture/${l.id}`, l.name, l.cards, { cls: 'sub deep', most: set }))])]).flat(2),
+          row(`#/cards/study/module/${m.code}`, m.name, m.topics.flatMap((t) => t.cards), { colour: m.colour, toggle: folder(m.code, `${byLecture() ? 'Lectures' : 'Topics'} in ${m.name}`) }),
+          open.has(m.code) && (byLecture() ? series : topics)(m)]).flat(2),
         mine.length > 0 && row('#/cards/study/mine', 'My cards', mine, { most: set }))),
       tip('cards', `New cards are blue, ones you're still learning are red, and green ones are due for another look. You get ${set} new ones a day from each module, key cards first. Tap a deck to study just that one, or the arrow to see what's inside.`),
       h('div', { class: 'choices two' },

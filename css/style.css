@@ -272,11 +272,18 @@ textarea { resize: vertical; display: block; }
 .notes-module .rows { padding-bottom: 1rem; }
 .notes-module .rows li:last-child { border-bottom: 0; }
 .notes-module summary .hint { grid-column: 1; margin-left: 1.25rem; font-weight: 400; }
-.notes-module section h3 { margin-top: 0.75rem; font-size: 1rem; }
-.notes-module section h3 a { color: var(--muted); }
+.notes-module section :is(h3, h4) { margin: 0.75rem 0 0; font-size: 1rem; }
+.notes-module section :is(h3, h4), .notes-module section :is(h3, h4) a { color: var(--muted); }
 .notes-module section .rows { padding-bottom: 0.5rem; }
 .notes-module section .rows li { justify-content: start; gap: 0.75rem; }
 .notes-module section .rows a { flex: 1; max-width: none; text-align: left; font-size: 1rem; color: var(--action); }
+/* One uni lecture with several pages of notes under it. */
+.notes-module section .rows .split { display: block; padding-top: 0.875rem; }
+.split p { margin: 0; font-weight: 700; }
+.notes-module .rows .split ul { max-width: none; margin: 0; padding: 0 0 0.25rem min(1.25rem, 4vw); list-style: none; color: inherit; text-align: left; }
+.notes-module section .split li { min-height: 2.75rem; border-bottom: 0; }
+/* Sort by topic or lecture. */
+fieldset.sort { max-width: 24rem; margin: 1.5rem 0 1rem; }
 .find { display: grid; gap: 0.375rem; margin-bottom: 0.5rem; }
 .found li { border-bottom: 2px solid var(--line); }
 .found a { display: grid; gap: 0.125rem; padding: 0.75rem 0; color: var(--ink); text-decoration: none; }
@@ -497,10 +504,10 @@ mark { background: var(--gum-soft); color: inherit; border-radius: 0.25rem; box-
 .settings section { display: grid; gap: 0.5rem; justify-items: start; }
 .settings form { display: grid; gap: 0.5rem; width: 100%; justify-items: start; }
 .settings .actions { margin: 0.5rem 0 0; }
-.look fieldset { width: 100%; min-width: 0; margin: 0.75rem 0 0; padding: 0; border: 0; }
-.look legend { padding: 0; margin-bottom: 0.5rem; font-weight: 700; }
-.look label { position: relative; }
-.look input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.look fieldset, .sort { width: 100%; min-width: 0; margin: 0.75rem 0 0; padding: 0; border: 0; }
+.look legend, .sort legend { padding: 0; margin-bottom: 0.5rem; font-weight: 700; }
+.look label, .sort label { position: relative; }
+.look input, .sort input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .look-stage { justify-self: center; }
 .look-stage .mascot { width: 8rem; margin: 1rem 0 0.25rem; }
 .segments > div { display: flex; flex-wrap: wrap; gap: 0.375rem; }
@@ -517,7 +524,7 @@ mark { background: var(--gum-soft); color: inherit; border-radius: 0.25rem; box-
 .wearing .mascot { width: 3.25rem; pointer-events: none; }
 .swatches input:checked + span { font-weight: 700; }
 .swatches input:checked + span .swatch { border-color: var(--ink); }
-.look input:focus-visible + span { outline: 3px solid var(--action); outline-offset: 3px; border-radius: 1.25rem; }
+.look input:focus-visible + span, .sort input:focus-visible + span { outline: 3px solid var(--action); outline-offset: 3px; border-radius: 1.25rem; }
 
 /* Movement. All of it is short, and answers something the student did. Settings and the device can turn it off. */
 .page { animation: appear 0.2s ease-out; }

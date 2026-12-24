@@ -62,6 +62,20 @@ for (const { year, open, semesters } of site?.years || []) {
           if (new Set([q.a, ...(q.x || [])]).size !== 1 + (q.x?.length || 0)) problems.push(`${at}: question ${q.id} repeats an answer`);
         }
       }
+      // Every page of notes has to be found when sorting by lecture.
+      const pages = (m.topics || []).flatMap((t) => (t.lectures || []).map((l) => l.id)), listed = new Set();
+      if (open && semester.open && !m.series?.length) problems.push(`${path}: needs "series", the uni's own lectures`);
+      for (const one of m.series || []) {
+        const at = `${path}, series ${one.id}`;
+        unique(one.id, at);
+        if (!text(one.name) || !one.lectures?.length) problems.push(`${at}: needs a name and lectures`);
+        for (const x of one.lectures || []) {
+          unique(x.id, at);
+          if (!text(x.name) || (x.label !== undefined && !text(x.label)) || !x.from?.length) problems.push(`${at}: "${x.name}" needs a name and the notes it covers ("from")`);
+          for (const id of x.from || []) { listed.add(id); if (!pages.includes(id)) problems.push(`${at}: "${x.name}" points at notes "${id}", which don't exist`); }
+        }
+      }
+      if (m.series?.length) for (const id of pages) if (!listed.has(id)) problems.push(`${path}: notes "${id}" aren't in any series`);
     }
   }
 }

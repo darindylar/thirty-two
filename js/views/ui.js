@@ -18,6 +18,8 @@ export const shortDate = (at) => new Date(at).toLocaleDateString('en-GB', { day:
 
 export const findTopic = (course, id) => L.allTopics(course.modules).find((e) => e.topic.id === id);
 export const findLecture = (course, id) => L.allLectures(course.modules).find((e) => e.lecture.id === id);
+// One of the uni's own lectures, or a whole series of them.
+export const findSeries = (course, id) => L.allSeries(course.modules).flatMap((x) => [x, ...x.lectures]).find((x) => x.id === id);
 export const allCards = (course) => L.allTopics(course.modules).flatMap(({ topic }) => topic.cards);
 export const mistakesIn = (course) => L.allTopics(course.modules).flatMap(({ topic }) => L.mistakes(topic, getState()));
 
@@ -46,6 +48,15 @@ export function bump(change) {
 export function record(q, right) {
   const old = getState().q[q.id] || {};
   save({ q: { [q.id]: { n: (old.n || 0) + 1, r: (old.r || 0) + (right ? 1 : 0), last: right ? 'right' : 'wrong', at: Date.now() } }, ...bump({ q: 1 }) });
+}
+
+// Notes, Questions and Cards can be sorted by topic or by the uni's own lectures. It's one choice for all three, saved in their account.
+export const byLecture = () => getState().settings.sort === 'lecture';
+export function sortSwitch() {
+  const now = byLecture() ? 'lecture' : 'topic';
+  const choose = (id) => { save({ settings: { sort: id } }); document.querySelector('[name="sort"]:checked')?.focus({ preventScroll: true }); }; // The page was drawn again.
+  return h('fieldset', { class: 'segments sort' }, h('legend', {}, 'Sort by'), h('div', {}, [['topic', 'Topic'], ['lecture', 'Lecture']].map(([id, name]) => h('label', {},
+    h('input', { type: 'radio', name: 'sort', value: id, checked: id === now, onchange: () => choose(id) }), h('span', {}, h('span', {}, name))))));
 }
 
 // A short hint from the tooth. "Got it" hides it for good, on every device.

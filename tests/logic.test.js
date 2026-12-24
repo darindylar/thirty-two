@@ -11,6 +11,16 @@ const know = (x, state) => { x.questions.forEach((q) => { state.q[q.id] = { last
 test('every card and question belongs to one lecture', () => {
   for (const part of ['cards', 'questions']) assert.equal(lectures.reduce((n, l) => n + l[part].length, 0), L.allTopics(modules).reduce((n, { topic }) => n + topic[part].length, 0), part);
 });
+test('sorting by lecture finds every page, card and question, under the uni\'s own numbers', () => {
+  const anatomy = L.allSeries(modules).find((x) => x.id === 'anatomy'), two = anatomy.lectures[1];
+  assert.deepEqual(anatomy.lectures.slice(0, 6).map((x) => x.label), [1, 2, 3, 4, 5, 6].map((n) => `Lecture ${n}`));
+  assert.deepEqual([two.title, two.pages.map((p) => p.id)], ['Anatomy lecture 2', ['an-airway', 'an-chest', 'an-heart']]);
+  assert.equal(two.questions.length, two.pages.reduce((n, p) => n + p.questions.length, 0)); assert.ok(two.cards[0].k && two.cards.length > two.questions.length);
+  for (const m of modules) {
+    const pages = L.allLectures([m]).map((x) => x.lecture); assert.deepEqual(L.taughtOrder(m).map((p) => p.id).sort(), pages.map((p) => p.id).sort(), m.name);
+    for (const part of ['cards', 'questions']) for (const x of m.series.flatMap((one) => [one, ...one.lectures])) assert.equal(new Set(x[part].map((c) => c.id)).size, x[part].length, `${x.title} asks each of its ${part} once`);
+  }
+});
 test('a topic is learned when its questions are right and its cards are remembered', () => {
   const t = modules[0].topics[0], state = L.emptyState();
   assert.equal(L.level(t, state), 0); assert.equal(L.started(t, state), false);

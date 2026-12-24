@@ -5575,5 +5575,86 @@
     }
    ]
   }
+ ],
+ "series": [
+  {
+   "id": "enquire",
+   "name": "Enquire",
+   "lectures": [
+    {
+     "id": "enquire-1",
+     "label": "Lecture 1",
+     "name": "Introduction to Enquire",
+     "from": [
+      "enq-intro"
+     ]
+    },
+    {
+     "id": "enquire-2",
+     "label": "Lecture 2",
+     "name": "Population health: health, need and inequalities",
+     "from": [
+      "pop-1",
+      "pop-2"
+     ]
+    },
+    {
+     "id": "enquire-3",
+     "label": "Lecture 3",
+     "name": "Sociology: the sociological imagination and the history of dental professions",
+     "from": [
+      "soc-1",
+      "soc-hist"
+     ]
+    },
+    {
+     "id": "enquire-4",
+     "label": "Lecture 4",
+     "name": "Population health: health promotion and prevention",
+     "from": [
+      "pop-3",
+      "pop-4"
+     ]
+    },
+    {
+     "id": "enquire-5",
+     "label": "Lecture 5",
+     "name": "Sociology: societal changes in understandings of health and oral health",
+     "from": [
+      "soc-2"
+     ]
+    },
+    {
+     "id": "enquire-6",
+     "name": "Revision lecture",
+     "from": [
+      "enq-psych",
+      "enq-research"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge2aid",
+   "name": "Bridge 2 Aid",
+   "lectures": [
+    {
+     "id": "bridge2aid-1",
+     "label": "Session 1",
+     "name": "Communities, social accountability and global health",
+     "from": [
+      "b2a-1"
+     ]
+    },
+    {
+     "id": "bridge2aid-2",
+     "label": "Session 2",
+     "name": "The oral health paradox and community programmes",
+     "from": [
+      "b2a-2"
+     ]
+    }
+   ]
+  }
  ]
 }

@@ -6145,5 +6145,100 @@
     }
    ]
   }
+ ],
+ "series": [
+  {
+   "id": "clinical",
+   "name": "Clinical Skills",
+   "lectures": [
+    {
+     "id": "clinical-1",
+     "label": "Lectures 1 and 2",
+     "name": "Introduction to the module and to clinical dentistry",
+     "from": [
+      "clin-intro"
+     ]
+    },
+    {
+     "id": "clinical-2",
+     "label": "Lecture 3",
+     "name": "Occupational health and wellbeing, and safety from infection in dentistry",
+     "from": [
+      "occ-health"
+     ]
+    },
+    {
+     "id": "clinical-3",
+     "label": "Lecture 4",
+     "name": "Introduction to medical, drug and social history taking 1",
+     "from": [
+      "hist-1",
+      "hist-2"
+     ]
+    },
+    {
+     "id": "clinical-4",
+     "label": "Lecture 5",
+     "name": "Introduction to the mouth in health",
+     "from": [
+      "mouth-health"
+     ]
+    },
+    {
+     "id": "clinical-5",
+     "label": "Lecture 6",
+     "name": "Introduction to periodontal disease 1",
+     "from": [
+      "perio"
+     ]
+    },
+    {
+     "id": "clinical-6",
+     "label": "Lecture 7",
+     "name": "Introduction to dental pathology 1",
+     "from": [
+      "dent-path"
+     ]
+    },
+    {
+     "id": "clinical-7",
+     "label": "Lecture 9",
+     "name": "Dental examination and charting",
+     "from": [
+      "exam-chart"
+     ]
+    },
+    {
+     "id": "clinical-8",
+     "label": "Lecture 10",
+     "name": "Introduction to medical, drug and social history taking 2",
+     "from": [
+      "hist-2"
+     ]
+    },
+    {
+     "id": "clinical-9",
+     "label": "Seminar 1",
+     "name": "CAFS, e-learning and university words",
+     "from": [
+      "uni-terms"
+     ]
+    },
+    {
+     "id": "clinical-10",
+     "name": "Phantom head lab 1",
+     "from": [
+      "phantom"
+     ]
+    },
+    {
+     "id": "clinical-11",
+     "name": "Oral hygiene instruction workbook",
+     "from": [
+      "ohi"
+     ]
+    }
+   ]
+  }
  ]
 }

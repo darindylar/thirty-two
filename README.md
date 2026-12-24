@@ -6,11 +6,13 @@ Run it with `npm start`, then open http://localhost:4173.
 
 ## Changing the content
 
-Each module is one file: `content/year1/semester1/1252.json`. It has a `code`, `name`, `credits`, `colour` and a list of `topics`. Every topic is a tooth. Inside a topic:
+Each module is one file: `content/year1/semester1/1252.json`. It has a `code`, `name`, `credits`, `colour` a list of `topics` and a list of `series`. Every topic is a tooth. Inside a topic:
 
 - `lectures`: the notes. Each lecture has an `id`, a `name` and `parts`. A part can have a `title`, then any of `points` (a list), `steps` (a numbered list), `table` (`head` and `rows`) and `remember` (one tip). The first part is always "The key points". Put `**` around a key term to make it bold. The student can change the notes on the site. Their changes are kept in their account, never in these files.
 - `cards`: flashcards. `f` is the front, `b` is the back and `l` is the lecture they belong to. `"k": 1` makes it a key card, which is shown before the others.
 - `questions`: `q` is the question, `a` the right answer, `x` the four wrong ones, `why` the reason and `l` the lecture. The site shuffles the answers.
+
+`series` is the uni's own lectures, for "Sort by: Lecture" on Notes, Questions and Cards. Each series has an `id`, a `name` (like Anatomy) and `lectures`. Each of those has an `id`, a `name`, a `label` (like "Lecture 2", only when the uni gives a number) and `from`, the ids of the notes it covers. Every page of notes must be in at least one.
 
 The dates and rules of the real exams are in `content/site.json`.
 

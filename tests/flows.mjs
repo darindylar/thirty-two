@@ -112,6 +112,23 @@ await Promise.all([
     const page = await open(browser); await go(page, '#/questions'); await page.click('summary:has-text("Enquire")'); await page.click('text="Health and inequality"'); await page.waitForSelector('text=/1 of 17/');
     await go(page, '#/quiz/topic/heart-blood'); await page.waitForSelector('text=/1 of 20/'); await go(page, '#/quiz/module/1253'); await page.waitForSelector('text=/1 of 20/'); await go(page, '#/quiz/topic/nope'); await page.waitForSelector('text=That page isn\'t here');
   }),
+  check('sort by lecture: one choice for notes, questions and cards, with the uni\'s own numbers, kept after a reload', async () => {
+    const page = await open(browser), texts = (css) => page.locator(css).allTextContents(), sorted = () => page.locator('[name=sort]:checked').getAttribute('value');
+    await go(page, '#/notes'); assert.equal(await sorted(), 'topic'); await page.getByLabel('Lecture', { exact: true }).check();
+    assert.equal(await page.evaluate(() => document.activeElement.value), 'lecture', 'the keyboard stays on the switch');
+    const box = '.notes-module:has(summary:has-text("Dental and Biomedical Sciences"))'; if (!await page.locator(box).getAttribute('open').then((x) => x !== null)) await page.click(`${box} summary`);
+    const anatomy = `${box} section:has(h3:text-is("Anatomy"))`; assert.equal((await texts(`${anatomy} > ul > li`)).length, 8);
+    await page.waitForSelector(`${anatomy} >> text="Lecture 1: Anatomical terminology"`); assert.equal(await page.locator(`${anatomy} li.split:has(p:text-is("Lecture 2: Overview of the respiratory and cardiovascular system")) a`).count(), 3);
+    await page.click(`${anatomy} >> text="Lecture 1: Anatomical terminology"`); await page.waitForSelector('.reading h1, h1'); await page.click('text="All lectures"'); await page.waitForSelector(anatomy);
+    await go(page, '#/questions'); assert.equal(await sorted(), 'lecture'); await page.click('summary:has-text("Dental and Biomedical Sciences")');
+    await page.click('text="Lecture 2: Overview of the respiratory and cardiovascular system"'); await page.waitForSelector('text=/Anatomy lecture 2, 1 of \\d+/');
+    await go(page, '#/questions'); await page.click('.notes-module h4 >> text="Anatomy"'); await page.waitForSelector('text=/Anatomy, 1 of 20/');
+    await go(page, '#/cards'); assert.equal(await sorted(), 'lecture'); await page.click('.toggle[data-id="1252"]'); await page.click('.toggle[data-id="anatomy"]');
+    await page.click('.decks >> text="Lecture 1: Anatomical terminology"'); await page.waitForSelector('.card-front'); await page.waitForSelector('text=/Anatomy lecture 1/');
+    await go(page, '#/cards'); await page.click('.toggle[data-id="1251"]'); await page.waitForSelector('.decks >> text="Lecture 3: Occupational health and wellbeing, and safety from infection in dentistry"'); // One series, so no extra step.
+    await synced(page); await page.reload(); await page.waitForSelector('.decks'); assert.equal(await sorted(), 'lecture'); assert.equal((await saved(page)).settings.sort, 'lecture');
+    await page.getByLabel('Topic', { exact: true }).check(); await go(page, '#/notes'); assert.equal(await sorted(), 'topic'); await go(page, '#/quiz/series/nope'); await page.waitForSelector('text=That page is'); assert.deepEqual(page.problems, []);
+  }),
   check('notes, confidence, name, exam date and hidden tips survive a reload', async () => {
     const page = await open(browser); await write(page, 'an-trigem', 'V3 <b>mandibular</b>'); await page.click('.tip >> text=Got it'); assert.equal(await page.locator('.tip').count(), 0);
     await go(page, '#/topic/mouth-neck'); await page.getByLabel('Shaky').check();
