@@ -36,7 +36,7 @@ export function notesFor(course, q) {
 
 export const today = () => getState().days[dayKey(Date.now())] || {};
 
-// Adds to today's totals: c cards, q questions, n new cards, more extra new cards allowed, b brushes.
+// Adds to today's totals: c cards, q questions, n new cards, b brushes. n1251 and more1251 are the new cards met and the extra ones allowed in one module.
 export function bump(change) {
   const day = { ...today() };
   for (const [k, v] of Object.entries(change)) day[k] = Math.max(0, (day[k] || 0) + v);

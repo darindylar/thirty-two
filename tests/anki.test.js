@@ -36,9 +36,15 @@ test('the deck keeps to the new-card limit and mixes new cards into reviews', ()
   const cards = Array.from({ length: 30 }, (_, i) => ({ id: `n${i}` })).concat(Array.from({ length: 6 }, (_, i) => ({ id: `r${i}` })));
   const states = Object.fromEntries(Array.from({ length: 6 }, (_, i) => [`r${i}`, review(5)]));
   const deck = A.sortDeck(cards, states, noon, 3);
-  assert.deepEqual(A.counts(deck), { fresh: 3, learning: 0, review: 6 }); assert.equal(deck.held, 27);
+  assert.deepEqual(A.counts(deck), { fresh: 3, learning: 0, review: 6 }); assert.equal(deck.held.length, 27);
   assert.deepEqual([0, 1, 2].map((turn) => A.nextCard(deck, states, noon, turn).id[0]), ['r', 'r', 'n']);
   assert.equal(A.sortDeck(cards, states, noon, 0).fresh.length, 0);
+});
+test('each module has its own new-card limit, and so do the student\'s own cards', () => {
+  const cards = ['1251', '1252', undefined].flatMap((m) => Array.from({ length: 5 }, (_, i) => ({ id: `${m}-${i}`, m })));
+  const deck = A.sortDeck(cards, {}, noon, (group) => ({ 1251: 2, 1252: 0, mine: 4 })[group]);
+  assert.deepEqual(deck.fresh.map((c) => c.id), ['1251-0', '1251-1', 'undefined-0', 'undefined-1', 'undefined-2', 'undefined-3']);
+  assert.equal(deck.held.length, 9); assert.equal(A.NEW_PER_DAY, 50);
 });
 test('a learning card shows early only when nothing else is left, up to 20 minutes ahead', () => {
   const learn = (mins) => ({ s: 'learn', step: 1, due: noon + mins * MIN, ivl: 0, ease: 2.5, reps: 1, lapses: 0, at: 0 });

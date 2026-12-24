@@ -20,7 +20,7 @@ export function seed() {
   return {
     settings: { name: 'Sam', examDate: '2027-01-14' }, days,
     q: Object.fromEntries([...topics.filter((t, i) => i % 3 !== 2).flatMap((t, i) => t.questions.slice(0, 4 + (i * 7) % 30).map((q) => q.id)).map(right), ...['an-trigem-q1', 'an-trigem-q2', 'soc-1-q1', 'ecg-q3', 'enamel-q2'].map(wrong)]),
-    c: Object.fromEntries([...topics.filter((t, i) => i % 3 !== 2).flatMap((t, i) => t.cards.slice(0, 10 + (i * 31) % 160)).map((c) => card(c.id, 'review', 9, day + 5)), card('pop-1-1', 'review', 5, day - 1), card('pop-1-2', 'review', 5, day), card('pop-1-3', 'learn', 0, now - 1000)]),
+    c: Object.fromEntries([...topics.filter((t, i) => i % 3 !== 2).flatMap((t, i) => t.cards.slice(0, 10 + (i * 31) % 160)).map((c) => card(c.id, 'review', 9, day + 5)), card('pop-1-1', 'review', 5, day - 1), card('pop-1-3', 'review', 5, day), card('pop-1-4', 'learn', 0, now - 1000)]),
     conf: { 'mouth-neck': { v: 1, at: 1 }, ...Object.fromEntries(topics.slice(0, 5).flatMap((t) => t.lectures).map((l) => [l.id, { read: true, at: 1 }])) },
     notes: { 'an-trigem--the-key-points': { l: 'an-trigem', body: JSON.stringify({ name: 'The key points', parts: [{ points: ['Changed by me'] }] }), base: 'older', at: 1 } },
     mine: { 'my-1': { f: 'My own card', b: 'In my own words', place: '1-1', at: 1 } },

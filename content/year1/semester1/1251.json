@@ -587,34 +587,32 @@
    ],
    "cards": [
     {
-     "id": "clin-intro-1",
-     "l": "clin-intro",
-     "f": "What three things does clinical dentistry do about oral disease?",
-     "b": "Diagnose, treat and prevent it"
-    },
-    {
      "id": "clin-intro-2",
      "l": "clin-intro",
      "f": "Which branch of dentistry corrects misaligned teeth?",
-     "b": "Orthodontics"
+     "b": "Orthodontics",
+     "k": 1
     },
     {
      "id": "clin-intro-3",
      "l": "clin-intro",
      "f": "Which branch of dentistry manages pulp disease and root canal treatment?",
-     "b": "Endodontics"
+     "b": "Endodontics",
+     "k": 1
     },
     {
      "id": "clin-intro-4",
      "l": "clin-intro",
      "f": "Which branch of dentistry replaces teeth with crowns, bridges and dentures?",
-     "b": "Prosthodontics"
+     "b": "Prosthodontics",
+     "k": 1
     },
     {
      "id": "clin-intro-5",
      "l": "clin-intro",
      "f": "Which branch of dentistry manages gum health and disease?",
-     "b": "Periodontics"
+     "b": "Periodontics",
+     "k": 1
     },
     {
      "id": "clin-intro-6",
@@ -632,25 +630,8 @@
      "id": "clin-intro-8",
      "l": "clin-intro",
      "f": "Which four specialties are the restorative ones?",
-     "b": "Endodontics, prosthodontics, periodontics, implantology"
-    },
-    {
-     "id": "clin-intro-9",
-     "l": "clin-intro",
-     "f": "What two specialties make up child-centred dentistry?",
-     "b": "Paediatrics and orthodontics"
-    },
-    {
-     "id": "clin-intro-10",
-     "l": "clin-intro",
-     "f": "What do X-rays and intraoral cameras add to an examination?",
-     "b": "Detail beyond what is visible"
-    },
-    {
-     "id": "clin-intro-11",
-     "l": "clin-intro",
-     "f": "Name three items of PPE used in dentistry.",
-     "b": "Gloves, masks, face shields"
+     "b": "Endodontics, prosthodontics, periodontics, implantology",
+     "k": 1
     },
     {
      "id": "clin-intro-12",
@@ -662,37 +643,21 @@
      "id": "clin-intro-13",
      "l": "clin-intro",
      "f": "What is informed consent?",
-     "b": "The patient understands and agrees to the treatment"
+     "b": "The patient understands and agrees to the treatment",
+     "k": 1
     },
     {
      "id": "clin-intro-14",
      "l": "clin-intro",
      "f": "Which three core ethical principles must dental clinicians uphold?",
-     "b": "Confidentiality, patient autonomy, integrity"
+     "b": "Confidentiality, patient autonomy, integrity",
+     "k": 1
     },
     {
      "id": "clin-intro-15",
      "l": "clin-intro",
      "f": "Which three things define professional conduct?",
      "b": "Honesty, accountability, commitment to lifelong learning"
-    },
-    {
-     "id": "clin-intro-16",
-     "l": "clin-intro",
-     "f": "What is the benefit of teledentistry?",
-     "b": "Remote consultations, giving better access in underserved areas"
-    },
-    {
-     "id": "clin-intro-17",
-     "l": "clin-intro",
-     "f": "What do intraoral scanners and 3D printing improve?",
-     "b": "Precision and efficiency"
-    },
-    {
-     "id": "clin-intro-18",
-     "l": "clin-intro",
-     "f": "How can AI help in dentistry?",
-     "b": "Earlier disease detection and better treatment planning"
     },
     {
      "id": "clin-intro-19",
@@ -707,28 +672,17 @@
      "b": "The GDC Safe Practitioner standard"
     },
     {
-     "id": "clin-intro-21",
-     "l": "clin-intro",
-     "f": "Which four e-lfh courses are mandatory in Year 1?",
-     "b": "Data Security Awareness; Fire Safety; Infection Prevention and Control Level 1; Health, Safety and Welfare"
-    },
-    {
      "id": "clin-intro-22",
      "l": "clin-intro",
      "f": "What four words describe a mitigating circumstance?",
      "b": "Exceptional, short-term, unforeseen, unpreventable"
     },
     {
-     "id": "clin-intro-23",
-     "l": "clin-intro",
-     "f": "What does PPE stand for?",
-     "b": "Personal protective equipment"
-    },
-    {
      "id": "uni-terms-1",
      "l": "uni-terms",
      "f": "What is the difference between formative and summative assessment?",
-     "b": "Formative is practice and doesn't count; summative counts"
+     "b": "Formative is practice and doesn't count; summative counts",
+     "k": 1
     },
     {
      "id": "uni-terms-2",
@@ -737,52 +691,18 @@
      "b": "Deadlines, marking criteria and submission requirements"
     },
     {
-     "id": "uni-terms-3",
-     "l": "uni-terms",
-     "f": "What is a capped mark?",
-     "b": "A limit on the mark you can get in a resit"
-    },
-    {
-     "id": "uni-terms-4",
-     "l": "uni-terms",
-     "f": "What do credits measure?",
-     "b": "How much work a module involves"
-    },
-    {
-     "id": "uni-terms-5",
-     "l": "uni-terms",
-     "f": "How many credits do most undergraduates take a year?",
-     "b": "120"
-    },
-    {
-     "id": "uni-terms-6",
-     "l": "uni-terms",
-     "f": "What are contact hours?",
-     "b": "Scheduled teaching time with staff"
-    },
-    {
-     "id": "uni-terms-7",
-     "l": "uni-terms",
-     "f": "On what grounds can you appeal an academic decision?",
-     "b": "Strict ones, such as procedural error or bias"
-    },
-    {
      "id": "uni-terms-8",
      "l": "uni-terms",
      "f": "What does CAFS stand for?",
-     "b": "Continual Assessment and Feedback System"
+     "b": "Continual Assessment and Feedback System",
+     "k": 1
     },
     {
      "id": "uni-terms-9",
      "l": "uni-terms",
      "f": "What is CAFS used for?",
-     "b": "Portfolio, feedback, reflection, clinical experience and attendance"
-    },
-    {
-     "id": "uni-terms-10",
-     "l": "uni-terms",
-     "f": "What is Minerva used for?",
-     "b": "Learning content, announcements and assessment information"
+     "b": "Portfolio, feedback, reflection, clinical experience and attendance",
+     "k": 1
     },
     {
      "id": "uni-terms-11",
@@ -791,64 +711,16 @@
      "b": "It is a professionalism issue and prevents progression"
     },
     {
-     "id": "uni-terms-12",
-     "l": "uni-terms",
-     "f": "What do multiple choice questions generally test?",
-     "b": "Recall of information"
-    },
-    {
      "id": "uni-terms-13",
      "l": "uni-terms",
      "f": "Who should you ask about a module's content or assessment?",
      "b": "The module leader"
     },
     {
-     "id": "uni-terms-14",
-     "l": "uni-terms",
-     "f": "What does Denstudy help with?",
-     "b": "Academic writing, referencing, time management, revision and exam skills"
-    },
-    {
-     "id": "uni-terms-15",
-     "l": "uni-terms",
-     "f": "What does PASS stand for at university?",
-     "b": "Peer Assisted Study Sessions"
-    },
-    {
-     "id": "uni-terms-16",
-     "l": "uni-terms",
-     "f": "Why tell student support about a health problem early?",
-     "b": "Adjustments and referrals can take time to arrange"
-    },
-    {
      "id": "uni-terms-17",
      "l": "uni-terms",
      "f": "What makes reflection most useful?",
      "b": "Being personal to you"
-    },
-    {
-     "id": "uni-terms-18",
-     "l": "uni-terms",
-     "f": "What is a Parent School?",
-     "b": "The School that looks after your degree, such as records and progression"
-    },
-    {
-     "id": "uni-terms-19",
-     "l": "uni-terms",
-     "f": "What is a module handbook for?",
-     "b": "Showing the content, objectives, reading list and assessments of a module"
-    },
-    {
-     "id": "uni-terms-20",
-     "l": "uni-terms",
-     "f": "Which texts on a reading list should you read first?",
-     "b": "The core readings"
-    },
-    {
-     "id": "uni-terms-21",
-     "l": "uni-terms",
-     "f": "What is Athena SWAN?",
-     "b": "A charter that promotes equality, diversity and inclusion in higher education and research"
     }
    ],
    "questions": [
@@ -1270,31 +1142,21 @@
      "id": "occ-health-1",
      "l": "occ-health",
      "f": "Which three viruses are the main blood-borne viruses for dental staff?",
-     "b": "Hepatitis B, hepatitis C and HIV"
-    },
-    {
-     "id": "occ-health-2",
-     "l": "occ-health",
-     "f": "What two sides of the health and work link does occupational health look at?",
-     "b": "The effects of health on work, and of work on health"
+     "b": "Hepatitis B, hepatitis C and HIV",
+     "k": 1
     },
     {
      "id": "occ-health-3",
      "l": "occ-health",
      "f": "Which two pieces of law make staff protection a requirement?",
-     "b": "HASAWA and COSHH"
+     "b": "HASAWA and COSHH",
+     "k": 1
     },
     {
      "id": "occ-health-4",
      "l": "occ-health",
      "f": "Which vaccines are recommended for healthcare workers?",
      "b": "MMR, varicella, BCG, hepatitis B, influenza and routine childhood vaccines"
-    },
-    {
-     "id": "occ-health-5",
-     "l": "occ-health",
-     "f": "What does the BCG vaccine protect against?",
-     "b": "Tuberculosis"
     },
     {
      "id": "occ-health-6",
@@ -1306,19 +1168,15 @@
      "id": "occ-health-7",
      "l": "occ-health",
      "f": "What does EPP stand for?",
-     "b": "Exposure prone procedure"
-    },
-    {
-     "id": "occ-health-8",
-     "l": "occ-health",
-     "f": "What does BBV stand for?",
-     "b": "Blood-borne virus"
+     "b": "Exposure prone procedure",
+     "k": 1
     },
     {
      "id": "occ-health-9",
      "l": "occ-health",
      "f": "What are the three routes of blood-borne virus transmission?",
-     "b": "Blood to blood, sexual contact, and occupational"
+     "b": "Blood to blood, sexual contact, and occupational",
+     "k": 1
     },
     {
      "id": "occ-health-10",
@@ -1342,13 +1200,15 @@
      "id": "occ-health-13",
      "l": "occ-health",
      "f": "What is the risk of hepatitis B after a high-risk injury if you are not immune?",
-     "b": "Up to 1 in 3"
+     "b": "Up to 1 in 3",
+     "k": 1
     },
     {
      "id": "occ-health-14",
      "l": "occ-health",
      "f": "What is the risk of hepatitis C after a needlestick from an infectious source?",
-     "b": "3 in 100 (about 1 in 30)"
+     "b": "3 in 100 (about 1 in 30)",
+     "k": 1
     },
     {
      "id": "occ-health-15",
@@ -1360,13 +1220,15 @@
      "id": "occ-health-16",
      "l": "occ-health",
      "f": "When are the three hepatitis B vaccine doses given?",
-     "b": "At 0, 1 and 2 months"
+     "b": "At 0, 1 and 2 months",
+     "k": 1
     },
     {
      "id": "occ-health-17",
      "l": "occ-health",
      "f": "When is the antibody response checked after hepatitis B vaccination?",
-     "b": "4–8 weeks after the third dose"
+     "b": "4–8 weeks after the third dose",
+     "k": 1
     },
     {
      "id": "occ-health-18",
@@ -1384,19 +1246,22 @@
      "id": "occ-health-20",
      "l": "occ-health",
      "f": "What anti-HBs level counts as immune with nothing more needed?",
-     "b": "100 mIU/ml or more"
+     "b": "100 mIU/ml or more",
+     "k": 1
     },
     {
      "id": "occ-health-21",
      "l": "occ-health",
      "f": "What happens if your anti-HBs level is 10–99 mIU/ml?",
-     "b": "You get a booster straight away and count as a responder"
+     "b": "You get a booster straight away and count as a responder",
+     "k": 1
     },
     {
      "id": "occ-health-22",
      "l": "occ-health",
      "f": "What anti-HBs level counts as a non-response?",
-     "b": "Below 10 mIU/ml"
+     "b": "Below 10 mIU/ml",
+     "k": 1
     },
     {
      "id": "occ-health-23",
@@ -1408,7 +1273,8 @@
      "id": "occ-health-24",
      "l": "occ-health",
      "f": "What protects a hepatitis B non-responder after exposure?",
-     "b": "Hepatitis B immunoglobulin (HBIG)"
+     "b": "Hepatitis B immunoglobulin (HBIG)",
+     "k": 1
     },
     {
      "id": "occ-health-25",
@@ -1420,7 +1286,8 @@
      "id": "occ-health-26",
      "l": "occ-health",
      "f": "Is there a vaccine or PEP for hepatitis C?",
-     "b": "No, neither"
+     "b": "No, neither",
+     "k": 1
     },
     {
      "id": "occ-health-27",
@@ -1438,25 +1305,14 @@
      "id": "occ-health-29",
      "l": "occ-health",
      "f": "What viral load must a healthcare worker with HIV on treatment have to do EPPs?",
-     "b": "Below 200 copies/ml"
+     "b": "Below 200 copies/ml",
+     "k": 1
     },
     {
      "id": "occ-health-30",
      "l": "occ-health",
      "f": "How often is viral load checked in a healthcare worker with HIV who does EPPs?",
      "b": "Every 3 months"
-    },
-    {
-     "id": "occ-health-31",
-     "l": "occ-health",
-     "f": "Which register must a healthcare worker with HIV who does EPPs be on?",
-     "b": "UKAP Occupational Health Monitoring Register (UKAP-OHR)"
-    },
-    {
-     "id": "occ-health-32",
-     "l": "occ-health",
-     "f": "What does cART stand for?",
-     "b": "Combination antiretroviral therapy"
     },
     {
      "id": "occ-health-33",
@@ -1474,7 +1330,8 @@
      "id": "occ-health-35",
      "l": "occ-health",
      "f": "Name things you must never do to a used needle.",
-     "b": "Re-sheath, recap, bend, break or take it apart"
+     "b": "Re-sheath, recap, bend, break or take it apart",
+     "k": 1
     },
     {
      "id": "occ-health-36",
@@ -1489,12 +1346,6 @@
      "b": "Do not overfill it, and never take anything out"
     },
     {
-     "id": "occ-health-38",
-     "l": "occ-health",
-     "f": "Which five kinds of health problem are healthcare workers at higher risk of?",
-     "b": "Mental health, skin disease, infections, musculoskeletal problems, allergy"
-    },
-    {
      "id": "occ-health-39",
      "l": "occ-health",
      "f": "How long must a cough last to suggest TB?",
@@ -1505,30 +1356,6 @@
      "l": "occ-health",
      "f": "Which symptoms besides a cough might suggest TB?",
      "b": "Unexplained fever, weight loss, malaise"
-    },
-    {
-     "id": "occ-health-41",
-     "l": "occ-health",
-     "f": "What should you do if you are unwell and unfit for work?",
-     "b": "Tell your supervisor, stay away, and get advice"
-    },
-    {
-     "id": "occ-health-42",
-     "l": "occ-health",
-     "f": "What two things should you not do about your own health?",
-     "b": "Treat yourself, or judge your own fitness for work"
-    },
-    {
-     "id": "occ-health-43",
-     "l": "occ-health",
-     "f": "In what three ways can a student get to occupational health?",
-     "b": "Dental school referral, self-referral, or through a GP"
-    },
-    {
-     "id": "occ-health-44",
-     "l": "occ-health",
-     "f": "Is occupational health a GP service?",
-     "b": "No"
     }
    ],
    "questions": [
@@ -2259,88 +2086,74 @@
    ],
    "cards": [
     {
-     "id": "mouth-health-1",
-     "l": "mouth-health",
-     "f": "What does \"the mouth is a mirror of the body\" mean?",
-     "b": "The oral cavity often reflects systemic health, so oral changes can point to underlying conditions"
-    },
-    {
      "id": "mouth-health-2",
      "l": "mouth-health",
      "f": "Which two changes in the mouth are linked to diabetes?",
-     "b": "More risk of periodontal disease, and poorer healing"
+     "b": "More risk of periodontal disease, and poorer healing",
+     "k": 1
     },
     {
      "id": "mouth-health-3",
      "l": "mouth-health",
      "f": "Which two mouth signs can vitamin deficiencies cause?",
-     "b": "Glossitis and angular cheilitis"
+     "b": "Glossitis and angular cheilitis",
+     "k": 1
     },
     {
      "id": "mouth-health-4",
      "l": "mouth-health",
      "f": "Which two mouth signs are linked to HIV/AIDS?",
-     "b": "Oral candidiasis and Kaposi's sarcoma lesions"
-    },
-    {
-     "id": "mouth-health-5",
-     "l": "mouth-health",
-     "f": "How do dental professionals help with systemic disease?",
-     "b": "They can spot early signs in the mouth, leading to timely referral and management"
+     "b": "Oral candidiasis and Kaposi's sarcoma lesions",
+     "k": 1
     },
     {
      "id": "mouth-health-6",
      "l": "mouth-health",
      "f": "Name the five functions of the oral cavity.",
-     "b": "Mastication, initial digestion, speech, protection, and sensation including taste"
-    },
-    {
-     "id": "mouth-health-7",
-     "l": "mouth-health",
-     "f": "Which part of saliva starts digestion in the mouth?",
-     "b": "Salivary enzymes"
-    },
-    {
-     "id": "mouth-health-8",
-     "l": "mouth-health",
-     "f": "What two things give the mouth its protective function?",
-     "b": "A physical barrier, and components of saliva"
+     "b": "Mastication, initial digestion, speech, protection, and sensation including taste",
+     "k": 1
     },
     {
      "id": "mouth-health-9",
      "l": "mouth-health",
      "f": "What forms the anterior boundary of the oral cavity?",
-     "b": "The lips"
+     "b": "The lips",
+     "k": 1
     },
     {
      "id": "mouth-health-10",
      "l": "mouth-health",
      "f": "What forms the posterior boundary of the oral cavity?",
-     "b": "The oropharyngeal isthmus, including the palatoglossal arches"
+     "b": "The oropharyngeal isthmus, including the palatoglossal arches",
+     "k": 1
     },
     {
      "id": "mouth-health-11",
      "l": "mouth-health",
      "f": "What forms the roof of the oral cavity?",
-     "b": "The hard palate (front) and soft palate (back)"
+     "b": "The hard palate (front) and soft palate (back)",
+     "k": 1
     },
     {
      "id": "mouth-health-12",
      "l": "mouth-health",
      "f": "What forms the floor of the oral cavity?",
-     "b": "The tongue and the floor of the mouth, supported by the mylohyoid muscles"
+     "b": "The tongue and the floor of the mouth, supported by the mylohyoid muscles",
+     "k": 1
     },
     {
      "id": "mouth-health-13",
      "l": "mouth-health",
      "f": "What forms the lateral boundaries of the oral cavity?",
-     "b": "The cheeks (buccal mucosa) and the alveolar processes of the maxilla and mandible"
+     "b": "The cheeks (buccal mucosa) and the alveolar processes of the maxilla and mandible",
+     "k": 1
     },
     {
      "id": "mouth-health-14",
      "l": "mouth-health",
      "f": "Where is the oral vestibule?",
-     "b": "Outside the dental arches but inside the lips and cheeks"
+     "b": "Outside the dental arches but inside the lips and cheeks",
+     "k": 1
     },
     {
      "id": "mouth-health-15",
@@ -2349,16 +2162,11 @@
      "b": "Lips in front, teeth and gingiva behind"
     },
     {
-     "id": "mouth-health-16",
-     "l": "mouth-health",
-     "f": "What forms the superior and inferior boundaries of the vestibule?",
-     "b": "The alveolar ridges of the maxilla and mandible"
-    },
-    {
      "id": "mouth-health-17",
      "l": "mouth-health",
      "f": "Which salivary duct opens into the vestibule?",
-     "b": "The parotid duct (Stensen's duct)"
+     "b": "The parotid duct (Stensen's duct)",
+     "k": 1
     },
     {
      "id": "mouth-health-18",
@@ -2400,13 +2208,8 @@
      "id": "mouth-health-24",
      "l": "mouth-health",
      "f": "Why are some tablets placed under the tongue?",
-     "b": "The mucosa of the floor of the mouth is thin and highly vascular, so drugs are absorbed quickly"
-    },
-    {
-     "id": "mouth-health-25",
-     "l": "mouth-health",
-     "f": "What are the sublingual folds?",
-     "b": "Raised ridges on either side of the midline of the floor of the mouth"
+     "b": "The mucosa of the floor of the mouth is thin and highly vascular, so drugs are absorbed quickly",
+     "k": 1
     },
     {
      "id": "mouth-health-26",
@@ -2424,13 +2227,15 @@
      "id": "mouth-health-28",
      "l": "mouth-health",
      "f": "What is the V-shaped groove across the tongue called?",
-     "b": "The sulcus terminalis"
+     "b": "The sulcus terminalis",
+     "k": 1
     },
     {
      "id": "mouth-health-29",
      "l": "mouth-health",
      "f": "How much of the tongue lies in the oral cavity?",
-     "b": "The anterior two-thirds"
+     "b": "The anterior two-thirds",
+     "k": 1
     },
     {
      "id": "mouth-health-30",
@@ -2442,19 +2247,8 @@
      "id": "mouth-health-31",
      "l": "mouth-health",
      "f": "Give the four signs of healthy gingiva.",
-     "b": "Pink, stippled, knife-edge papillae, no bleeding on gentle probing"
-    },
-    {
-     "id": "mouth-health-32",
-     "l": "mouth-health",
-     "f": "What do healthy lips feel like?",
-     "b": "Smooth, soft, moist and supple"
-    },
-    {
-     "id": "mouth-health-33",
-     "l": "mouth-health",
-     "f": "Why is healthy oral mucosa pink?",
-     "b": "It has a good blood supply"
+     "b": "Pink, stippled, knife-edge papillae, no bleeding on gentle probing",
+     "k": 1
     },
     {
      "id": "mouth-health-34",
@@ -2475,34 +2269,10 @@
      "b": "About 2 weeks"
     },
     {
-     "id": "mouth-health-37",
-     "l": "mouth-health",
-     "f": "What does erythema mean?",
-     "b": "Redness"
-    },
-    {
-     "id": "mouth-health-38",
-     "l": "mouth-health",
-     "f": "What are the two main reasons to learn normal oral anatomy?",
-     "b": "To identify what is abnormal, and to help you plan treatment"
-    },
-    {
      "id": "exam-chart-1",
      "l": "exam-chart",
      "f": "Give four reasons for charting teeth.",
      "b": "An accurate picture of the dentition, identifying the correct tooth, a universal language for the team, forensic analysis"
-    },
-    {
-     "id": "exam-chart-2",
-     "l": "exam-chart",
-     "f": "Why is charting part of risk management?",
-     "b": "It identifies the correct tooth for treatment"
-    },
-    {
-     "id": "exam-chart-3",
-     "l": "exam-chart",
-     "f": "Why are dental records useful for identifying people after a disaster?",
-     "b": "Teeth do not deteriorate quickly and dental work is unique to each person"
     },
     {
      "id": "exam-chart-4",
@@ -2514,13 +2284,15 @@
      "id": "exam-chart-5",
      "l": "exam-chart",
      "f": "What does a baseline dental charting record?",
-     "b": "The teeth present today, existing restorations, and decay or treatment needed"
+     "b": "The teeth present today, existing restorations, and decay or treatment needed",
+     "k": 1
     },
     {
      "id": "exam-chart-6",
      "l": "exam-chart",
      "f": "Which probe is used for an initial examination of teeth and gums?",
-     "b": "The WHO 621, which is blunt and ball-ended"
+     "b": "The WHO 621, which is blunt and ball-ended",
+     "k": 1
     },
     {
      "id": "exam-chart-7",
@@ -2532,7 +2304,8 @@
      "id": "exam-chart-8",
      "l": "exam-chart",
      "f": "By what age have all the primary teeth usually erupted?",
-     "b": "3 years"
+     "b": "3 years",
+     "k": 1
     },
     {
      "id": "exam-chart-9",
@@ -2544,25 +2317,22 @@
      "id": "exam-chart-10",
      "l": "exam-chart",
      "f": "Which letters are the incisors in the primary dentition?",
-     "b": "A and B"
+     "b": "A and B",
+     "k": 1
     },
     {
      "id": "exam-chart-11",
      "l": "exam-chart",
      "f": "Which letter is the primary canine?",
-     "b": "C"
+     "b": "C",
+     "k": 1
     },
     {
      "id": "exam-chart-12",
      "l": "exam-chart",
      "f": "Which letters are the primary molars?",
-     "b": "D and E"
-    },
-    {
-     "id": "exam-chart-13",
-     "l": "exam-chart",
-     "f": "What does exfoliate mean for a tooth?",
-     "b": "To be shed"
+     "b": "D and E",
+     "k": 1
     },
     {
      "id": "exam-chart-14",
@@ -2574,7 +2344,8 @@
      "id": "exam-chart-15",
      "l": "exam-chart",
      "f": "Which tooth notation is preferred in the UK?",
-     "b": "Zsigmondy-Palmer (such as UR1)"
+     "b": "Zsigmondy-Palmer (such as UR1)",
+     "k": 1
     },
     {
      "id": "exam-chart-16",
@@ -2586,7 +2357,8 @@
      "id": "exam-chart-17",
      "l": "exam-chart",
      "f": "What do the two digits mean in FDI notation?",
-     "b": "First is the quadrant, second is the tooth"
+     "b": "First is the quadrant, second is the tooth",
+     "k": 1
     },
     {
      "id": "exam-chart-18",
@@ -2607,40 +2379,39 @@
      "b": "36"
     },
     {
-     "id": "exam-chart-21",
-     "l": "exam-chart",
-     "f": "What is LR7 in FDI notation?",
-     "b": "47"
-    },
-    {
      "id": "exam-chart-22",
      "l": "exam-chart",
      "f": "Which FDI numbers are the four permanent quadrants?",
-     "b": "1 upper right, 2 upper left, 3 lower left, 4 lower right"
+     "b": "1 upper right, 2 upper left, 3 lower left, 4 lower right",
+     "k": 1
     },
     {
      "id": "exam-chart-23",
      "l": "exam-chart",
      "f": "Which FDI numbers are the four primary quadrants?",
-     "b": "5 upper right, 6 upper left, 7 lower left, 8 lower right"
+     "b": "5 upper right, 6 upper left, 7 lower left, 8 lower right",
+     "k": 1
     },
     {
      "id": "exam-chart-24",
      "l": "exam-chart",
      "f": "Whose left and right are used in charting?",
-     "b": "The patient's"
+     "b": "The patient's",
+     "k": 1
     },
     {
      "id": "exam-chart-25",
      "l": "exam-chart",
      "f": "Which tooth surface faces the midline?",
-     "b": "Mesial"
+     "b": "Mesial",
+     "k": 1
     },
     {
      "id": "exam-chart-26",
      "l": "exam-chart",
      "f": "Which tooth surface faces away from the midline?",
-     "b": "Distal"
+     "b": "Distal",
+     "k": 1
     },
     {
      "id": "exam-chart-27",
@@ -2658,19 +2429,15 @@
      "id": "exam-chart-29",
      "l": "exam-chart",
      "f": "What is the difference between buccal and labial surfaces?",
-     "b": "Buccal faces the cheek (molars, premolars); labial faces the lips (incisors, canines)"
+     "b": "Buccal faces the cheek (molars, premolars); labial faces the lips (incisors, canines)",
+     "k": 1
     },
     {
      "id": "exam-chart-30",
      "l": "exam-chart",
      "f": "What is the difference between palatal and lingual surfaces?",
-     "b": "Palatal is next to the palate (upper teeth); lingual faces the tongue (lower teeth)"
-    },
-    {
-     "id": "exam-chart-31",
-     "l": "exam-chart",
-     "f": "Where is the cervical area of a tooth?",
-     "b": "At its neck"
+     "b": "Palatal is next to the palate (upper teeth); lingual faces the tongue (lower teeth)",
+     "k": 1
     },
     {
      "id": "exam-chart-32",
@@ -2679,58 +2446,46 @@
      "b": "Mesial occlusal distal"
     },
     {
-     "id": "exam-chart-33",
-     "l": "exam-chart",
-     "f": "What does MOP mean?",
-     "b": "Mesial occlusal palatal"
-    },
-    {
-     "id": "exam-chart-34",
-     "l": "exam-chart",
-     "f": "What does DO mean on a chart?",
-     "b": "Distal occlusal"
-    },
-    {
      "id": "exam-chart-35",
      "l": "exam-chart",
      "f": "What are the four steps of charting a tooth?",
-     "b": "Quadrant, tooth, surfaces, then sound, restored or diseased"
-    },
-    {
-     "id": "exam-chart-36",
-     "l": "exam-chart",
-     "f": "How do you avoid errors when calling out a chart?",
-     "b": "The colleague repeats each finding back, and you check after each quadrant"
+     "b": "Quadrant, tooth, surfaces, then sound, restored or diseased",
+     "k": 1
     },
     {
      "id": "exam-chart-37",
      "l": "exam-chart",
      "f": "On a dental chart, what does an open circle show?",
-     "b": "A cavity"
+     "b": "A cavity",
+     "k": 1
     },
     {
      "id": "exam-chart-38",
      "l": "exam-chart",
      "f": "On a dental chart, what does a filled-in dot show?",
-     "b": "A restoration"
+     "b": "A restoration",
+     "k": 1
     },
     {
      "id": "exam-chart-39",
      "l": "exam-chart",
      "f": "On a dental chart, what does # mean?",
-     "b": "The tooth is fractured"
+     "b": "The tooth is fractured",
+     "k": 1
     },
     {
      "id": "exam-chart-40",
      "l": "exam-chart",
      "f": "On a dental chart, what does one diagonal line mean?",
-     "b": "Tooth to be extracted"
+     "b": "Tooth to be extracted",
+     "k": 1
     },
     {
      "id": "exam-chart-41",
      "l": "exam-chart",
      "f": "On a dental chart, what does an X through a tooth mean?",
-     "b": "Tooth recently extracted"
+     "b": "Tooth recently extracted",
+     "k": 1
     },
     {
      "id": "exam-chart-42",
@@ -2781,12 +2536,6 @@
      "b": "Porcelain bonded crown"
     },
     {
-     "id": "exam-chart-50",
-     "l": "exam-chart",
-     "f": "What does PJC mean on a dental chart?",
-     "b": "Porcelain jacket crown"
-    },
-    {
      "id": "exam-chart-51",
      "l": "exam-chart",
      "f": "What does FGC mean on a dental chart?",
@@ -2811,16 +2560,11 @@
      "b": "Tooth partially erupted"
     },
     {
-     "id": "exam-chart-55",
-     "l": "exam-chart",
-     "f": "What does IMP mean on a dental chart?",
-     "b": "Implant"
-    },
-    {
      "id": "exam-chart-56",
      "l": "exam-chart",
      "f": "What five things go in a full periodontal charting?",
-     "b": "6-point pocket depths, bleeding on probing, recession, furcation grade, mobility score"
+     "b": "6-point pocket depths, bleeding on probing, recession, furcation grade, mobility score",
+     "k": 1
     },
     {
      "id": "exam-chart-57",
@@ -2838,7 +2582,8 @@
      "id": "exam-chart-59",
      "l": "exam-chart",
      "f": "How are furcation involvement and mobility scored?",
-     "b": "Furcation grade I to IV; mobility I to III"
+     "b": "Furcation grade I to IV; mobility I to III",
+     "k": 1
     }
    ],
    "questions": [
@@ -3522,22 +3267,18 @@
    ],
    "cards": [
     {
-     "id": "perio-1",
-     "l": "perio",
-     "f": "What is periodontology?",
-     "b": "The dental specialty concerned with diseases of the supporting tissues of the teeth"
-    },
-    {
      "id": "perio-2",
      "l": "perio",
      "f": "Name the four parts of the periodontium.",
-     "b": "Gingiva, periodontal ligament, cementum, alveolar bone"
+     "b": "Gingiva, periodontal ligament, cementum, alveolar bone",
+     "k": 1
     },
     {
      "id": "perio-3",
      "l": "perio",
      "f": "Give the main functions of the periodontium.",
-     "b": "Holds the teeth in place, absorbs occlusal forces, sensory and nutritive, regenerative, protective"
+     "b": "Holds the teeth in place, absorbs occlusal forces, sensory and nutritive, regenerative, protective",
+     "k": 1
     },
     {
      "id": "perio-4",
@@ -3549,7 +3290,8 @@
      "id": "perio-5",
      "l": "perio",
      "f": "How deep is a healthy gingival sulcus?",
-     "b": "1–2 mm"
+     "b": "1–2 mm",
+     "k": 1
     },
     {
      "id": "perio-6",
@@ -3561,25 +3303,14 @@
      "id": "perio-7",
      "l": "perio",
      "f": "What is the attached gingiva?",
-     "b": "Mucoperiosteum bound to bone"
+     "b": "Mucoperiosteum bound to bone",
+     "k": 1
     },
     {
      "id": "perio-8",
      "l": "perio",
      "f": "What lies on each side of the mucogingival junction?",
      "b": "Attached gingiva and alveolar mucosa"
-    },
-    {
-     "id": "perio-9",
-     "l": "perio",
-     "f": "What two tissues make up the gingiva under the microscope?",
-     "b": "Epithelium and connective tissue"
-    },
-    {
-     "id": "perio-10",
-     "l": "perio",
-     "f": "What does CEJ stand for?",
-     "b": "Cement-enamel junction"
     },
     {
      "id": "perio-11",
@@ -3591,25 +3322,15 @@
      "id": "perio-12",
      "l": "perio",
      "f": "Name the six principal fibre groups of the periodontal ligament.",
-     "b": "Alveolar crest, transeptal, oblique, horizontal, apical, inter-radicular"
-    },
-    {
-     "id": "perio-13",
-     "l": "perio",
-     "f": "What is the alveolar process?",
-     "b": "The part of the maxilla and mandible that forms and supports the tooth sockets"
-    },
-    {
-     "id": "perio-14",
-     "l": "perio",
-     "f": "Which two types of bone make up the alveolar process?",
-     "b": "Compact and cancellous"
+     "b": "Alveolar crest, transeptal, oblique, horizontal, apical, inter-radicular",
+     "k": 1
     },
     {
      "id": "perio-15",
      "l": "perio",
      "f": "What is the primary cause of periodontal disease?",
-     "b": "Microbial plaque"
+     "b": "Microbial plaque",
+     "k": 1
     },
     {
      "id": "perio-16",
@@ -3621,13 +3342,15 @@
      "id": "perio-17",
      "l": "perio",
      "f": "Give a local risk factor for periodontal disease.",
-     "b": "Subgingival calculus"
+     "b": "Subgingival calculus",
+     "k": 1
     },
     {
      "id": "perio-18",
      "l": "perio",
      "f": "Give three systemic risk factors for periodontal disease.",
-     "b": "Smoking, poorly controlled diabetes, stress"
+     "b": "Smoking, poorly controlled diabetes, stress",
+     "k": 1
     },
     {
      "id": "perio-19",
@@ -3636,40 +3359,32 @@
      "b": "Extracellular polymeric substances"
     },
     {
-     "id": "perio-20",
-     "l": "perio",
-     "f": "Where does the matrix of dental plaque come from?",
-     "b": "Bacteria and saliva"
-    },
-    {
      "id": "perio-21",
      "l": "perio",
      "f": "Which bacteria dominate supragingival plaque?",
-     "b": "Gram-positive cocci and rods"
+     "b": "Gram-positive cocci and rods",
+     "k": 1
     },
     {
      "id": "perio-22",
      "l": "perio",
      "f": "Which bacteria dominate subgingival plaque?",
-     "b": "Gram-negative rods and spirochetes"
+     "b": "Gram-negative rods and spirochetes",
+     "k": 1
     },
     {
      "id": "perio-23",
      "l": "perio",
      "f": "Is supragingival plaque aerobic or anaerobic?",
-     "b": "Aerobic, unless the layer is thick"
+     "b": "Aerobic, unless the layer is thick",
+     "k": 1
     },
     {
      "id": "perio-24",
      "l": "perio",
      "f": "Is subgingival plaque aerobic or anaerobic?",
-     "b": "Highly anaerobic"
-    },
-    {
-     "id": "perio-25",
-     "l": "perio",
-     "f": "How does species variety differ above and below the gum?",
-     "b": "Above: little at first, then increases. Below: great"
+     "b": "Highly anaerobic",
+     "k": 1
     },
     {
      "id": "perio-26",
@@ -3711,13 +3426,15 @@
      "id": "perio-32",
      "l": "perio",
      "f": "Which is reversible: gingivitis or periodontitis?",
-     "b": "Gingivitis"
+     "b": "Gingivitis",
+     "k": 1
     },
     {
      "id": "perio-33",
      "l": "perio",
      "f": "Does gingivitis always become periodontitis?",
-     "b": "No, it may progress but this is not inevitable"
+     "b": "No, it may progress but this is not inevitable",
+     "k": 1
     },
     {
      "id": "perio-34",
@@ -3729,49 +3446,43 @@
      "id": "perio-35",
      "l": "perio",
      "f": "What are the clinical features of plaque-induced gingivitis?",
-     "b": "Red, swollen, bleeding gingiva with blunted papillae and loss of contour"
+     "b": "Red, swollen, bleeding gingiva with blunted papillae and loss of contour",
+     "k": 1
     },
     {
      "id": "perio-36",
      "l": "perio",
      "f": "What is a false pocket?",
-     "b": "A pocket in gingivitis that is not linked to bone loss"
-    },
-    {
-     "id": "perio-37",
-     "l": "perio",
-     "f": "Name some bacteria linked to plaque-induced gingivitis.",
-     "b": "Actinomyces israelii, A. naeslundii, A. odontolyticus, Veillonella parvula, Campylobacter species"
+     "b": "A pocket in gingivitis that is not linked to bone loss",
+     "k": 1
     },
     {
      "id": "perio-38",
      "l": "perio",
      "f": "What are the three key features of periodontitis?",
-     "b": "Loss of connective tissue attachment, apical migration of junctional epithelium (pocket), alveolar bone loss"
+     "b": "Loss of connective tissue attachment, apical migration of junctional epithelium (pocket), alveolar bone loss",
+     "k": 1
     },
     {
      "id": "perio-39",
      "l": "perio",
      "f": "How does a true periodontal pocket form?",
-     "b": "The junctional epithelium migrates apically"
+     "b": "The junctional epithelium migrates apically",
+     "k": 1
     },
     {
      "id": "perio-40",
      "l": "perio",
      "f": "How are pocket depth and bone loss checked?",
-     "b": "Pocket with a periodontal probe; bone loss on a radiograph"
-    },
-    {
-     "id": "dent-path-1",
-     "l": "dent-path",
-     "f": "What is dental pathology?",
-     "b": "The study of diseases affecting the teeth and supporting structures"
+     "b": "Pocket with a periodontal probe; bone loss on a radiograph",
+     "k": 1
     },
     {
      "id": "dent-path-2",
      "l": "dent-path",
      "f": "Name the four main groups of dental disease that can lead to tooth loss.",
-     "b": "Caries, tooth wear, periodontal disease, pulpal and periapical disease"
+     "b": "Caries, tooth wear, periodontal disease, pulpal and periapical disease",
+     "k": 1
     },
     {
      "id": "dent-path-3",
@@ -3783,13 +3494,8 @@
      "id": "dent-path-4",
      "l": "dent-path",
      "f": "What does \"risk factor\" mean?",
-     "b": "A characteristic, condition or behaviour that raises the likelihood of a disease or injury; not necessarily causal"
-    },
-    {
-     "id": "dent-path-5",
-     "l": "dent-path",
-     "f": "Why is it useful to know the risk factors for a disease?",
-     "b": "They help identify people at higher risk and guide prevention"
+     "b": "A characteristic, condition or behaviour that raises the likelihood of a disease or injury; not necessarily causal",
+     "k": 1
     },
     {
      "id": "dent-path-6",
@@ -3798,28 +3504,10 @@
      "b": "Fermentable carbohydrate, acid, plaque bacteria, habits, trauma, genetic, environmental and socioeconomic factors"
     },
     {
-     "id": "dent-path-7",
-     "l": "dent-path",
-     "f": "Give two habits that can cause dental disease.",
-     "b": "Bruxism (grinding) and nail biting"
-    },
-    {
-     "id": "dent-path-8",
-     "l": "dent-path",
-     "f": "What two sources of acid can damage teeth?",
-     "b": "Food and drink, and gastric acid"
-    },
-    {
      "id": "dent-path-9",
      "l": "dent-path",
      "f": "What are parafunctional habits?",
      "b": "Clenching and grinding"
-    },
-    {
-     "id": "dent-path-10",
-     "l": "dent-path",
-     "f": "Name some risk factors for poor oral health.",
-     "b": "Poor oral hygiene, high sugar, acidic diet, tobacco, alcohol, clenching or grinding, socioeconomic and systemic factors"
     },
     {
      "id": "dent-path-11",
@@ -3843,7 +3531,8 @@
      "id": "dent-path-14",
      "l": "dent-path",
      "f": "What causes the acid in dental caries?",
-     "b": "Microorganisms in the biofilm breaking down dietary sugars"
+     "b": "Microorganisms in the biofilm breaking down dietary sugars",
+     "k": 1
     },
     {
      "id": "dent-path-15",
@@ -3855,13 +3544,15 @@
      "id": "dent-path-16",
      "l": "dent-path",
      "f": "Can dental caries be reversed?",
-     "b": "Yes, in the early stages"
+     "b": "Yes, in the early stages",
+     "k": 1
     },
     {
      "id": "dent-path-17",
      "l": "dent-path",
      "f": "When does caries progress into a cavity?",
-     "b": "When demineralisation exceeds remineralisation and the tooth surface breaks down"
+     "b": "When demineralisation exceeds remineralisation and the tooth surface breaks down",
+     "k": 1
     },
     {
      "id": "dent-path-18",
@@ -3879,25 +3570,22 @@
      "id": "dent-path-20",
      "l": "dent-path",
      "f": "What are the three aims of caries treatment?",
-     "b": "Halt progression, remineralise, restore"
+     "b": "Halt progression, remineralise, restore",
+     "k": 1
     },
     {
      "id": "dent-path-21",
      "l": "dent-path",
      "f": "Name four ways to prevent caries.",
-     "b": "Plaque control, diet low in fermentable carbohydrate, fluoride, regular check-ups"
+     "b": "Plaque control, diet low in fermentable carbohydrate, fluoride, regular check-ups",
+     "k": 1
     },
     {
      "id": "dent-path-22",
      "l": "dent-path",
      "f": "Name four things that push the caries balance towards disease.",
-     "b": "High-frequency high-sugar diet, poor plaque control, reduced saliva, little or no fluoride"
-    },
-    {
-     "id": "dent-path-23",
-     "l": "dent-path",
-     "f": "Name four things that push the caries balance towards health.",
-     "b": "Low-sugar diet, fluoride, good plaque control, good saliva flow"
+     "b": "High-frequency high-sugar diet, poor plaque control, reduced saliva, little or no fluoride",
+     "k": 1
     },
     {
      "id": "dent-path-24",
@@ -3909,13 +3597,8 @@
      "id": "dent-path-25",
      "l": "dent-path",
      "f": "Is tooth wear always a disease?",
-     "b": "No, it is a normal lifelong process that is pathological only when excessive"
-    },
-    {
-     "id": "dent-path-26",
-     "l": "dent-path",
-     "f": "Which three problems can tooth wear cause?",
-     "b": "Problems with function, aesthetics or sensitivity"
+     "b": "No, it is a normal lifelong process that is pathological only when excessive",
+     "k": 1
     },
     {
      "id": "dent-path-27",
@@ -3939,19 +3622,22 @@
      "id": "dent-path-30",
      "l": "dent-path",
      "f": "What is attrition?",
-     "b": "Loss of tooth substance or a restoration by tooth-to-tooth contact"
+     "b": "Loss of tooth substance or a restoration by tooth-to-tooth contact",
+     "k": 1
     },
     {
      "id": "dent-path-31",
      "l": "dent-path",
      "f": "What is abrasion?",
-     "b": "Wearing away of tooth substance or a restoration by a mechanical process other than tooth contact"
+     "b": "Wearing away of tooth substance or a restoration by a mechanical process other than tooth contact",
+     "k": 1
     },
     {
      "id": "dent-path-32",
      "l": "dent-path",
      "f": "What is dental erosion?",
-     "b": "Irreversible, progressive loss of dental hard tissue by an acid process not involving bacteria"
+     "b": "Irreversible, progressive loss of dental hard tissue by an acid process not involving bacteria",
+     "k": 1
     },
     {
      "id": "dent-path-33",
@@ -3969,13 +3655,8 @@
      "id": "dent-path-35",
      "l": "dent-path",
      "f": "Caries and erosion both involve acid. Which one also needs bacteria?",
-     "b": "Caries"
-    },
-    {
-     "id": "dent-path-36",
-     "l": "dent-path",
-     "f": "How can tooth wear be prevented?",
-     "b": "Mouthguards, dietary changes, advice"
+     "b": "Caries",
+     "k": 1
     }
    ],
    "questions": [
@@ -4770,19 +4451,22 @@
      "id": "hist-1-1",
      "l": "hist-1",
      "f": "What is the purpose of taking a history?",
-     "b": "To find whether key factors are present or absent that matter to the complaint, diagnosis and management"
+     "b": "To find whether key factors are present or absent that matter to the complaint, diagnosis and management",
+     "k": 1
     },
     {
      "id": "hist-1-2",
      "l": "hist-1",
      "f": "What share of diagnoses can be made from the history alone?",
-     "b": "About 80%"
+     "b": "About 80%",
+     "k": 1
     },
     {
      "id": "hist-1-3",
      "l": "hist-1",
      "f": "What share of diagnoses can be made from history and examination?",
-     "b": "About 90%"
+     "b": "About 90%",
+     "k": 1
     },
     {
      "id": "hist-1-4",
@@ -4794,49 +4478,50 @@
      "id": "hist-1-5",
      "l": "hist-1",
      "f": "What is an open question?",
-     "b": "One the patient can answer in their own words"
+     "b": "One the patient can answer in their own words",
+     "k": 1
     },
     {
      "id": "hist-1-6",
      "l": "hist-1",
      "f": "What is a closed question?",
-     "b": "One that needs a yes or no answer"
+     "b": "One that needs a yes or no answer",
+     "k": 1
     },
     {
      "id": "hist-1-7",
      "l": "hist-1",
      "f": "What is a leading question?",
-     "b": "One that suggests or influences the patient's answer"
+     "b": "One that suggests or influences the patient's answer",
+     "k": 1
     },
     {
      "id": "hist-1-8",
      "l": "hist-1",
      "f": "What is a hybrid question?",
-     "b": "A closed question with several answer options"
+     "b": "A closed question with several answer options",
+     "k": 1
     },
     {
      "id": "hist-1-9",
      "l": "hist-1",
      "f": "Which type of question should start a consultation?",
-     "b": "An open question"
+     "b": "An open question",
+     "k": 1
     },
     {
      "id": "hist-1-10",
      "l": "hist-1",
      "f": "When are closed questions best used?",
-     "b": "After open questions, to clarify specific details"
-    },
-    {
-     "id": "hist-1-11",
-     "l": "hist-1",
-     "f": "What goes wrong if closed questions are used too early?",
-     "b": "They limit the discussion"
+     "b": "After open questions, to clarify specific details",
+     "k": 1
     },
     {
      "id": "hist-1-12",
      "l": "hist-1",
      "f": "Why should leading questions be avoided?",
-     "b": "Patients may agree with what they think is expected, giving biased, less accurate information"
+     "b": "Patients may agree with what they think is expected, giving biased, less accurate information",
+     "k": 1
     },
     {
      "id": "hist-1-13",
@@ -4845,106 +4530,53 @@
      "b": "The options may influence the patient's response"
     },
     {
-     "id": "hist-1-14",
-     "l": "hist-1",
-     "f": "What does \"Is the pain keeping you awake at night?\" measure?",
-     "b": "The severity of the pain"
-    },
-    {
      "id": "hist-1-15",
      "l": "hist-1",
      "f": "What does SOCRATES stand for?",
-     "b": "Site, Onset, Character, Radiation, Associated symptoms, Timing, Exacerbated by, Severity"
-    },
-    {
-     "id": "hist-1-16",
-     "l": "hist-1",
-     "f": "In SOCRATES, what does the C stand for?",
-     "b": "Character"
-    },
-    {
-     "id": "hist-1-17",
-     "l": "hist-1",
-     "f": "In SOCRATES, what does the R stand for?",
-     "b": "Radiation"
-    },
-    {
-     "id": "hist-1-18",
-     "l": "hist-1",
-     "f": "In SOCRATES, what does the A stand for?",
-     "b": "Associated symptoms"
-    },
-    {
-     "id": "hist-1-19",
-     "l": "hist-1",
-     "f": "In SOCRATES, what does the E stand for?",
-     "b": "Exacerbated by (what makes it worse)"
+     "b": "Site, Onset, Character, Radiation, Associated symptoms, Timing, Exacerbated by, Severity",
+     "k": 1
     },
     {
      "id": "hist-1-20",
      "l": "hist-1",
      "f": "What do PC and HPC stand for?",
-     "b": "Presenting complaint, and history of the presenting complaint"
+     "b": "Presenting complaint, and history of the presenting complaint",
+     "k": 1
     },
     {
      "id": "hist-1-21",
      "l": "hist-1",
      "f": "What do PMH, DH, FH and SH stand for?",
-     "b": "Past medical history, drug history, family history, social history"
+     "b": "Past medical history, drug history, family history, social history",
+     "k": 1
     },
     {
      "id": "hist-1-22",
      "l": "hist-1",
      "f": "A patient has several complaints. Which do you start with?",
-     "b": "The one the patient wants to address first"
+     "b": "The one the patient wants to address first",
+     "k": 1
     },
     {
      "id": "hist-1-23",
      "l": "hist-1",
      "f": "When is it obligatory to find out who has come with the patient?",
-     "b": "When the patient is a child or may lack capacity"
-    },
-    {
-     "id": "hist-1-24",
-     "l": "hist-1",
-     "f": "Why read the referral letter before bringing the patient in?",
-     "b": "It saves time and shows you are taking an interest"
-    },
-    {
-     "id": "hist-1-25",
-     "l": "hist-1",
-     "f": "How can you make up for the usual position of a dental chair when talking?",
-     "b": "Move your chair round so you face the patient"
-    },
-    {
-     "id": "hist-1-26",
-     "l": "hist-1",
-     "f": "How does posture show attention to a patient?",
-     "b": "Leaning forward without invading their personal space"
-    },
-    {
-     "id": "hist-1-27",
-     "l": "hist-1",
-     "f": "What might a patient mean by \"pyorrhoea\"?",
-     "b": "Severe periodontitis"
-    },
-    {
-     "id": "hist-1-28",
-     "l": "hist-1",
-     "f": "What might a patient in Scotland mean by \"a shock\"?",
-     "b": "A stroke"
+     "b": "When the patient is a child or may lack capacity",
+     "k": 1
     },
     {
      "id": "hist-1-29",
      "l": "hist-1",
      "f": "What is a symptom?",
-     "b": "What the patient experiences; part of the history"
+     "b": "What the patient experiences; part of the history",
+     "k": 1
     },
     {
      "id": "hist-1-30",
      "l": "hist-1",
      "f": "What is a sign?",
-     "b": "What you can elicit when you examine the patient"
+     "b": "What you can elicit when you examine the patient",
+     "k": 1
     },
     {
      "id": "hist-1-31",
@@ -4968,13 +4600,15 @@
      "id": "hist-1-34",
      "l": "hist-1",
      "f": "One-sided facial weakness spares the forehead. Which lesion does this suggest?",
-     "b": "Upper motor neurone"
+     "b": "Upper motor neurone",
+     "k": 1
     },
     {
      "id": "hist-1-35",
      "l": "hist-1",
      "f": "One-sided facial weakness includes the forehead. Which lesion does this suggest?",
-     "b": "Lower motor neurone"
+     "b": "Lower motor neurone",
+     "k": 1
     },
     {
      "id": "hist-1-36",
@@ -4986,7 +4620,8 @@
      "id": "hist-1-37",
      "l": "hist-1",
      "f": "What are the four steps of a physical examination?",
-     "b": "Observation, palpation, percussion, auscultation"
+     "b": "Observation, palpation, percussion, auscultation",
+     "k": 1
     },
     {
      "id": "hist-1-38",
@@ -5001,12 +4636,6 @@
      "b": "Listening with a stethoscope"
     },
     {
-     "id": "hist-1-40",
-     "l": "hist-1",
-     "f": "What causes a bruit in the carotid artery?",
-     "b": "Turbulent flow"
-    },
-    {
      "id": "hist-1-41",
      "l": "hist-1",
      "f": "What sound does percussion make over air, and over fluid?",
@@ -5016,13 +4645,15 @@
      "id": "hist-1-42",
      "l": "hist-1",
      "f": "What does SBAR stand for?",
-     "b": "Situation, background, assessment, requests"
+     "b": "Situation, background, assessment, requests",
+     "k": 1
     },
     {
      "id": "hist-2-1",
      "l": "hist-2",
      "f": "Which four things does a good medical history help you do?",
-     "b": "Make diagnoses, plan treatment, avoid complications, treat safely"
+     "b": "Make diagnoses, plan treatment, avoid complications, treat safely",
+     "k": 1
     },
     {
      "id": "hist-2-2",
@@ -5034,7 +4665,8 @@
      "id": "hist-2-3",
      "l": "hist-2",
      "f": "Which blood cancer can cause swollen gums?",
-     "b": "Leukaemia"
+     "b": "Leukaemia",
+     "k": 1
     },
     {
      "id": "hist-2-4",
@@ -5046,13 +4678,15 @@
      "id": "hist-2-5",
      "l": "hist-2",
      "f": "Why does it matter if a patient takes aspirin before an extraction?",
-     "b": "Risk of bleeding after the extraction"
+     "b": "Risk of bleeding after the extraction",
+     "k": 1
     },
     {
      "id": "hist-2-6",
      "l": "hist-2",
      "f": "Which jaw problem is linked to alendronic acid?",
-     "b": "Osteonecrosis of the jaw"
+     "b": "Osteonecrosis of the jaw",
+     "k": 1
     },
     {
      "id": "hist-2-7",
@@ -5064,25 +4698,29 @@
      "id": "hist-2-8",
      "l": "hist-2",
      "f": "Which heart infection can follow an extraction?",
-     "b": "Infective endocarditis"
+     "b": "Infective endocarditis",
+     "k": 1
     },
     {
      "id": "hist-2-9",
      "l": "hist-2",
      "f": "Which hormone emergency can dental treatment trigger?",
-     "b": "Adrenal crisis"
+     "b": "Adrenal crisis",
+     "k": 1
     },
     {
      "id": "hist-2-10",
      "l": "hist-2",
      "f": "Why ask about allergies before prescribing penicillin?",
-     "b": "It can cause a serious allergic reaction"
+     "b": "It can cause a serious allergic reaction",
+     "k": 1
     },
     {
      "id": "hist-2-11",
      "l": "hist-2",
      "f": "Which antifungal for oral thrush interacts with warfarin?",
-     "b": "Fluconazole"
+     "b": "Fluconazole",
+     "k": 1
     },
     {
      "id": "hist-2-12",
@@ -5091,22 +4729,11 @@
      "b": "Diabetes, arthritis, heart disease, dementia"
     },
     {
-     "id": "hist-2-13",
-     "l": "hist-2",
-     "f": "Why ask about diseases that have been treated and gone?",
-     "b": "They may leave organ impairment or medication that affects care"
-    },
-    {
      "id": "hist-2-14",
      "l": "hist-2",
      "f": "What is a systems enquiry?",
-     "b": "A set of questions about the symptoms linked to each body system"
-    },
-    {
-     "id": "hist-2-15",
-     "l": "hist-2",
-     "f": "When is a systems enquiry useful?",
-     "b": "Hospital admission, an uncertain medical history, or judging how disabling a condition is"
+     "b": "A set of questions about the symptoms linked to each body system",
+     "k": 1
     },
     {
      "id": "hist-2-16",
@@ -5119,30 +4746,6 @@
      "l": "hist-2",
      "f": "Which three questions cover the respiratory system?",
      "b": "Cough, shortness of breath, wheeze"
-    },
-    {
-     "id": "hist-2-18",
-     "l": "hist-2",
-     "f": "Which questions cover the endocrine system?",
-     "b": "Diabetes, intolerance to heat or cold, steroid medication"
-    },
-    {
-     "id": "hist-2-19",
-     "l": "hist-2",
-     "f": "Which questions cover the neurological system?",
-     "b": "Memory problems, numbness or weakness, faints or fits"
-    },
-    {
-     "id": "hist-2-20",
-     "l": "hist-2",
-     "f": "Which questions cover the blood?",
-     "b": "Blood clots, bleeding problems, anaemia"
-    },
-    {
-     "id": "hist-2-21",
-     "l": "hist-2",
-     "f": "Swollen ankles are asked about under which system?",
-     "b": "Kidney and bladder"
     },
     {
      "id": "hist-2-22",
@@ -5160,19 +4763,14 @@
      "id": "hist-2-24",
      "l": "hist-2",
      "f": "Which past medicines still matter after the patient has stopped them?",
-     "b": "Corticosteroids"
+     "b": "Corticosteroids",
+     "k": 1
     },
     {
      "id": "hist-2-25",
      "l": "hist-2",
      "f": "What should you write if a patient has no allergies?",
      "b": "Record that there are none"
-    },
-    {
-     "id": "hist-2-26",
-     "l": "hist-2",
-     "f": "Why does regular dental attendance matter in a history?",
-     "b": "It helps judge caries and periodontal risk, and how well they may follow long treatment plans"
     },
     {
      "id": "hist-2-27",
@@ -5199,28 +4797,17 @@
      "b": "Ischaemic heart disease, obesity, lung cancer"
     },
     {
-     "id": "hist-2-31",
-     "l": "hist-2",
-     "f": "What does a detailed family tree show?",
-     "b": "The pattern of transmission and the risk to future children"
-    },
-    {
      "id": "hist-2-32",
      "l": "hist-2",
      "f": "What does the Montgomery ruling require?",
-     "b": "Clinicians must explain risks that matter to that particular patient"
+     "b": "Clinicians must explain risks that matter to that particular patient",
+     "k": 1
     },
     {
      "id": "hist-2-33",
      "l": "hist-2",
      "f": "How many units are in a single 25 ml spirit?",
      "b": "1"
-    },
-    {
-     "id": "hist-2-34",
-     "l": "hist-2",
-     "f": "How many units are in a pint of 4.2% beer?",
-     "b": "2.4"
     },
     {
      "id": "hist-2-35",
@@ -5233,18 +4820,6 @@
      "l": "hist-2",
      "f": "Which three problems are linked to smoking and alcohol?",
      "b": "Coronary heart disease, gum disease, dry socket"
-    },
-    {
-     "id": "hist-2-37",
-     "l": "hist-2",
-     "f": "Name four things social care needs can affect.",
-     "b": "Getting to appointments, mouth care, taking medicines, safeguarding"
-    },
-    {
-     "id": "hist-2-38",
-     "l": "hist-2",
-     "f": "What does the social history help you do?",
-     "b": "Promote health, understand risks and challenges, and protect the patient"
     }
    ],
    "questions": [
@@ -5966,28 +5541,25 @@
    ],
    "cards": [
     {
-     "id": "phantom-1",
-     "l": "phantom",
-     "f": "What three chair controls do you adjust before a session?",
-     "b": "Height, backrest angle and backrest height"
-    },
-    {
      "id": "phantom-2",
      "l": "phantom",
      "f": "How should your knees sit in a neutral posture?",
-     "b": "Slightly below your hips, thighs 20–30° to horizontal"
+     "b": "Slightly below your hips, thighs 20–30° to horizontal",
+     "k": 1
     },
     {
      "id": "phantom-3",
      "l": "phantom",
      "f": "What is the most your head should tilt forwards when treating a patient?",
-     "b": "30°"
+     "b": "30°",
+     "k": 1
     },
     {
      "id": "phantom-4",
      "l": "phantom",
      "f": "Where should your elbows be in a neutral posture?",
-     "b": "Touching your ribcage"
+     "b": "Touching your ribcage",
+     "k": 1
     },
     {
      "id": "phantom-5",
@@ -6002,28 +5574,25 @@
      "b": "Use the mirror or change the patient's head position"
     },
     {
-     "id": "phantom-7",
-     "l": "phantom",
-     "f": "What can happen if you bend to the side while working?",
-     "b": "Spine damage and overstretched muscles"
-    },
-    {
      "id": "phantom-8",
      "l": "phantom",
      "f": "Where does a right-handed clinician sit to be at the side of the patient's head?",
-     "b": "9 o'clock"
+     "b": "9 o'clock",
+     "k": 1
     },
     {
      "id": "phantom-9",
      "l": "phantom",
      "f": "Where does a left-handed clinician sit to be at the side of the patient's head?",
-     "b": "3 o'clock"
+     "b": "3 o'clock",
+     "k": 1
     },
     {
      "id": "phantom-10",
      "l": "phantom",
      "f": "Which clock position is behind the patient's head?",
-     "b": "12 o'clock"
+     "b": "12 o'clock",
+     "k": 1
     },
     {
      "id": "phantom-11",
@@ -6032,34 +5601,11 @@
      "b": "7–8 o'clock"
     },
     {
-     "id": "phantom-12",
-     "l": "phantom",
-     "f": "Which clock position puts a left-handed clinician in front of the patient's head?",
-     "b": "4–5 o'clock"
-    },
-    {
-     "id": "phantom-13",
-     "l": "phantom",
-     "f": "Which clock position puts a right-handed clinician near the corner of the headrest?",
-     "b": "10–11 o'clock"
-    },
-    {
      "id": "phantom-14",
      "l": "phantom",
      "f": "What are the three parts of a dental instrument?",
-     "b": "Handle, shank, working end"
-    },
-    {
-     "id": "phantom-15",
-     "l": "phantom",
-     "f": "What does the shank of an instrument do?",
-     "b": "Connects the handle to the working end"
-    },
-    {
-     "id": "phantom-16",
-     "l": "phantom",
-     "f": "What must you check on a metal mirror before use?",
-     "b": "The shank is firmly screwed into the handle"
+     "b": "Handle, shank, working end",
+     "k": 1
     },
     {
      "id": "phantom-17",
@@ -6071,13 +5617,8 @@
      "id": "phantom-18",
      "l": "phantom",
      "f": "Name the seven functions of a mouth mirror.",
-     "b": "Indirect vision, indirect illumination, retraction, protection, testing mobility, tenderness to percussion, transillumination"
-    },
-    {
-     "id": "phantom-19",
-     "l": "phantom",
-     "f": "What does retraction with a mirror mean?",
-     "b": "Holding back the lips, cheeks or tongue"
+     "b": "Indirect vision, indirect illumination, retraction, protection, testing mobility, tenderness to percussion, transillumination",
+     "k": 1
     },
     {
      "id": "phantom-20",
@@ -6095,7 +5636,8 @@
      "id": "phantom-22",
      "l": "phantom",
      "f": "Which finger is the fulcrum?",
-     "b": "The third finger"
+     "b": "The third finger",
+     "k": 1
     },
     {
      "id": "phantom-23",
@@ -6119,25 +5661,22 @@
      "id": "phantom-26",
      "l": "phantom",
      "f": "How does a fulcrum protect the patient?",
-     "b": "It lowers the chance of injury if they move unexpectedly"
+     "b": "It lowers the chance of injury if they move unexpectedly",
+     "k": 1
     },
     {
      "id": "phantom-27",
      "l": "phantom",
      "f": "What does prophylactic polishing remove?",
-     "b": "Plaque, biofilm, stains and acquired pellicle"
+     "b": "Plaque, biofilm, stains and acquired pellicle",
+     "k": 1
     },
     {
      "id": "phantom-28",
      "l": "phantom",
      "f": "Which handpiece is used for polishing?",
-     "b": "A contra-angle slow-speed handpiece"
-    },
-    {
-     "id": "phantom-29",
-     "l": "phantom",
-     "f": "What is a Dappen's pot used for?",
-     "b": "Holding the polishing paste"
+     "b": "A contra-angle slow-speed handpiece",
+     "k": 1
     },
     {
      "id": "phantom-30",
@@ -6146,40 +5685,31 @@
      "b": "The cervical third, moving towards the incisal edge"
     },
     {
-     "id": "phantom-31",
-     "l": "phantom",
-     "f": "How long does each surface take to polish?",
-     "b": "2–3 seconds"
-    },
-    {
      "id": "phantom-32",
      "l": "phantom",
      "f": "How much pressure do you use when polishing?",
      "b": "Light and intermittent, just enough to flare the cup rim slightly"
     },
     {
-     "id": "phantom-33",
-     "l": "phantom",
-     "f": "How do you polish an occlusal surface?",
-     "b": "Gently jab the cup into the natural crevices"
-    },
-    {
      "id": "ohi-1",
      "l": "ohi",
      "f": "When should toothbrushing start?",
-     "b": "As soon as the first primary tooth erupts"
+     "b": "As soon as the first primary tooth erupts",
+     "k": 1
     },
     {
      "id": "ohi-2",
      "l": "ohi",
      "f": "When are the two best times to brush?",
-     "b": "Before bed, and one other time, preferably on waking before eating"
+     "b": "Before bed, and one other time, preferably on waking before eating",
+     "k": 1
     },
     {
      "id": "ohi-3",
      "l": "ohi",
      "f": "How long should you wait after eating before brushing?",
-     "b": "At least 30 minutes"
+     "b": "At least 30 minutes",
+     "k": 1
     },
     {
      "id": "ohi-4",
@@ -6191,31 +5721,36 @@
      "id": "ohi-5",
      "l": "ohi",
      "f": "What fluoride level gives maximum caries control in family toothpaste?",
-     "b": "1,350–1,500 ppm"
+     "b": "1,350–1,500 ppm",
+     "k": 1
     },
     {
      "id": "ohi-6",
      "l": "ohi",
      "f": "What is the lowest fluoride level for a child under 3?",
-     "b": "1,000 ppm"
+     "b": "1,000 ppm",
+     "k": 1
     },
     {
      "id": "ohi-7",
      "l": "ohi",
      "f": "How much toothpaste should a child under 3 use?",
-     "b": "A smear at most"
+     "b": "A smear at most",
+     "k": 1
     },
     {
      "id": "ohi-8",
      "l": "ohi",
      "f": "How much toothpaste should a child aged 3–6 use?",
-     "b": "A pea-sized amount at most"
+     "b": "A pea-sized amount at most",
+     "k": 1
     },
     {
      "id": "ohi-9",
      "l": "ohi",
      "f": "Until what age should children be helped or supervised when brushing?",
-     "b": "At least 7"
+     "b": "At least 7",
+     "k": 1
     },
     {
      "id": "ohi-10",
@@ -6227,7 +5762,8 @@
      "id": "ohi-11",
      "l": "ohi",
      "f": "Why should you spit but not rinse after brushing?",
-     "b": "To keep the long-lasting benefit of the toothpaste"
+     "b": "To keep the long-lasting benefit of the toothpaste",
+     "k": 1
     },
     {
      "id": "ohi-12",
@@ -6245,19 +5781,15 @@
      "id": "ohi-14",
      "l": "ohi",
      "f": "How long should thorough brushing take?",
-     "b": "At least 2 minutes"
-    },
-    {
-     "id": "ohi-15",
-     "l": "ohi",
-     "f": "Which conditions can cause poor manual dexterity?",
-     "b": "MS, arthritis and stroke"
+     "b": "At least 2 minutes",
+     "k": 1
     },
     {
      "id": "ohi-16",
      "l": "ohi",
      "f": "Which brushing technique has been shown to be the best?",
-     "b": "None: no technique has been shown to be better than another"
+     "b": "None: no technique has been shown to be better than another",
+     "k": 1
     },
     {
      "id": "ohi-17",
@@ -6269,7 +5801,8 @@
      "id": "ohi-18",
      "l": "ohi",
      "f": "What angle is the brush held at in the Bass technique?",
-     "b": "45° to the gumline"
+     "b": "45° to the gumline",
+     "k": 1
     },
     {
      "id": "ohi-19",
@@ -6302,22 +5835,10 @@
      "b": "Pick the size that fits the space; more than one size is often needed"
     },
     {
-     "id": "ohi-24",
-     "l": "ohi",
-     "f": "Why might a patient need bigger interdental brushes after treatment?",
-     "b": "Swelling goes down and the spaces change size"
-    },
-    {
      "id": "ohi-25",
      "l": "ohi",
      "f": "Why not use toothpaste on an interdental brush?",
      "b": "It is abrasive and can wear the teeth"
-    },
-    {
-     "id": "ohi-26",
-     "l": "ohi",
-     "f": "When should an interdental brush be thrown away?",
-     "b": "When the filaments wear, before it reaches the wire"
     },
     {
      "id": "ohi-27",
@@ -6326,52 +5847,16 @@
      "b": "Removing food; not plaque at the gingival margin"
     },
     {
-     "id": "ohi-28",
-     "l": "ohi",
-     "f": "How much floss should you start with?",
-     "b": "About 18 inches"
-    },
-    {
-     "id": "ohi-29",
-     "l": "ohi",
-     "f": "What shape should floss make around a tooth?",
-     "b": "A C shape"
-    },
-    {
-     "id": "ohi-30",
-     "l": "ohi",
-     "f": "Which teeth should a patient learn to floss first?",
-     "b": "The front teeth"
-    },
-    {
      "id": "ohi-31",
      "l": "ohi",
      "f": "What are single-tufted brushes useful for?",
      "b": "Third molars, impacted teeth, fixed braces, implants"
     },
     {
-     "id": "ohi-32",
-     "l": "ohi",
-     "f": "How far should single-tufted bristles reach into the gingival margin?",
-     "b": "A millimetre or two"
-    },
-    {
      "id": "ohi-33",
      "l": "ohi",
      "f": "What does plaque disclosing do?",
      "b": "Stains plaque so it can be seen and its removal checked"
-    },
-    {
-     "id": "ohi-34",
-     "l": "ohi",
-     "f": "What protects the lips when disclosing plaque?",
-     "b": "Petroleum jelly"
-    },
-    {
-     "id": "ohi-35",
-     "l": "ohi",
-     "f": "How long do you swish a disclosing tablet or solution?",
-     "b": "About 30 seconds"
     },
     {
      "id": "ohi-36",
@@ -6398,18 +5883,6 @@
      "b": "Braces hold plaque, where caries can begin"
     },
     {
-     "id": "ohi-40",
-     "l": "ohi",
-     "f": "Which foods should patients with fixed braces avoid?",
-     "b": "Sticky, chewy foods"
-    },
-    {
-     "id": "ohi-41",
-     "l": "ohi",
-     "f": "What should dentures be cleaned over?",
-     "b": "A bowl of water or a folded towel"
-    },
-    {
      "id": "ohi-42",
      "l": "ohi",
      "f": "Why leave dentures in water at night?",
@@ -6422,40 +5895,17 @@
      "b": "It is too abrasive"
     },
     {
-     "id": "ohi-44",
-     "l": "ohi",
-     "f": "What should dentures be brushed with?",
-     "b": "Soap and water, with a separate brush"
-    },
-    {
      "id": "ohi-45",
      "l": "ohi",
      "f": "What does \"tell, show, do\" let you check?",
      "b": "That the patient can show the technique back to you"
     },
     {
-     "id": "ohi-46",
-     "l": "ohi",
-     "f": "Which habit should you teach first: brushing or interdental cleaning?",
-     "b": "Brushing, then interdental cleaning"
-    },
-    {
      "id": "ohi-47",
      "l": "ohi",
      "f": "Which UK toolkit gives evidence-based prevention advice?",
-     "b": "Delivering Better Oral Health"
-    },
-    {
-     "id": "ohi-48",
-     "l": "ohi",
-     "f": "How can you save water when brushing?",
-     "b": "Turn off the tap"
-    },
-    {
-     "id": "ohi-49",
-     "l": "ohi",
-     "f": "What does FSC stand for on a bamboo toothbrush?",
-     "b": "Forest Stewardship Council"
+     "b": "Delivering Better Oral Health",
+     "k": 1
     }
    ],
    "questions": [

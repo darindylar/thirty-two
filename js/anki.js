@@ -7,7 +7,7 @@ const LEARN_STEPS = [1, 10];   // minutes
 const RELEARN_STEPS = [10];
 const GRADUATE = 1, EASY_GRADUATE = 4; // days
 const LEARN_AHEAD = 20 * MIN;
-export const NEW_PER_DAY = 20;
+export const NEW_PER_DAY = 50; // For each module.
 export const AGAIN = 1, HARD = 2, GOOD = 3, EASY = 4;
 
 // A new day starts at 4am, as in Anki, so late-night revision counts for that evening.
@@ -67,7 +67,10 @@ export function waitText(old, rating, now) {
   return `${Math.round(next.ivl / 36.5) / 10}y`;
 }
 
-// Splits cards the way Anki's deck list does.
+// Which daily limit a card counts towards: its module's, or the one for cards the student wrote.
+export const groupOf = (card) => card.m || 'mine';
+
+// Splits cards the way Anki's deck list does. newLeft is how many new cards are allowed: one number, or a function that gives it for each group.
 export function sortDeck(cards, states, now, newLeft) {
   const today = dayNumber(now);
   const out = { fresh: [], learning: [], review: [], later: [] };
@@ -78,8 +81,14 @@ export function sortDeck(cards, states, now, newLeft) {
     else if (state.due <= today) out.review.push(card);
     else out.later.push(card);
   }
-  out.held = out.fresh.length - Math.max(0, Math.min(newLeft, out.fresh.length));
-  out.fresh = out.fresh.slice(0, Math.max(0, newLeft));
+  const each = typeof newLeft === 'function', room = {};
+  const allowed = new Set(out.fresh.filter((card) => {
+    const group = each ? groupOf(card) : 'all';
+    room[group] ??= each ? newLeft(group) : newLeft;
+    return room[group]-- > 0;
+  }));
+  out.held = out.fresh.filter((card) => !allowed.has(card)); // New cards that have to wait.
+  out.fresh = out.fresh.filter((card) => allowed.has(card));
   out.learning.sort((a, b) => states[a.id].due - states[b.id].due);
   out.review.sort((a, b) => states[a.id].due - states[b.id].due);
   return out;

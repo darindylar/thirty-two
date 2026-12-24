@@ -1,6 +1,6 @@
 // Keeps a copy of the site so it opens without a connection.
 // Online, it always asks for the newest version first.
-const CACHE = 'thirty-two-8';
+const CACHE = 'thirty-two-9';
 const SHELL = [
   './', 'css/themes.css', 'css/style.css', 'fonts/atkinson-next.woff2', 'fonts/dynapuff.woff2', 'icons/icon.svg', 'manifest.webmanifest', 'vendor/sql-wasm.js', 'vendor/sql-wasm-browser.wasm',
   ...['anki', 'apkg', 'app', 'chart', 'cloud', 'confetti', 'diagram', 'dom', 'firebase-config', 'logic', 'look', 'mascot', 'notes', 'store'].map((f) => `js/${f}.js`),

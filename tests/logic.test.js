@@ -27,10 +27,17 @@ test('the lecture to do next: first the biggest module, then carry on, then the 
   state.conf['ethics-trust'] = { v: 1 }; assert.equal(next(), 'ppd-trust');
   for (const l of lectures) know(l, state); assert.ok(L.suggest(modules, state), 'still suggests something when all is learned');
 });
-test('new cards come from every module, and from started lectures first', () => {
+test('new cards come from every module, key cards first, and from started lectures first', () => {
   const state = L.emptyState(), of = (cards) => new Set(cards.map((c) => modules.findIndex((m) => m.topics.some((t) => t.cards.includes(c)))));
   const order = L.newOrder(modules, state); assert.equal(order.length, lectures.reduce((n, l) => n + l.cards.length, 0)); assert.equal(of(order.slice(0, 20)).size, 4);
-  state.c['pop-3-1'] = { s: 'review', ivl: 1 }; assert.ok(L.newOrder(modules, state).slice(0, 34).every((c) => c.l === 'pop-3'));
+  const keys = order.filter((c) => c.k).length; assert.ok(keys > 1000 && order.slice(0, keys).every((c) => c.k), 'every key card comes before the others');
+  const turns = order.slice(0, 40).map((c) => c.m); for (const m of ['1251', '1252', '1253', '1254']) assert.equal(turns.filter((x) => x === m).length, 10, 'modules take turns');
+  const fair = L.newOrder(modules, state, true).slice(0, 40).filter((c) => c.m === '1252').length; assert.ok(fair > 20, 'the brush gives the biggest module more turns');
+  const pop = named('pop-3').cards; state.c[pop[0].id] = { s: 'review', ivl: 1 }; const own = pop.filter((c) => c.k).length;
+  const next = L.newOrder(modules, state); assert.ok(next.slice(0, own).every((c) => c.l === 'pop-3')); assert.ok(next.slice(keys, keys + pop.length - own).every((c) => c.l === 'pop-3'));
+});
+test('every lecture has key cards, and they come first in its deck', () => {
+  for (const l of lectures) { const n = l.cards.filter((c) => c.k).length; assert.ok(n > 0, l.id); assert.ok(l.cards.slice(0, n).every((c) => c.k), l.id); }
 });
 test('a quiz asks unseen questions first, then mistakes, then the ones answered longest ago', () => {
   const list = named('blood').questions, state = L.emptyState();

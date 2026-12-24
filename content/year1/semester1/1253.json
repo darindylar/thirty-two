@@ -443,13 +443,15 @@
      "id": "ppd-gdc-2",
      "l": "ppd-gdc",
      "f": "What is the GDC's main purpose?",
-     "b": "To protect patients and the public by regulating dental professionals"
+     "b": "To protect patients and the public by regulating dental professionals",
+     "k": 1
     },
     {
      "id": "ppd-gdc-3",
      "l": "ppd-gdc",
      "f": "Whose names are on the GDC register?",
-     "b": "Dentists and dental care professionals (DCPs)"
+     "b": "Dentists and dental care professionals (DCPs)",
+     "k": 1
     },
     {
      "id": "ppd-gdc-4",
@@ -461,25 +463,22 @@
      "id": "ppd-gdc-5",
      "l": "ppd-gdc",
      "f": "Why does the GDC require CPD?",
-     "b": "So registrants keep their knowledge and skills up to date"
+     "b": "So registrants keep their knowledge and skills up to date",
+     "k": 1
     },
     {
      "id": "ppd-gdc-6",
      "l": "ppd-gdc",
      "f": "What does the GDC do when patient safety may be at risk?",
-     "b": "Investigates fitness to practise concerns and takes action"
+     "b": "Investigates fitness to practise concerns and takes action",
+     "k": 1
     },
     {
      "id": "ppd-gdc-7",
      "l": "ppd-gdc",
      "f": "What are the four domains of the Safe Practitioner framework?",
-     "b": "Clinical knowledge and skills, interpersonal skills, professionalism, self-management"
-    },
-    {
-     "id": "ppd-gdc-8",
-     "l": "ppd-gdc",
-     "f": "Which Safe Practitioner domain includes ethics and integrity?",
-     "b": "Professionalism"
+     "b": "Clinical knowledge and skills, interpersonal skills, professionalism, self-management",
+     "k": 1
     },
     {
      "id": "ppd-gdc-9",
@@ -494,166 +493,115 @@
      "b": "Interpersonal skills"
     },
     {
-     "id": "ppd-gdc-11",
-     "l": "ppd-gdc",
-     "f": "Which Safe Practitioner domain includes social accountability?",
-     "b": "Professionalism"
-    },
-    {
-     "id": "ppd-gdc-12",
-     "l": "ppd-gdc",
-     "f": "Which Safe Practitioner domain includes time management?",
-     "b": "Self-management"
-    },
-    {
-     "id": "ppd-gdc-13",
-     "l": "ppd-gdc",
-     "f": "When did the Safe Practitioner framework come in?",
-     "b": "September 2025"
-    },
-    {
      "id": "ppd-gdc-14",
      "l": "ppd-gdc",
      "f": "At what point must someone meet the Safe Practitioner framework?",
      "b": "At the point of registration"
     },
     {
-     "id": "ppd-gdc-15",
-     "l": "ppd-gdc",
-     "f": "What does the Safe Practitioner framework assess continuously?",
-     "b": "Personal and professional behaviours, social accountability, insight and reflective practice"
-    },
-    {
      "id": "ppd-gdc-16",
      "l": "ppd-gdc",
      "f": "What does a safe practitioner do about their own limits?",
-     "b": "Works within them and asks for support when needed"
+     "b": "Works within them and asks for support when needed",
+     "k": 1
     },
     {
      "id": "ppd-gdc-17",
      "l": "ppd-gdc",
      "f": "GDC Standard 1",
-     "b": "Put patients' interests first"
+     "b": "Put patients' interests first",
+     "k": 1
     },
     {
      "id": "ppd-gdc-18",
      "l": "ppd-gdc",
      "f": "GDC Standard 2",
-     "b": "Communicate effectively with patients"
+     "b": "Communicate effectively with patients",
+     "k": 1
     },
     {
      "id": "ppd-gdc-19",
      "l": "ppd-gdc",
      "f": "GDC Standard 3",
-     "b": "Obtain valid consent"
+     "b": "Obtain valid consent",
+     "k": 1
     },
     {
      "id": "ppd-gdc-20",
      "l": "ppd-gdc",
      "f": "GDC Standard 4",
-     "b": "Maintain and protect patients' information"
+     "b": "Maintain and protect patients' information",
+     "k": 1
     },
     {
      "id": "ppd-gdc-21",
      "l": "ppd-gdc",
      "f": "GDC Standard 5",
-     "b": "Have a clear and effective complaints procedure"
+     "b": "Have a clear and effective complaints procedure",
+     "k": 1
     },
     {
      "id": "ppd-gdc-22",
      "l": "ppd-gdc",
      "f": "GDC Standard 6",
-     "b": "Work with colleagues in a way that is in patients' best interests"
+     "b": "Work with colleagues in a way that is in patients' best interests",
+     "k": 1
     },
     {
      "id": "ppd-gdc-23",
      "l": "ppd-gdc",
      "f": "GDC Standard 7",
-     "b": "Maintain, develop and work within your professional knowledge and skills"
+     "b": "Maintain, develop and work within your professional knowledge and skills",
+     "k": 1
     },
     {
      "id": "ppd-gdc-24",
      "l": "ppd-gdc",
      "f": "GDC Standard 8",
-     "b": "Raise concerns if patients are at risk"
+     "b": "Raise concerns if patients are at risk",
+     "k": 1
     },
     {
      "id": "ppd-gdc-25",
      "l": "ppd-gdc",
      "f": "GDC Standard 9",
-     "b": "Make sure your personal behaviour maintains patients' confidence in you and the profession"
-    },
-    {
-     "id": "ppd-gdc-26",
-     "l": "ppd-gdc",
-     "f": "How many GDC Standards for the Dental Team are there?",
-     "b": "9"
-    },
-    {
-     "id": "ppd-gdc-27",
-     "l": "ppd-gdc",
-     "f": "Who set out criteria for what makes a profession?",
-     "b": "Cowton"
-    },
-    {
-     "id": "ppd-gdc-28",
-     "l": "ppd-gdc",
-     "f": "In Cowton's criteria, what does a profession's ethical code demand?",
-     "b": "More than conventional morality"
-    },
-    {
-     "id": "ppd-gdc-29",
-     "l": "ppd-gdc",
-     "f": "In Cowton's criteria, who regulates a profession?",
-     "b": "The profession itself (independence and self-regulation)"
-    },
-    {
-     "id": "ppd-gdc-30",
-     "l": "ppd-gdc",
-     "f": "What are the four areas of growth in PPD?",
-     "b": "Knowledge and skills, attitudes and behaviours, reflection and self-awareness, wellbeing and resilience"
-    },
-    {
-     "id": "ppd-gdc-31",
-     "l": "ppd-gdc",
-     "f": "How long should you usually allow staff to answer an email?",
-     "b": "2 working days"
-    },
-    {
-     "id": "ppd-gdc-32",
-     "l": "ppd-gdc",
-     "f": "How often should you check your university email?",
-     "b": "At least daily"
+     "b": "Make sure your personal behaviour maintains patients' confidence in you and the profession",
+     "k": 1
     },
     {
      "id": "ppd-prof-1",
      "l": "ppd-prof",
      "f": "What is integrity?",
-     "b": "Being honest and having strong moral principles, even when no one is watching"
+     "b": "Being honest and having strong moral principles, even when no one is watching",
+     "k": 1
     },
     {
      "id": "ppd-prof-2",
      "l": "ppd-prof",
      "f": "What does \"fit to practise\" mean?",
-     "b": "Having the skills, knowledge, character and health to practise safely and effectively"
+     "b": "Having the skills, knowledge, character and health to practise safely and effectively",
+     "k": 1
     },
     {
      "id": "ppd-prof-3",
      "l": "ppd-prof",
      "f": "What does autonomy mean?",
-     "b": "Patients making decisions for themselves without coercion"
+     "b": "Patients making decisions for themselves without coercion",
+     "k": 1
     },
     {
      "id": "ppd-prof-4",
      "l": "ppd-prof",
      "f": "What does beneficence mean?",
-     "b": "Acting in the patient's best interests"
+     "b": "Acting in the patient's best interests",
+     "k": 1
     },
     {
      "id": "ppd-prof-5",
      "l": "ppd-prof",
      "f": "What does non-maleficence mean?",
-     "b": "The obligation to avoid causing harm to patients"
+     "b": "The obligation to avoid causing harm to patients",
+     "k": 1
     },
     {
      "id": "ppd-prof-6",
@@ -665,19 +613,8 @@
      "id": "ppd-prof-7",
      "l": "ppd-prof",
      "f": "What does confidentiality mean?",
-     "b": "Respecting the privacy of patient information"
-    },
-    {
-     "id": "ppd-prof-8",
-     "l": "ppd-prof",
-     "f": "How old is the Hippocratic Oath?",
-     "b": "About 2,000 years"
-    },
-    {
-     "id": "ppd-prof-9",
-     "l": "ppd-prof",
-     "f": "What phrase has been used to describe the Hippocratic Oath?",
-     "b": "A moral compass"
+     "b": "Respecting the privacy of patient information",
+     "k": 1
     },
     {
      "id": "ppd-prof-10",
@@ -695,7 +632,8 @@
      "id": "ppd-prof-12",
      "l": "ppd-prof",
      "f": "Should you accept a patient's friend request on social media?",
-     "b": "No, not without a very good reason"
+     "b": "No, not without a very good reason",
+     "k": 1
     },
     {
      "id": "ppd-prof-13",
@@ -704,64 +642,25 @@
      "b": "You could still be identified"
     },
     {
-     "id": "ppd-prof-14",
-     "l": "ppd-prof",
-     "f": "What should you check regularly on your social media?",
-     "b": "Your privacy settings"
-    },
-    {
      "id": "ppd-prof-15",
      "l": "ppd-prof",
      "f": "Can you take a photo in the clinic on your phone?",
-     "b": "No"
-    },
-    {
-     "id": "ppd-prof-16",
-     "l": "ppd-prof",
-     "f": "Who is responsible for a student's learning?",
-     "b": "The student"
-    },
-    {
-     "id": "ppd-prof-17",
-     "l": "ppd-prof",
-     "f": "What should you do if you will be absent?",
-     "b": "Tell the right person or department, and make up the missed learning"
+     "b": "No",
+     "k": 1
     },
     {
      "id": "ppd-prof-18",
      "l": "ppd-prof",
      "f": "What does Standard 9 cover for a student?",
-     "b": "Behaviour in person and online, in both personal and professional life"
+     "b": "Behaviour in person and online, in both personal and professional life",
+     "k": 1
     },
     {
      "id": "ppd-prof-19",
      "l": "ppd-prof",
      "f": "What must a student do about a health issue that could affect patient care?",
-     "b": "Report it"
-    },
-    {
-     "id": "ppd-prof-20",
-     "l": "ppd-prof",
-     "f": "Which reflective model can help you look at your bias and behaviour?",
-     "b": "Gibbs' reflective cycle"
-    },
-    {
-     "id": "ppd-prof-21",
-     "l": "ppd-prof",
-     "f": "What do patients expect if there are concerns about a dental professional?",
-     "b": "That the dental team will act promptly to protect their safety"
-    },
-    {
-     "id": "ppd-prof-22",
-     "l": "ppd-prof",
-     "f": "What was the most common GDC fitness to practise issue in 2022, 2023 and 2024?",
-     "b": "Failure to provide good quality care"
-    },
-    {
-     "id": "ppd-prof-23",
-     "l": "ppd-prof",
-     "f": "What was the second most common GDC fitness to practise issue in 2022 to 2024?",
-     "b": "Personal behaviour"
+     "b": "Report it",
+     "k": 1
     }
    ],
    "questions": [
@@ -1169,19 +1068,22 @@
      "id": "ppd-trust-1",
      "l": "ppd-trust",
      "f": "What does the duty of candour require?",
-     "b": "Being open and honest when something goes wrong with a patient's care"
+     "b": "Being open and honest when something goes wrong with a patient's care",
+     "k": 1
     },
     {
      "id": "ppd-trust-2",
      "l": "ppd-trust",
      "f": "What are the four steps of the duty of candour with a patient?",
-     "b": "Tell them, apologise, offer a remedy or support, explain the short- and long-term effects"
+     "b": "Tell them, apologise, offer a remedy or support, explain the short- and long-term effects",
+     "k": 1
     },
     {
      "id": "ppd-trust-3",
      "l": "ppd-trust",
      "f": "Does the duty of candour apply if no harm has happened yet?",
-     "b": "Yes, if there is potential for harm or distress"
+     "b": "Yes, if there is potential for harm or distress",
+     "k": 1
     },
     {
      "id": "ppd-trust-4",
@@ -1193,7 +1095,8 @@
      "id": "ppd-trust-5",
      "l": "ppd-trust",
      "f": "Apart from patients, who must health professionals be open and honest with?",
-     "b": "Colleagues, employers, relevant organisations and regulators"
+     "b": "Colleagues, employers, relevant organisations and regulators",
+     "k": 1
     },
     {
      "id": "ppd-trust-6",
@@ -1205,31 +1108,14 @@
      "id": "ppd-trust-7",
      "l": "ppd-trust",
      "f": "What lies at the root of trust?",
-     "b": "Vulnerability"
-    },
-    {
-     "id": "ppd-trust-8",
-     "l": "ppd-trust",
-     "f": "What does it mean to be vulnerable?",
-     "b": "Open to harm and unable to defend yourself"
+     "b": "Vulnerability",
+     "k": 1
     },
     {
      "id": "ppd-trust-9",
      "l": "ppd-trust",
      "f": "How is trust in a relationship built?",
      "b": "Over repeated interactions"
-    },
-    {
-     "id": "ppd-trust-10",
-     "l": "ppd-trust",
-     "f": "What is trust by category?",
-     "b": "Trusting a person because of the group they seem to belong to"
-    },
-    {
-     "id": "ppd-trust-11",
-     "l": "ppd-trust",
-     "f": "How can a uniform help with trust?",
-     "b": "It helps people spot trustworthy officials, such as in an emergency"
     },
     {
      "id": "ppd-trust-12",
@@ -1241,13 +1127,15 @@
      "id": "ppd-trust-13",
      "l": "ppd-trust",
      "f": "What is the difference between an expectation and a prediction?",
-     "b": "An expectation is what someone should do, not just what they are likely to do"
+     "b": "An expectation is what someone should do, not just what they are likely to do",
+     "k": 1
     },
     {
      "id": "ppd-trust-14",
      "l": "ppd-trust",
      "f": "Why do patients have to be vulnerable to dental professionals?",
-     "b": "They rely on the implied promise that you care and want to help"
+     "b": "They rely on the implied promise that you care and want to help",
+     "k": 1
     },
     {
      "id": "ppd-trust-15",
@@ -1256,34 +1144,25 @@
      "b": "That you didn't care about them"
     },
     {
-     "id": "ppd-trust-16",
-     "l": "ppd-trust",
-     "f": "What can happen to society without trust?",
-     "b": "It breaks down"
-    },
-    {
-     "id": "ppd-trust-17",
-     "l": "ppd-trust",
-     "f": "When malpractice is uncovered, how can it feel to the public?",
-     "b": "As a betrayal of the professional's role"
-    },
-    {
      "id": "ppd-ethics-1",
      "l": "ppd-ethics",
      "f": "What is ethics?",
-     "b": "Working out moral right from wrong; it is also a branch of philosophy"
+     "b": "Working out moral right from wrong; it is also a branch of philosophy",
+     "k": 1
     },
     {
      "id": "ppd-ethics-2",
      "l": "ppd-ethics",
      "f": "What does consequentialism use to judge an act?",
-     "b": "Its consequences"
+     "b": "Its consequences",
+     "k": 1
     },
     {
      "id": "ppd-ethics-3",
      "l": "ppd-ethics",
      "f": "What does utilitarianism say is the best action?",
-     "b": "The one that maximises utility"
+     "b": "The one that maximises utility",
+     "k": 1
     },
     {
      "id": "ppd-ethics-4",
@@ -1295,7 +1174,8 @@
      "id": "ppd-ethics-5",
      "l": "ppd-ethics",
      "f": "What does deontology use to judge an act?",
-     "b": "Rules, duties and intentions"
+     "b": "Rules, duties and intentions",
+     "k": 1
     },
     {
      "id": "ppd-ethics-6",
@@ -1307,37 +1187,22 @@
      "id": "ppd-ethics-7",
      "l": "ppd-ethics",
      "f": "What are the four pillars of medical ethics?",
-     "b": "Autonomy, beneficence, non-maleficence, justice"
-    },
-    {
-     "id": "ppd-ethics-8",
-     "l": "ppd-ethics",
-     "f": "Who wrote Principles of Biomedical Ethics?",
-     "b": "Beauchamp and Childress"
+     "b": "Autonomy, beneficence, non-maleficence, justice",
+     "k": 1
     },
     {
      "id": "ppd-ethics-9",
      "l": "ppd-ethics",
      "f": "Give one problem with deontology.",
-     "b": "Rules can clash, be inflexible or lead to problematic results"
-    },
-    {
-     "id": "ppd-ethics-10",
-     "l": "ppd-ethics",
-     "f": "What is a dilemma when following GDC standards?",
-     "b": "A conflict between two standards"
-    },
-    {
-     "id": "ppd-ethics-11",
-     "l": "ppd-ethics",
-     "f": "Name the six ethics skills taught.",
-     "b": "Ethical perception, critical thinking, building an argument, communicating arguments, justifying a position, insight and reflection"
+     "b": "Rules can clash, be inflexible or lead to problematic results",
+     "k": 1
     },
     {
      "id": "ppd-ethics-12",
      "l": "ppd-ethics",
      "f": "What are the four GDC principles of professionalism?",
-     "b": "Treat patients with respect; practise safely and effectively; maintain trust in the profession; work in partnership with others"
+     "b": "Treat patients with respect; practise safely and effectively; maintain trust in the profession; work in partnership with others",
+     "k": 1
     },
     {
      "id": "ppd-ethics-13",
@@ -1349,13 +1214,8 @@
      "id": "ppd-ethics-14",
      "l": "ppd-ethics",
      "f": "Why aren't the GDC Standards enough on their own?",
-     "b": "They can't cover how to interpret or apply them, conflicts, or unexpected events"
-    },
-    {
-     "id": "ppd-ethics-15",
-     "l": "ppd-ethics",
-     "f": "What does the villain's poison example question?",
-     "b": "Whether good results alone make an act right"
+     "b": "They can't cover how to interpret or apply them, conflicts, or unexpected events",
+     "k": 1
     },
     {
      "id": "ppd-ethics-16",
@@ -1981,67 +1841,43 @@
      "id": "integrity-1",
      "l": "integrity",
      "f": "What does academic integrity mean in short?",
-     "b": "Being honest and responsible in your academic work"
+     "b": "Being honest and responsible in your academic work",
+     "k": 1
     },
     {
      "id": "integrity-2",
      "l": "integrity",
      "f": "What is academic misconduct?",
-     "b": "Any attempt by a student to gain an unfair advantage in assessment"
+     "b": "Any attempt by a student to gain an unfair advantage in assessment",
+     "k": 1
     },
     {
      "id": "integrity-3",
      "l": "integrity",
      "f": "What is plagiarism?",
-     "b": "Presenting someone else's work as if it were your own"
+     "b": "Presenting someone else's work as if it were your own",
+     "k": 1
     },
     {
      "id": "integrity-4",
      "l": "integrity",
      "f": "What is collusion?",
-     "b": "Unauthorised collaboration on work that should be independent"
-    },
-    {
-     "id": "integrity-5",
-     "l": "integrity",
-     "f": "What is cheating, in University rules?",
-     "b": "Breaking any rule on the conduct of University examinations"
+     "b": "Unauthorised collaboration on work that should be independent",
+     "k": 1
     },
     {
      "id": "integrity-6",
      "l": "integrity",
      "f": "Is poor referencing an offence if you didn't mean it?",
-     "b": "Yes, whether you intended it or not"
+     "b": "Yes, whether you intended it or not",
+     "k": 1
     },
     {
      "id": "integrity-7",
      "l": "integrity",
      "f": "Why can't you submit the same work for two assessments?",
-     "b": "It counts as misconduct (using work twice), because you would get credit twice"
-    },
-    {
-     "id": "integrity-8",
-     "l": "integrity",
-     "f": "What kind of proofreading help is never allowed?",
-     "b": "Paid or commercial services"
-    },
-    {
-     "id": "integrity-9",
-     "l": "integrity",
-     "f": "How long does a misconduct record stay on your file?",
-     "b": "Until you graduate"
-    },
-    {
-     "id": "integrity-10",
-     "l": "integrity",
-     "f": "Where else does a misconduct record appear?",
-     "b": "In academic references"
-    },
-    {
-     "id": "integrity-11",
-     "l": "integrity",
-     "f": "Which committee can exclude a student for misconduct?",
-     "b": "The Committee on Applications"
+     "b": "It counts as misconduct (using work twice), because you would get credit twice",
+     "k": 1
     },
     {
      "id": "integrity-12",
@@ -2059,43 +1895,35 @@
      "id": "integrity-14",
      "l": "integrity",
      "f": "Should you aim for 0% similarity on Turnitin?",
-     "b": "No"
-    },
-    {
-     "id": "integrity-15",
-     "l": "integrity",
-     "f": "What do staff check first in a Turnitin report?",
-     "b": "Whether the work has been referenced properly"
+     "b": "No",
+     "k": 1
     },
     {
      "id": "integrity-16",
      "l": "integrity",
      "f": "What are the two parts of proper referencing?",
-     "b": "In-text citation and reference list"
+     "b": "In-text citation and reference list",
+     "k": 1
     },
     {
      "id": "integrity-17",
      "l": "integrity",
      "f": "What does an in-text citation include?",
-     "b": "The author's name and the year of publication"
+     "b": "The author's name and the year of publication",
+     "k": 1
     },
     {
      "id": "integrity-18",
      "l": "integrity",
      "f": "What does a direct quotation need as well as a reference?",
-     "b": "Quotation marks and a page number"
+     "b": "Quotation marks and a page number",
+     "k": 1
     },
     {
      "id": "integrity-19",
      "l": "integrity",
      "f": "Why should you avoid direct quotations?",
      "b": "Your own words show what you have understood"
-    },
-    {
-     "id": "integrity-20",
-     "l": "integrity",
-     "f": "What does peer assistance allow?",
-     "b": "Advice on content, logic and clarity"
     },
     {
      "id": "integrity-21",
@@ -2107,19 +1935,8 @@
      "id": "integrity-22",
      "l": "integrity",
      "f": "When may you use technologies such as GenAI for coursework?",
-     "b": "When the assessment brief doesn't restrict it, and only to support you"
-    },
-    {
-     "id": "integrity-23",
-     "l": "integrity",
-     "f": "Which policy replaced the Proofreading Policy and GenAI guidance?",
-     "b": "The Academic Integrity and Assistance Policy"
-    },
-    {
-     "id": "integrity-24",
-     "l": "integrity",
-     "f": "What replaced the GenAI traffic lights in assessment briefs?",
-     "b": "Clear statements about the use of assistance"
+     "b": "When the assessment brief doesn't restrict it, and only to support you",
+     "k": 1
     },
     {
      "id": "integrity-25",
@@ -2128,46 +1945,24 @@
      "b": "Systematically checking for errors in spelling, punctuation, grammar and sentence construction"
     },
     {
-     "id": "integrity-26",
-     "l": "integrity",
-     "f": "What is editing?",
-     "b": "Changing text beyond proofreading, such as expanding or condensing the academic content"
-    },
-    {
      "id": "integrity-27",
      "l": "integrity",
      "f": "Whose job is it to proofread your work?",
      "b": "Yours"
     },
     {
-     "id": "integrity-28",
-     "l": "integrity",
-     "f": "What may a tutor NOT do to your draft?",
-     "b": "Rewrite, edit or amend it, or correct every error throughout"
-    },
-    {
      "id": "integrity-29",
      "l": "integrity",
      "f": "What must you never use generative AI for?",
-     "b": "Generating or falsifying work"
+     "b": "Generating or falsifying work",
+     "k": 1
     },
     {
      "id": "integrity-30",
      "l": "integrity",
      "f": "What must you do whenever you use generative AI in your work?",
-     "b": "Acknowledge it"
-    },
-    {
-     "id": "integrity-31",
-     "l": "integrity",
-     "f": "Who should you ask if you're unsure what help is allowed?",
-     "b": "Your programme leader, module leader or academic personal tutor"
-    },
-    {
-     "id": "reflect-1",
-     "l": "reflect",
-     "f": "Who described reflection as thinking to reach an anticipated outcome?",
-     "b": "Moon (1999)"
+     "b": "Acknowledge it",
+     "k": 1
     },
     {
      "id": "reflect-2",
@@ -2176,82 +1971,74 @@
      "b": "A complicated or unstructured one with no obvious solution"
     },
     {
-     "id": "reflect-3",
-     "l": "reflect",
-     "f": "Besides knowledge and understanding, what does reflection process further?",
-     "b": "Emotions"
-    },
-    {
-     "id": "reflect-4",
-     "l": "reflect",
-     "f": "Who proposed that health professionals learn from clinical experience?",
-     "b": "Schön (1983)"
-    },
-    {
      "id": "reflect-5",
      "l": "reflect",
      "f": "Reflection done in real time during a difficult decision is called...?",
-     "b": "Reflection-in-action"
+     "b": "Reflection-in-action",
+     "k": 1
     },
     {
      "id": "reflect-6",
      "l": "reflect",
      "f": "Reflection done after an event is called...?",
-     "b": "Reflection-on-action"
-    },
-    {
-     "id": "reflect-7",
-     "l": "reflect",
-     "f": "Who said emotion and personal factors matter in reflection?",
-     "b": "Boud and colleagues (1985)"
+     "b": "Reflection-on-action",
+     "k": 1
     },
     {
      "id": "reflect-8",
      "l": "reflect",
      "f": "How is insight cultivated, according to the GDC?",
-     "b": "Through regular reflection"
+     "b": "Through regular reflection",
+     "k": 1
     },
     {
      "id": "reflect-9",
      "l": "reflect",
      "f": "What are the six stages of Gibbs' cycle?",
-     "b": "Description, feelings, evaluation, analysis, conclusion, action plan"
+     "b": "Description, feelings, evaluation, analysis, conclusion, action plan",
+     "k": 1
     },
     {
      "id": "reflect-10",
      "l": "reflect",
      "f": "What is asked at the description stage of Gibbs' cycle?",
-     "b": "What happened?"
+     "b": "What happened?",
+     "k": 1
     },
     {
      "id": "reflect-11",
      "l": "reflect",
      "f": "What is asked at the feelings stage of Gibbs' cycle?",
-     "b": "What were you thinking and feeling?"
+     "b": "What were you thinking and feeling?",
+     "k": 1
     },
     {
      "id": "reflect-12",
      "l": "reflect",
      "f": "What is asked at the evaluation stage of Gibbs' cycle?",
-     "b": "What was good and bad about the experience?"
+     "b": "What was good and bad about the experience?",
+     "k": 1
     },
     {
      "id": "reflect-13",
      "l": "reflect",
      "f": "What is asked at the analysis stage of Gibbs' cycle?",
-     "b": "What sense can you make of the situation?"
+     "b": "What sense can you make of the situation?",
+     "k": 1
     },
     {
      "id": "reflect-14",
      "l": "reflect",
      "f": "What is asked at the conclusion stage of Gibbs' cycle?",
-     "b": "What else could you have done?"
+     "b": "What else could you have done?",
+     "k": 1
     },
     {
      "id": "reflect-15",
      "l": "reflect",
      "f": "What is asked at the action plan stage of Gibbs' cycle?",
-     "b": "If it arose again, what would you do?"
+     "b": "If it arose again, what would you do?",
+     "k": 1
     },
     {
      "id": "reflect-16",
@@ -2266,58 +2053,10 @@
      "b": "Analysis (reasoning)"
     },
     {
-     "id": "reflect-18",
-     "l": "reflect",
-     "f": "In the School's model, what is another word for description?",
-     "b": "Reporting"
-    },
-    {
-     "id": "reflect-19",
-     "l": "reflect",
-     "f": "In the School's model, what is another word for the feelings level?",
-     "b": "Relating"
-    },
-    {
-     "id": "reflect-20",
-     "l": "reflect",
-     "f": "In the School's model, what is another word for future action?",
-     "b": "Reconstructing"
-    },
-    {
-     "id": "reflect-21",
-     "l": "reflect",
-     "f": "Does reflective writing have to follow the model in order?",
-     "b": "No, but it should have a balance of the different elements"
-    },
-    {
-     "id": "reflect-22",
-     "l": "reflect",
-     "f": "What are reflective writing prompts?",
-     "b": "Starting points or guides for thinking and writing, not set questions"
-    },
-    {
-     "id": "reflect-23",
-     "l": "reflect",
-     "f": "What does CAFS record?",
-     "b": "Your treatment sessions, feedback, reflections and clinical progress"
-    },
-    {
      "id": "reflect-24",
      "l": "reflect",
      "f": "What are the four parts of the Year 1 reflective portfolio?",
      "b": "Well-being Strategies, Cultural Humility, Continuous Action on Feedback, Education Transition Document Capability Statements"
-    },
-    {
-     "id": "reflect-25",
-     "l": "reflect",
-     "f": "How many strengths and areas for development are needed to meet expectations?",
-     "b": "At least 2 of each"
-    },
-    {
-     "id": "reflect-26",
-     "l": "reflect",
-     "f": "How many actions per area for development are needed to meet expectations?",
-     "b": "At least 2, saying when and how"
     },
     {
      "id": "reflect-27",
@@ -2329,19 +2068,15 @@
      "id": "reflect-28",
      "l": "reflect",
      "f": "What must a proposed action explain?",
-     "b": "What will be done, how and when"
+     "b": "What will be done, how and when",
+     "k": 1
     },
     {
      "id": "reflect-29",
      "l": "reflect",
      "f": "What is insight in the portfolio criteria?",
-     "b": "Understanding the reasons behind your strengths and areas for development by linking them to evidence"
-    },
-    {
-     "id": "reflect-30",
-     "l": "reflect",
-     "f": "What does Continuous Action on Feedback ask you to reflect on?",
-     "b": "Your formative exam"
+     "b": "Understanding the reasons behind your strengths and areas for development by linking them to evidence",
+     "k": 1
     }
    ],
    "questions": [
@@ -2554,7 +2289,7 @@
        "title": "The key points",
        "points": [
         "Wellbeing is **more than the absence of ill health**.",
-        "Stress is a natural response. **Eustress** is good stress; **distress** is bad stress.",
+        "Stress is a natural response. **Eustress** is good stress; **distress** is bad stress (Hans Selye's terms).",
         "**Burnout** comes from chronic workplace stress that hasn't been managed: exhaustion, distance or cynicism, and reduced effectiveness."
        ]
       },
@@ -3150,103 +2885,71 @@
      "id": "wellbeing-1",
      "l": "wellbeing",
      "f": "How does the WHO describe wellbeing?",
-     "b": "A positive state for individuals and societies, including quality of life and a sense of meaning and purpose"
+     "b": "A positive state for individuals and societies, including quality of life and a sense of meaning and purpose",
+     "k": 1
     },
     {
      "id": "wellbeing-2",
      "l": "wellbeing",
      "f": "Is wellbeing just the absence of ill health?",
-     "b": "No, it includes how people feel about themselves and their lives"
-    },
-    {
-     "id": "wellbeing-3",
-     "l": "wellbeing",
-     "f": "What share of dentists say job stress exceeds their ability to cope?",
-     "b": "Nearly 50%"
-    },
-    {
-     "id": "wellbeing-4",
-     "l": "wellbeing",
-     "f": "In the GDC's 2021 figures, what percentage of dental students experienced burnout?",
-     "b": "57.8%"
-    },
-    {
-     "id": "wellbeing-5",
-     "l": "wellbeing",
-     "f": "In the GDC's 2021 figures, what percentage of dental students showed psychological distress?",
-     "b": "50.2%"
-    },
-    {
-     "id": "wellbeing-6",
-     "l": "wellbeing",
-     "f": "In the GDC's 2021 figures, what percentage of dental students reported suicidal thoughts?",
-     "b": "16%"
-    },
-    {
-     "id": "wellbeing-7",
-     "l": "wellbeing",
-     "f": "In a 2026 systematic review, about how many dental students experience burnout?",
-     "b": "About 1 in 4"
+     "b": "No, it includes how people feel about themselves and their lives",
+     "k": 1
     },
     {
      "id": "wellbeing-8",
      "l": "wellbeing",
      "f": "What three things is high stress in dental students linked to?",
-     "b": "Impaired professional judgement, risk of substance abuse, leaving the course early"
+     "b": "Impaired professional judgement, risk of substance abuse, leaving the course early",
+     "k": 1
     },
     {
      "id": "wellbeing-9",
      "l": "wellbeing",
      "f": "How does the WHO define stress?",
-     "b": "A state of worry or mental tension caused by a difficult situation"
+     "b": "A state of worry or mental tension caused by a difficult situation",
+     "k": 1
     },
     {
      "id": "wellbeing-10",
      "l": "wellbeing",
      "f": "What is eustress?",
-     "b": "Good stress"
+     "b": "Good stress",
+     "k": 1
     },
     {
      "id": "wellbeing-11",
      "l": "wellbeing",
      "f": "What is distress?",
-     "b": "Bad stress"
-    },
-    {
-     "id": "wellbeing-12",
-     "l": "wellbeing",
-     "f": "Who came up with eustress and distress?",
-     "b": "Hans Selye"
+     "b": "Bad stress",
+     "k": 1
     },
     {
      "id": "wellbeing-13",
      "l": "wellbeing",
      "f": "In the Chimp Model, what does the Human do?",
-     "b": "Uses facts, logic and rational thinking"
+     "b": "Uses facts, logic and rational thinking",
+     "k": 1
     },
     {
      "id": "wellbeing-14",
      "l": "wellbeing",
      "f": "In the Chimp Model, what does the Chimp do?",
-     "b": "Acts on impulse and emotion, outside your control"
+     "b": "Acts on impulse and emotion, outside your control",
+     "k": 1
     },
     {
      "id": "wellbeing-15",
      "l": "wellbeing",
      "f": "In the Chimp Model, what is the Computer?",
-     "b": "A memory bank of experiences, beliefs and habits"
-    },
-    {
-     "id": "wellbeing-16",
-     "l": "wellbeing",
-     "f": "Which brain part does the Chimp represent?",
-     "b": "The amygdala"
+     "b": "A memory bank of experiences, beliefs and habits",
+     "k": 1
     },
     {
      "id": "wellbeing-17",
      "l": "wellbeing",
      "f": "Which response is the amygdala linked to?",
-     "b": "Fight, flight or freeze"
+     "b": "Fight, flight or freeze",
+     "k": 1
     },
     {
      "id": "wellbeing-18",
@@ -3255,40 +2958,25 @@
      "b": "Coping strategies"
     },
     {
-     "id": "wellbeing-19",
-     "l": "wellbeing",
-     "f": "What may happen to the amygdala under extreme stress?",
-     "b": "It becomes hyperreactive and may change in size"
-    },
-    {
-     "id": "wellbeing-20",
-     "l": "wellbeing",
-     "f": "What three things can long-term stress affect?",
-     "b": "Brain structure, cognitive ability and mental health"
-    },
-    {
      "id": "wellbeing-21",
      "l": "wellbeing",
      "f": "Which hormone is the stress hormone in long-term stress?",
-     "b": "Cortisol"
+     "b": "Cortisol",
+     "k": 1
     },
     {
      "id": "wellbeing-22",
      "l": "wellbeing",
      "f": "How can long-term stress affect the prefrontal cortex?",
-     "b": "Fewer connections, so it's harder to regulate thoughts, emotions and behaviour"
+     "b": "Fewer connections, so it's harder to regulate thoughts, emotions and behaviour",
+     "k": 1
     },
     {
      "id": "wellbeing-23",
      "l": "wellbeing",
      "f": "How can long-term stress affect the hippocampus?",
-     "b": "Smaller volume and fewer new neurons, so it's harder to store new learning"
-    },
-    {
-     "id": "wellbeing-24",
-     "l": "wellbeing",
-     "f": "What does the vicious cycle of stress link together?",
-     "b": "Thoughts, feelings (emotional and physical) and behaviours"
+     "b": "Smaller volume and fewer new neurons, so it's harder to store new learning",
+     "k": 1
     },
     {
      "id": "wellbeing-25",
@@ -3303,18 +2991,6 @@
      "b": "Cognitive"
     },
     {
-     "id": "wellbeing-27",
-     "l": "wellbeing",
-     "f": "Is a sense of dread a physical, emotional, behavioural or cognitive sign of stress?",
-     "b": "Emotional"
-    },
-    {
-     "id": "wellbeing-28",
-     "l": "wellbeing",
-     "f": "Is withdrawing from people a physical, emotional, behavioural or cognitive sign of stress?",
-     "b": "Behavioural"
-    },
-    {
      "id": "wellbeing-29",
      "l": "wellbeing",
      "f": "Is fatigue a physical, emotional, behavioural or cognitive sign of stress?",
@@ -3324,31 +3000,22 @@
      "id": "wellbeing-30",
      "l": "wellbeing",
      "f": "How does the WHO define burnout?",
-     "b": "An occupational syndrome from chronic workplace stress that has not been successfully managed"
+     "b": "An occupational syndrome from chronic workplace stress that has not been successfully managed",
+     "k": 1
     },
     {
      "id": "wellbeing-31",
      "l": "wellbeing",
      "f": "What are the three features of burnout?",
-     "b": "Emotional exhaustion, mental distance or cynicism about work, reduced professional effectiveness"
+     "b": "Emotional exhaustion, mental distance or cynicism about work, reduced professional effectiveness",
+     "k": 1
     },
     {
      "id": "wellbeing-32",
      "l": "wellbeing",
      "f": "What is resilience?",
-     "b": "The capacity to handle difficult times and respond flexibly"
-    },
-    {
-     "id": "wellbeing-33",
-     "l": "wellbeing",
-     "f": "In the stress bucket, what does healthy coping do?",
-     "b": "Lets the water (stress) out"
-    },
-    {
-     "id": "wellbeing-34",
-     "l": "wellbeing",
-     "f": "In the stress bucket, what does unhealthy coping do?",
-     "b": "Puts the water back in"
+     "b": "The capacity to handle difficult times and respond flexibly",
+     "k": 1
     },
     {
      "id": "wellbeing-35",
@@ -3366,25 +3033,14 @@
      "id": "wellbeing-37",
      "l": "wellbeing",
      "f": "What does STOPP stand for?",
-     "b": "Stop, Take a breath, Observe, Perspective, Practise what works"
+     "b": "Stop, Take a breath, Observe, Perspective, Practise what works",
+     "k": 1
     },
     {
      "id": "wellbeing-38",
      "l": "wellbeing",
      "f": "How does square breathing work?",
      "b": "Breathe in for 4, hold for 4, breathe out for 4, hold for 4"
-    },
-    {
-     "id": "wellbeing-39",
-     "l": "wellbeing",
-     "f": "How much moderate aerobic activity is advised each week for ages 19–64?",
-     "b": "150 minutes"
-    },
-    {
-     "id": "wellbeing-40",
-     "l": "wellbeing",
-     "f": "How long before bed should devices go off?",
-     "b": "30–60 minutes"
     },
     {
      "id": "wellbeing-41",
@@ -3399,82 +3055,44 @@
      "b": "The Student Support Team"
     },
     {
-     "id": "wellbeing-43",
-     "l": "wellbeing",
-     "f": "Who should you see about bereavement or homesickness?",
-     "b": "The Pastoral Care and Wellbeing Advisor"
-    },
-    {
      "id": "wellbeing-44",
      "l": "wellbeing",
      "f": "Are all sources of stress individual?",
      "b": "No, many are structural"
     },
     {
-     "id": "wellbeing-45",
-     "l": "wellbeing",
-     "f": "How might stress help build resilience?",
-     "b": "It comes from meaningful activities, so it can act as a coping mechanism"
-    },
-    {
      "id": "study-1-1",
      "l": "study-1",
      "f": "How many hours of sleep do young adults typically need?",
-     "b": "7–9 hours a night"
+     "b": "7–9 hours a night",
+     "k": 1
     },
     {
      "id": "study-1-2",
      "l": "study-1",
      "f": "What happens to memories during sleep?",
-     "b": "They move from short-term to long-term storage"
+     "b": "They move from short-term to long-term storage",
+     "k": 1
     },
     {
      "id": "study-1-3",
      "l": "study-1",
      "f": "What is consolidation?",
-     "b": "The strengthening of memories"
-    },
-    {
-     "id": "study-1-4",
-     "l": "study-1",
-     "f": "What can one week of under 6 hours' sleep a night change?",
-     "b": "Gene expression linked to metabolism, immune function and stress"
-    },
-    {
-     "id": "study-1-5",
-     "l": "study-1",
-     "f": "What percentage of students feel tired at least once a week?",
-     "b": "75%"
-    },
-    {
-     "id": "study-1-6",
-     "l": "study-1",
-     "f": "Which four things are reduced by a week of 5 hours' sleep a night?",
-     "b": "Mood, attention, working memory and executive function"
+     "b": "The strengthening of memories",
+     "k": 1
     },
     {
      "id": "study-1-7",
      "l": "study-1",
      "f": "Does weekend catch-up sleep fully restore performance?",
-     "b": "No, especially not sustained attention"
+     "b": "No, especially not sustained attention",
+     "k": 1
     },
     {
      "id": "study-1-8",
      "l": "study-1",
      "f": "What is social jet lag?",
      "b": "A mismatch between your biological clock and your social obligations"
-    },
-    {
-     "id": "study-1-9",
-     "l": "study-1",
-     "f": "How long should a nap be?",
-     "b": "20–30 minutes, and not late in the day"
-    },
-    {
-     "id": "study-1-10",
-     "l": "study-1",
-     "f": "What should the bedroom be like for good sleep?",
-     "b": "Dark, cool and quiet"
     },
     {
      "id": "study-1-11",
@@ -3492,25 +3110,22 @@
      "id": "study-1-13",
      "l": "study-1",
      "f": "Which stress pathway causes the immediate fight, flight or freeze response?",
-     "b": "The SAM pathway"
+     "b": "The SAM pathway",
+     "k": 1
     },
     {
      "id": "study-1-14",
      "l": "study-1",
      "f": "Which stress pathway releases cortisol?",
-     "b": "The HPA axis"
+     "b": "The HPA axis",
+     "k": 1
     },
     {
      "id": "study-1-15",
      "l": "study-1",
      "f": "Where is cortisol released from?",
-     "b": "The adrenal cortex"
-    },
-    {
-     "id": "study-1-16",
-     "l": "study-1",
-     "f": "About how long after a stressor does cortisol peak?",
-     "b": "20 minutes"
+     "b": "The adrenal cortex",
+     "k": 1
     },
     {
      "id": "study-1-17",
@@ -3519,34 +3134,18 @@
      "b": "When there isn't enough recovery time"
     },
     {
-     "id": "study-1-18",
-     "l": "study-1",
-     "f": "Is time management an external or internal strategy for stress?",
-     "b": "External"
-    },
-    {
-     "id": "study-1-19",
-     "l": "study-1",
-     "f": "Is having a supportive social network an external or internal strategy for stress?",
-     "b": "Internal"
-    },
-    {
-     "id": "study-1-20",
-     "l": "study-1",
-     "f": "How much of body weight is the brain?",
-     "b": "About 2%"
-    },
-    {
      "id": "study-1-21",
      "l": "study-1",
      "f": "How much of the body's energy does the brain use?",
-     "b": "About 20%"
+     "b": "About 20%",
+     "k": 1
     },
     {
      "id": "study-1-22",
      "l": "study-1",
      "f": "What is the brain's main fuel?",
-     "b": "Glucose from carbohydrates"
+     "b": "Glucose from carbohydrates",
+     "k": 1
     },
     {
      "id": "study-1-23",
@@ -3555,34 +3154,25 @@
      "b": "Whole grains"
     },
     {
-     "id": "study-1-24",
-     "l": "study-1",
-     "f": "How long can short-term fasting last before it may reduce cognitive function?",
-     "b": "3–48 hours"
-    },
-    {
      "id": "study-1-25",
      "l": "study-1",
      "f": "What level of dehydration reduces attention and memory?",
-     "b": "2%"
-    },
-    {
-     "id": "study-1-26",
-     "l": "study-1",
-     "f": "How soon after intake does caffeine peak?",
-     "b": "About 30 minutes"
+     "b": "2%",
+     "k": 1
     },
     {
      "id": "study-1-27",
      "l": "study-1",
      "f": "How long before bed should you stop caffeine?",
-     "b": "At least 8 hours"
+     "b": "At least 8 hours",
+     "k": 1
     },
     {
      "id": "study-1-28",
      "l": "study-1",
      "f": "What is the safe daily limit for caffeine?",
-     "b": "400 mg"
+     "b": "400 mg",
+     "k": 1
     },
     {
      "id": "study-1-29",
@@ -3591,46 +3181,10 @@
      "b": "200 mg"
     },
     {
-     "id": "study-1-30",
-     "l": "study-1",
-     "f": "What dose of caffeine may cause a fine hand tremor?",
-     "b": "2.5 mg/kg"
-    },
-    {
-     "id": "study-1-31",
-     "l": "study-1",
-     "f": "What does 5 mg/kg of caffeine do to dexterity?",
-     "b": "Makes it worse"
-    },
-    {
      "id": "study-1-32",
      "l": "study-1",
      "f": "Does caffeine reduce the error rate in tired clinicians?",
      "b": "No"
-    },
-    {
-     "id": "study-1-33",
-     "l": "study-1",
-     "f": "What does caffeine restore in sleep-deprived people doing tasks?",
-     "b": "Speed of completing the task"
-    },
-    {
-     "id": "study-1-34",
-     "l": "study-1",
-     "f": "How long must moderate activity last to improve cognitive performance?",
-     "b": "Even 9 minutes"
-    },
-    {
-     "id": "study-1-35",
-     "l": "study-1",
-     "f": "Which type of exercise is best for focus?",
-     "b": "Aerobic"
-    },
-    {
-     "id": "study-1-36",
-     "l": "study-1",
-     "f": "How much aerobic exercise boosts attention and cognitive flexibility?",
-     "b": "20–30 minutes"
     }
    ],
    "questions": [
@@ -4715,7 +4269,8 @@
      "id": "study-2-1",
      "l": "study-2",
      "f": "What are the three requirements for memory?",
-     "b": "Registration, storage and retrieval"
+     "b": "Registration, storage and retrieval",
+     "k": 1
     },
     {
      "id": "study-2-2",
@@ -4727,19 +4282,15 @@
      "id": "study-2-3",
      "l": "study-2",
      "f": "What is retrieval?",
-     "b": "Consciously getting stored information back"
+     "b": "Consciously getting stored information back",
+     "k": 1
     },
     {
      "id": "study-2-4",
      "l": "study-2",
      "f": "Which skill does an exam mainly test?",
-     "b": "Retrieval"
-    },
-    {
-     "id": "study-2-5",
-     "l": "study-2",
-     "f": "What is another word for registration?",
-     "b": "Encoding"
+     "b": "Retrieval",
+     "k": 1
     },
     {
      "id": "study-2-6",
@@ -4769,49 +4320,36 @@
      "id": "study-2-10",
      "l": "study-2",
      "f": "What are the three stores in the multi-store model?",
-     "b": "Sensory, short-term and long-term memory"
-    },
-    {
-     "id": "study-2-11",
-     "l": "study-2",
-     "f": "How long does sensory memory last?",
-     "b": "Up to 4 seconds"
+     "b": "Sensory, short-term and long-term memory",
+     "k": 1
     },
     {
      "id": "study-2-12",
      "l": "study-2",
      "f": "How many bits of unrelated information can short-term memory hold?",
-     "b": "7"
+     "b": "7",
+     "k": 1
     },
     {
      "id": "study-2-13",
      "l": "study-2",
      "f": "How long does short-term memory last?",
-     "b": "15–30 seconds"
+     "b": "15–30 seconds",
+     "k": 1
     },
     {
      "id": "study-2-14",
      "l": "study-2",
      "f": "How can you increase short-term memory's capacity?",
-     "b": "Chunking"
+     "b": "Chunking",
+     "k": 1
     },
     {
      "id": "study-2-15",
      "l": "study-2",
      "f": "How can you make short-term memory last longer?",
-     "b": "Rehearsal"
-    },
-    {
-     "id": "study-2-16",
-     "l": "study-2",
-     "f": "How is short-term memory mainly coded?",
-     "b": "Acoustically"
-    },
-    {
-     "id": "study-2-17",
-     "l": "study-2",
-     "f": "What is the capacity of long-term memory?",
-     "b": "Unlimited"
+     "b": "Rehearsal",
+     "k": 1
     },
     {
      "id": "study-2-18",
@@ -4823,7 +4361,8 @@
      "id": "study-2-19",
      "l": "study-2",
      "f": "What does the central executive do?",
-     "b": "Coordinates attention and decision making"
+     "b": "Coordinates attention and decision making",
+     "k": 1
     },
     {
      "id": "study-2-20",
@@ -4835,19 +4374,22 @@
      "id": "study-2-21",
      "l": "study-2",
      "f": "Which part of working memory is your inner voice?",
-     "b": "The phonological loop"
+     "b": "The phonological loop",
+     "k": 1
     },
     {
      "id": "study-2-22",
      "l": "study-2",
      "f": "Which part of working memory makes images?",
-     "b": "The visuospatial sketchpad"
+     "b": "The visuospatial sketchpad",
+     "k": 1
     },
     {
      "id": "study-2-23",
      "l": "study-2",
      "f": "What are the two types of declarative memory?",
-     "b": "Semantic and episodic"
+     "b": "Semantic and episodic",
+     "k": 1
     },
     {
      "id": "study-2-24",
@@ -4862,28 +4404,17 @@
      "b": "Episodic"
     },
     {
-     "id": "study-2-26",
-     "l": "study-2",
-     "f": "Why isn't episodic memory always reliable?",
-     "b": "It can be reshaped each time it's recalled"
-    },
-    {
      "id": "study-2-27",
      "l": "study-2",
      "f": "Which type of memory holds motor skills?",
-     "b": "Procedural (non-declarative)"
+     "b": "Procedural (non-declarative)",
+     "k": 1
     },
     {
      "id": "study-2-28",
      "l": "study-2",
      "f": "Fear of the dentist is an example of what kind of conditioning?",
      "b": "Classical (Pavlovian)"
-    },
-    {
-     "id": "study-2-29",
-     "l": "study-2",
-     "f": "Checking your phone for social rewards is an example of what kind of conditioning?",
-     "b": "Operant"
     },
     {
      "id": "study-2-30",
@@ -4895,7 +4426,8 @@
      "id": "study-2-31",
      "l": "study-2",
      "f": "What is elaborate rehearsal?",
-     "b": "Focusing on meaning rather than repeating"
+     "b": "Focusing on meaning rather than repeating",
+     "k": 1
     },
     {
      "id": "study-2-32",
@@ -4904,16 +4436,11 @@
      "b": "Because mistakes that become automatic are hard to fix"
     },
     {
-     "id": "study-2-33",
-     "l": "study-2",
-     "f": "Which four factors influence procedural learning?",
-     "b": "Timing, practice, duration and sleep"
-    },
-    {
      "id": "study-2-34",
      "l": "study-2",
      "f": "What are the three core executive functions?",
-     "b": "Inhibitory control, working memory, cognitive flexibility"
+     "b": "Inhibitory control, working memory, cognitive flexibility",
+     "k": 1
     },
     {
      "id": "study-2-35",
@@ -4922,52 +4449,32 @@
      "b": "Suppressing impulses, distractions and irrelevant information"
     },
     {
-     "id": "study-2-36",
-     "l": "study-2",
-     "f": "What is cognitive flexibility also called?",
-     "b": "Set shifting"
-    },
-    {
-     "id": "study-2-37",
-     "l": "study-2",
-     "f": "Which executive function is like reflection on your own thinking?",
-     "b": "Metacognition (self-monitoring)"
-    },
-    {
      "id": "study-2-38",
      "l": "study-2",
      "f": "What is cognitive load?",
-     "b": "The mental effort used in working memory at any moment"
+     "b": "The mental effort used in working memory at any moment",
+     "k": 1
     },
     {
      "id": "study-2-39",
      "l": "study-2",
      "f": "Which type of cognitive load should you maximise?",
-     "b": "Germane (good)"
+     "b": "Germane (good)",
+     "k": 1
     },
     {
      "id": "study-2-40",
      "l": "study-2",
      "f": "Which type of cognitive load should you minimise?",
-     "b": "Extraneous (bad)"
+     "b": "Extraneous (bad)",
+     "k": 1
     },
     {
      "id": "study-2-41",
      "l": "study-2",
      "f": "Which type of cognitive load is unavoidable?",
-     "b": "Intrinsic"
-    },
-    {
-     "id": "study-2-42",
-     "l": "study-2",
-     "f": "Is explaining a topic to a friend germane, extraneous or intrinsic load?",
-     "b": "Germane"
-    },
-    {
-     "id": "study-2-43",
-     "l": "study-2",
-     "f": "Is a buzzing phone germane, extraneous or intrinsic load?",
-     "b": "Extraneous"
+     "b": "Intrinsic",
+     "k": 1
     },
     {
      "id": "study-2-44",
@@ -4979,31 +4486,8 @@
      "id": "study-3-1",
      "l": "study-3",
      "f": "Is there evidence that human attention spans are shrinking?",
-     "b": "No, but people switch screens more often"
-    },
-    {
-     "id": "study-3-2",
-     "l": "study-3",
-     "f": "How often did people switch screens in 2004, on average?",
-     "b": "Every 150 seconds"
-    },
-    {
-     "id": "study-3-3",
-     "l": "study-3",
-     "f": "How often did people switch screens in 2016, on average?",
-     "b": "Every 47 seconds"
-    },
-    {
-     "id": "study-3-4",
-     "l": "study-3",
-     "f": "Around what age does attention capacity peak?",
-     "b": "43"
-    },
-    {
-     "id": "study-3-5",
-     "l": "study-3",
-     "f": "Which chemical reinforces habits?",
-     "b": "Dopamine"
+     "b": "No, but people switch screens more often",
+     "k": 1
     },
     {
      "id": "study-3-6",
@@ -5021,25 +4505,8 @@
      "id": "study-3-8",
      "l": "study-3",
      "f": "How long does it take on average to form a habit?",
-     "b": "66 days"
-    },
-    {
-     "id": "study-3-9",
-     "l": "study-3",
-     "f": "What range of days can it take to form a habit?",
-     "b": "18 to 254 days"
-    },
-    {
-     "id": "study-3-10",
-     "l": "study-3",
-     "f": "What phrase explains how the brain links cues to focus?",
-     "b": "Neurons that fire together wire together"
-    },
-    {
-     "id": "study-3-11",
-     "l": "study-3",
-     "f": "Around what time does young adults' peak focus often start?",
-     "b": "11 am"
+     "b": "66 days",
+     "k": 1
     },
     {
      "id": "study-3-12",
@@ -5048,70 +4515,39 @@
      "b": "It disrupts sleep and reduces focus"
     },
     {
-     "id": "study-3-13",
-     "l": "study-3",
-     "f": "What does time blocking need to be to work well?",
-     "b": "Realistic"
-    },
-    {
      "id": "study-3-14",
      "l": "study-3",
      "f": "Where does top-down attention start?",
-     "b": "The prefrontal cortex"
+     "b": "The prefrontal cortex",
+     "k": 1
     },
     {
      "id": "study-3-15",
      "l": "study-3",
      "f": "Is choosing to focus on a lecture top-down or bottom-up?",
-     "b": "Top-down"
+     "b": "Top-down",
+     "k": 1
     },
     {
      "id": "study-3-16",
      "l": "study-3",
      "f": "Is looking up because of a loud noise top-down or bottom-up?",
-     "b": "Bottom-up"
-    },
-    {
-     "id": "study-3-17",
-     "l": "study-3",
-     "f": "Which system is older in evolution, top-down or bottom-up?",
-     "b": "Bottom-up"
+     "b": "Bottom-up",
+     "k": 1
     },
     {
      "id": "study-3-18",
      "l": "study-3",
      "f": "Why is it harder to stay focused when tired?",
-     "b": "Top-down control needs mental energy"
-    },
-    {
-     "id": "study-3-19",
-     "l": "study-3",
-     "f": "Is hunger an internal or external distraction?",
-     "b": "Internal"
-    },
-    {
-     "id": "study-3-20",
-     "l": "study-3",
-     "f": "Is a phone notification an internal or external distraction?",
-     "b": "External"
+     "b": "Top-down control needs mental energy",
+     "k": 1
     },
     {
      "id": "study-3-21",
      "l": "study-3",
      "f": "When should you take a break to protect your focus?",
-     "b": "Before your attention drifts"
-    },
-    {
-     "id": "study-3-22",
-     "l": "study-3",
-     "f": "What is scheduled \"worry time\" for?",
-     "b": "Dealing with intrusive thoughts at a set time"
-    },
-    {
-     "id": "study-3-23",
-     "l": "study-3",
-     "f": "How often should you review your distraction strategies?",
-     "b": "Monthly"
+     "b": "Before your attention drifts",
+     "k": 1
     },
     {
      "id": "study-3-24",
@@ -5123,13 +4559,15 @@
      "id": "study-3-25",
      "l": "study-3",
      "f": "Why does task-switching harm learning?",
-     "b": "The brain needs sustained attention to form strong neural connections"
+     "b": "The brain needs sustained attention to form strong neural connections",
+     "k": 1
     },
     {
      "id": "study-3-26",
      "l": "study-3",
      "f": "How long is one Pomodoro work session?",
-     "b": "25 minutes"
+     "b": "25 minutes",
+     "k": 1
     },
     {
      "id": "study-3-27",
@@ -5138,64 +4576,32 @@
      "b": "5 minutes"
     },
     {
-     "id": "study-3-28",
-     "l": "study-3",
-     "f": "What happens after 4 Pomodoro cycles?",
-     "b": "A longer break of 15–20 minutes"
-    },
-    {
-     "id": "study-4-1",
-     "l": "study-4",
-     "f": "Is attending a lecture enough to learn it well?",
-     "b": "No, learning needs active attention"
-    },
-    {
      "id": "study-4-2",
      "l": "study-4",
      "f": "Which matters more for exams: sleep the night before, or over the weeks before?",
-     "b": "Over the weeks before"
-    },
-    {
-     "id": "study-4-3",
-     "l": "study-4",
-     "f": "Which brain system does curiosity activate?",
-     "b": "The reward system (dopaminergic pathways)"
-    },
-    {
-     "id": "study-4-4",
-     "l": "study-4",
-     "f": "Which brain region does curiosity strengthen activity in?",
-     "b": "The hippocampus"
+     "b": "Over the weeks before",
+     "k": 1
     },
     {
      "id": "study-4-5",
      "l": "study-4",
      "f": "Which brain region creates new memories?",
-     "b": "The hippocampus"
+     "b": "The hippocampus",
+     "k": 1
     },
     {
      "id": "study-4-6",
      "l": "study-4",
      "f": "Where does consolidation move memories to?",
-     "b": "The cortex"
+     "b": "The cortex",
+     "k": 1
     },
     {
      "id": "study-4-7",
      "l": "study-4",
      "f": "When does memory consolidation mainly happen?",
-     "b": "During sleep"
-    },
-    {
-     "id": "study-4-8",
-     "l": "study-4",
-     "f": "What two kinds of information does memory tagging prioritise?",
-     "b": "Emotionally significant, and new or unusual"
-    },
-    {
-     "id": "study-4-9",
-     "l": "study-4",
-     "f": "How much more did doodlers remember than non-doodlers?",
-     "b": "About 29%"
+     "b": "During sleep",
+     "k": 1
     },
     {
      "id": "study-4-10",
@@ -5207,133 +4613,105 @@
      "id": "study-4-11",
      "l": "study-4",
      "f": "Which kind of notes is linked to stronger brain activation?",
-     "b": "Handwritten"
+     "b": "Handwritten",
+     "k": 1
     },
     {
      "id": "study-4-12",
      "l": "study-4",
      "f": "What is retrieval practice?",
-     "b": "Testing yourself, for example with flashcards and practice questions"
+     "b": "Testing yourself, for example with flashcards and practice questions",
+     "k": 1
     },
     {
      "id": "study-4-13",
      "l": "study-4",
      "f": "Why does teaching others help you?",
-     "b": "It strengthens your own understanding"
+     "b": "It strengthens your own understanding",
+     "k": 1
     },
     {
      "id": "study-4-14",
      "l": "study-4",
      "f": "What does the S in SMART stand for?",
-     "b": "Specific"
+     "b": "Specific",
+     "k": 1
     },
     {
      "id": "study-4-15",
      "l": "study-4",
      "f": "What does the M in SMART stand for?",
-     "b": "Measurable"
+     "b": "Measurable",
+     "k": 1
     },
     {
      "id": "study-4-16",
      "l": "study-4",
      "f": "What does the A in SMART stand for?",
-     "b": "Achievable"
+     "b": "Achievable",
+     "k": 1
     },
     {
      "id": "study-4-17",
      "l": "study-4",
      "f": "What does the R in SMART stand for?",
-     "b": "Relevant"
+     "b": "Relevant",
+     "k": 1
     },
     {
      "id": "study-4-18",
      "l": "study-4",
      "f": "What does the T in SMART stand for?",
-     "b": "Time-bound"
+     "b": "Time-bound",
+     "k": 1
     },
     {
      "id": "study-4-19",
      "l": "study-4",
      "f": "In the Eisenhower box, what do you do with important but not urgent tasks?",
-     "b": "Schedule them"
+     "b": "Schedule them",
+     "k": 1
     },
     {
      "id": "study-4-20",
      "l": "study-4",
      "f": "In the Eisenhower box, what do you do with urgent but not important tasks?",
-     "b": "Delegate them"
+     "b": "Delegate them",
+     "k": 1
     },
     {
      "id": "study-4-21",
      "l": "study-4",
      "f": "In the Eisenhower box, what do you do with urgent and important tasks?",
-     "b": "Do them now"
+     "b": "Do them now",
+     "k": 1
     },
     {
      "id": "study-4-22",
      "l": "study-4",
      "f": "In the Eisenhower box, what do you do with tasks that are neither urgent nor important?",
-     "b": "Minimise them"
-    },
-    {
-     "id": "study-4-23",
-     "l": "study-4",
-     "f": "How does a good organising system help you learn?",
-     "b": "It lowers your cognitive load"
-    },
-    {
-     "id": "study-4-24",
-     "l": "study-4",
-     "f": "What is deep focus?",
-     "b": "Concentrating intensely on demanding tasks"
-    },
-    {
-     "id": "study-4-25",
-     "l": "study-4",
-     "f": "About how many hours of highly productive work do most people manage a day?",
-     "b": "2.5–3 hours"
-    },
-    {
-     "id": "study-4-26",
-     "l": "study-4",
-     "f": "What may be the upper limit of intense focus in a day?",
-     "b": "Around 6 hours"
+     "b": "Minimise them",
+     "k": 1
     },
     {
      "id": "study-4-27",
      "l": "study-4",
      "f": "How soon should you first revisit a new topic?",
-     "b": "Within 24 hours"
+     "b": "Within 24 hours",
+     "k": 1
     },
     {
      "id": "study-4-28",
      "l": "study-4",
      "f": "How often should you revisit a topic after the first review?",
-     "b": "Every 1–2 weeks, then more often before exams"
-    },
-    {
-     "id": "study-4-29",
-     "l": "study-4",
-     "f": "What matters more than a perfect study schedule?",
-     "b": "Consistency"
+     "b": "Every 1–2 weeks, then more often before exams",
+     "k": 1
     },
     {
      "id": "study-4-30",
      "l": "study-4",
      "f": "What makes a break effective?",
      "b": "It gives relief, is different from the work and lets you recover"
-    },
-    {
-     "id": "study-4-31",
-     "l": "study-4",
-     "f": "How often should you stand up while studying?",
-     "b": "Every 30 minutes"
-    },
-    {
-     "id": "study-4-32",
-     "l": "study-4",
-     "f": "How often should you do strength training each week?",
-     "b": "Twice"
     }
    ],
    "questions": [

@@ -9,7 +9,7 @@ Run it with `npm start`, then open http://localhost:4173.
 Each module is one file: `content/year1/semester1/1252.json`. It has a `code`, `name`, `credits`, `colour` and a list of `topics`. Every topic is a tooth. Inside a topic:
 
 - `lectures`: the notes. Each lecture has an `id`, a `name` and `parts`. A part can have a `title`, then any of `points` (a list), `steps` (a numbered list), `table` (`head` and `rows`) and `remember` (one tip). The first part is always "The key points". Put `**` around a key term to make it bold. The student can change the notes on the site. Their changes are kept in their account, never in these files.
-- `cards`: flashcards. `f` is the front, `b` is the back and `l` is the lecture they belong to.
+- `cards`: flashcards. `f` is the front, `b` is the back and `l` is the lecture they belong to. `"k": 1` makes it a key card, which is shown before the others.
 - `questions`: `q` is the question, `a` the right answer, `x` the four wrong ones, `why` the reason and `l` the lecture. The site shuffles the answers.
 
 The dates and rules of the real exams are in `content/site.json`.
@@ -20,6 +20,10 @@ Rules to keep:
 - Never put lecture slides or past papers in this folder. It will be public.
 
 Run `npm run check` after every change. It finds missing answers, repeated ids and broken files.
+
+## New cards a day
+
+Each module gives 50 new cards a day, key cards first. The student can pick another number in Settings, or press "Learn 20 more" at the end of a deck. The 50 is `NEW_PER_DAY` in `js/anki.js`.
 
 ## Opening a new semester or year
 

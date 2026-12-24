@@ -1,5 +1,6 @@
 import { h, put, plural } from '../dom.js';
 import * as L from '../logic.js';
+import { groupOf } from '../anki.js';
 import { getState, getStatus, save, restore, explain } from '../store.js';
 import { LOOKS, calm, isStart, tidyLook } from '../look.js';
 import { hop, mascot } from '../mascot.js';
@@ -49,12 +50,14 @@ function lookSection() {
 // How many new cards to meet each day, and how long that takes.
 function paceSection(course) {
   const said = h('p', { class: 'hint', role: 'status' });
-  const pick = h('fieldset', { class: 'segments' }, h('legend', {}, 'New cards a day'), h('div', {}, [10, 20, 30, 50].map((n) => h('label', {},
-    h('input', { type: 'radio', name: 'pace', value: n, onchange: () => { save({ settings: { newCards: n } }); draw(); } }), h('span', {}, h('span', {}, n))))));
+  const pick = h('fieldset', { class: 'segments' }, h('legend', {}, 'New cards a day for each module'), h('div', {}, [20, 50, 75, 100].map((n) => h('label', {},
+    h('input', { type: 'radio', name: 'pace', value: n, onchange: () => { save({ settings: { pace: n } }); draw(); } }), h('span', {}, h('span', {}, n))))));
   function draw() {
-    const { c } = getState(), left = everyCard(course).filter((x) => !c[x.id]?.s || c[x.id].s === 'new').length;
+    const { c } = getState(), left = {};
+    for (const x of everyCard(course)) if (!c[x.id]?.s || c[x.id].s === 'new') left[groupOf(x)] = (left[groupOf(x)] || 0) + 1;
+    const all = Object.values(left).reduce((a, b) => a + b, 0), most = Math.max(...Object.values(left)); // The biggest module takes the longest.
     pick.querySelector(`[value="${perDay()}"]`).checked = true;
-    said.textContent = left ? `${plural(left, 'card')} not met yet. At ${perDay()} a day that takes about ${plural(Math.ceil(left / perDay() / 7), 'week')}. Each new card also comes back for a few reviews.` : 'You\'ve met every card.';
+    said.textContent = all ? `${plural(all, 'card')} not met yet. At ${perDay()} a day for each module, that takes about ${plural(Math.ceil(most / perDay() / 7), 'week')}. Key cards come first. Each new card also comes back for a few reviews.` : 'You\'ve met every card.';
   }
   draw();
   return { el: h('section', { class: 'look' }, h('h2', {}, 'Your pace'), pick, said), draw };

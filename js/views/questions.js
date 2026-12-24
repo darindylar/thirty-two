@@ -131,9 +131,9 @@ const NEW_IN_BRUSH = 10, DUE_IN_BRUSH = 20;
 
 export function brushPlan(course) {
   const state = getState();
-  const deck = sortDeck(everyCard(course), state.c, Date.now(), Math.min(NEW_IN_BRUSH, newLeft()));
+  const deck = sortDeck(everyCard(course, true), state.c, Date.now(), newLeft);
   return {
-    cards: [...deck.learning, ...deck.review.slice(0, DUE_IN_BRUSH), ...deck.fresh],
+    cards: [...deck.learning, ...deck.review.slice(0, DUE_IN_BRUSH), ...deck.fresh.slice(0, NEW_IN_BRUSH)],
     questions: L.dailyQuestions(course.modules, state),
   };
 }

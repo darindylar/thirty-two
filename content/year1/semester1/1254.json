@@ -506,25 +506,22 @@
      "id": "pop-1-1",
      "l": "pop-1",
      "f": "What does population health look at?",
-     "b": "The health outcomes of a specific group and how those outcomes are distributed."
-    },
-    {
-     "id": "pop-1-2",
-     "l": "pop-1",
-     "f": "What is the core goal of population health?",
-     "b": "Health for all."
+     "b": "The health outcomes of a specific group and how those outcomes are distributed.",
+     "k": 1
     },
     {
      "id": "pop-1-3",
      "l": "pop-1",
      "f": "Define public health.",
-     "b": "The science and art of preventing disease and promoting health through organised community efforts."
+     "b": "The science and art of preventing disease and promoting health through organised community efforts.",
+     "k": 1
     },
     {
      "id": "pop-1-4",
      "l": "pop-1",
      "f": "Define dental public health.",
-     "b": "Promoting oral health and preventing oral diseases through organised community efforts."
+     "b": "Promoting oral health and preventing oral diseases through organised community efforts.",
+     "k": 1
     },
     {
      "id": "pop-1-5",
@@ -536,25 +533,15 @@
      "id": "pop-1-6",
      "l": "pop-1",
      "f": "State the WHO definition of health.",
-     "b": "A complete state of physical, mental and social well-being, and not merely the absence of disease or infirmity."
-    },
-    {
-     "id": "pop-1-7",
-     "l": "pop-1",
-     "f": "Which three kinds of well-being are in the WHO definition of health?",
-     "b": "Physical, mental and social."
-    },
-    {
-     "id": "pop-1-8",
-     "l": "pop-1",
-     "f": "Who defines health as a \"dynamic state of well-being\"?",
-     "b": "Bircher."
+     "b": "A complete state of physical, mental and social well-being, and not merely the absence of disease or infirmity.",
+     "k": 1
     },
     {
      "id": "pop-1-9",
      "l": "pop-1",
      "f": "What does Bircher's definition of health take into account that the WHO one doesn't?",
-     "b": "Age, culture and personal responsibility."
+     "b": "Age, culture and personal responsibility.",
+     "k": 1
     },
     {
      "id": "pop-1-10",
@@ -569,22 +556,11 @@
      "b": "The well-being of the whole community (social, emotional, spiritual and cultural)."
     },
     {
-     "id": "pop-1-12",
-     "l": "pop-1",
-     "f": "Which cyclical idea is in the Australian Aboriginal view of health?",
-     "b": "Life-death-life."
-    },
-    {
-     "id": "pop-1-13",
-     "l": "pop-1",
-     "f": "How does the WHO define oral health, in short?",
-     "b": "Being free from a list of conditions, such as chronic mouth pain, oral cancer, gum disease, tooth decay and tooth loss."
-    },
-    {
      "id": "pop-1-14",
      "l": "pop-1",
      "f": "In the Department of Health definition, what should oral health let a person do?",
-     "b": "Eat, speak and socialise without active disease, discomfort or embarrassment."
+     "b": "Eat, speak and socialise without active disease, discomfort or embarrassment.",
+     "k": 1
     },
     {
      "id": "pop-1-15",
@@ -596,25 +572,15 @@
      "id": "pop-1-16",
      "l": "pop-1",
      "f": "What is a disease?",
-     "b": "An abnormal condition that impairs structure or function and isn't caused directly by an external injury."
-    },
-    {
-     "id": "pop-1-17",
-     "l": "pop-1",
-     "f": "Give an external and an internal cause of disease.",
-     "b": "External: pathogens. Internal: immune disorders."
+     "b": "An abnormal condition that impairs structure or function and isn't caused directly by an external injury.",
+     "k": 1
     },
     {
      "id": "pop-1-18",
      "l": "pop-1",
      "f": "What is illness?",
-     "b": "A person's own subjective feeling or experience of being unwell."
-    },
-    {
-     "id": "pop-1-19",
-     "l": "pop-1",
-     "f": "Disease or illness: which is subjective?",
-     "b": "Illness."
+     "b": "A person's own subjective feeling or experience of being unwell.",
+     "k": 1
     },
     {
      "id": "pop-1-20",
@@ -635,94 +601,95 @@
      "b": "International Classification of Impairments, Disabilities and Handicaps."
     },
     {
-     "id": "pop-1-23",
-     "l": "pop-1",
-     "f": "Which organisation made the ICIDH model, and when?",
-     "b": "The WHO, in 1980."
-    },
-    {
      "id": "pop-1-24",
      "l": "pop-1",
      "f": "What is the order of steps in the ICIDH model?",
-     "b": "Impairment, then disability, then handicap."
+     "b": "Impairment, then disability, then handicap.",
+     "k": 1
     },
     {
      "id": "pop-1-25",
      "l": "pop-1",
      "f": "In the ICIDH model, what is an impairment?",
-     "b": "Loss or abnormality of psychological, physiological or anatomical structure or function."
+     "b": "Loss or abnormality of psychological, physiological or anatomical structure or function.",
+     "k": 1
     },
     {
      "id": "pop-1-26",
      "l": "pop-1",
      "f": "In the ICIDH model, what is a disability?",
-     "b": "A restriction or lack of ability to do \"normal\" activities, resulting from an impairment."
+     "b": "A restriction or lack of ability to do \"normal\" activities, resulting from an impairment.",
+     "k": 1
     },
     {
      "id": "pop-1-27",
      "l": "pop-1",
      "f": "In the ICIDH model, what is a handicap?",
-     "b": "A disadvantage that limits or prevents a role that is \"normal\" for that person."
+     "b": "A disadvantage that limits or prevents a role that is \"normal\" for that person.",
+     "k": 1
     },
     {
      "id": "pop-1-28",
      "l": "pop-1",
      "f": "What is wrong with showing disability as a straight line?",
-     "b": "It isn't always linear. People can move between states."
+     "b": "It isn't always linear. People can move between states.",
+     "k": 1
     },
     {
      "id": "pop-1-29",
      "l": "pop-1",
      "f": "What did the ICIDH model fail to take into account?",
-     "b": "The social structures that affect health and well-being."
+     "b": "The social structures that affect health and well-being.",
+     "k": 1
     },
     {
      "id": "pop-1-30",
      "l": "pop-1",
      "f": "In the social model, what causes disability?",
-     "b": "Barriers in society: cultural, economic and environmental."
+     "b": "Barriers in society: cultural, economic and environmental.",
+     "k": 1
     },
     {
      "id": "pop-1-31",
      "l": "pop-1",
      "f": "What does the social model of disability want to change?",
-     "b": "The barriers, rather than \"fixing\" the person."
-    },
-    {
-     "id": "pop-1-32",
-     "l": "pop-1",
-     "f": "What is the paradox in the social model of disability?",
-     "b": "It aims to frame disability socially, but its language still centres on the individual not conforming."
+     "b": "The barriers, rather than \"fixing\" the person.",
+     "k": 1
     },
     {
      "id": "pop-1-33",
      "l": "pop-1",
      "f": "Name Bradshaw's four types of need.",
-     "b": "Normative, felt, expressed and comparative."
+     "b": "Normative, felt, expressed and comparative.",
+     "k": 1
     },
     {
      "id": "pop-1-34",
      "l": "pop-1",
      "f": "What is normative need?",
-     "b": "Need defined by professionals using clinical standards."
+     "b": "Need defined by professionals using clinical standards.",
+     "k": 1
     },
     {
      "id": "pop-1-35",
      "l": "pop-1",
      "f": "What is felt need?",
-     "b": "What a person thinks they need, whatever the clinical view."
+     "b": "What a person thinks they need, whatever the clinical view.",
+     "k": 1
     },
     {
      "id": "pop-1-36",
      "l": "pop-1",
      "f": "What is expressed need?",
-     "b": "A felt need that the person acts on by seeking treatment."
+     "b": "A felt need that the person acts on by seeking treatment.",
+     "k": 1
     },
     {
      "id": "pop-1-37",
      "l": "pop-1",
      "f": "What is comparative need?",
-     "b": "Need found by comparing health or access to services between groups."
+     "b": "Need found by comparing health or access to services between groups.",
+     "k": 1
     },
     {
      "id": "pop-1-38",
@@ -737,52 +704,25 @@
      "b": "Normative need."
     },
     {
-     "id": "pop-1-40",
-     "l": "pop-1",
-     "f": "What shapes a layperson's view of their health needs?",
-     "b": "Personal experiences, cultural beliefs, social context and perceived symptoms."
-    },
-    {
-     "id": "pop-1-41",
-     "l": "pop-1",
-     "f": "What do professionals use to assess need?",
-     "b": "Clinical indicators, diagnostic criteria and evidence-based guidelines."
-    },
-    {
-     "id": "pop-1-42",
-     "l": "pop-1",
-     "f": "What does bridging professional and lay views of need lead to?",
-     "b": "Culturally sensitive care, shared decision-making and better health outcomes."
-    },
-    {
      "id": "pop-2-1",
      "l": "pop-2",
      "f": "How does the WHO define the social determinants of health?",
-     "b": "The conditions in which people are born, grow, live, work and age."
+     "b": "The conditions in which people are born, grow, live, work and age.",
+     "k": 1
     },
     {
      "id": "pop-2-2",
      "l": "pop-2",
      "f": "What is the root cause of health inequalities?",
-     "b": "The social determinants of health."
-    },
-    {
-     "id": "pop-2-3",
-     "l": "pop-2",
-     "f": "Which three kinds of factors drive the social determinants of health?",
-     "b": "Social, economic and political."
-    },
-    {
-     "id": "pop-2-4",
-     "l": "pop-2",
-     "f": "Who made the rainbow model of health determinants, and when?",
-     "b": "Dahlgren and Whitehead, in 1991."
+     "b": "The social determinants of health.",
+     "k": 1
     },
     {
      "id": "pop-2-5",
      "l": "pop-2",
      "f": "What is at the centre of the Dahlgren-Whitehead model?",
-     "b": "Age, sex and constitutional factors."
+     "b": "Age, sex and constitutional factors.",
+     "k": 1
     },
     {
      "id": "pop-2-6",
@@ -794,25 +734,29 @@
      "id": "pop-2-7",
      "l": "pop-2",
      "f": "What is the second layer of the Dahlgren-Whitehead model, just outside the centre?",
-     "b": "Individual lifestyle factors."
+     "b": "Individual lifestyle factors.",
+     "k": 1
     },
     {
      "id": "pop-2-8",
      "l": "pop-2",
      "f": "What is the third layer of the Dahlgren-Whitehead model?",
-     "b": "Social and community networks."
+     "b": "Social and community networks.",
+     "k": 1
     },
     {
      "id": "pop-2-9",
      "l": "pop-2",
      "f": "What is the fourth layer of the Dahlgren-Whitehead model?",
-     "b": "Living and working conditions."
+     "b": "Living and working conditions.",
+     "k": 1
     },
     {
      "id": "pop-2-10",
      "l": "pop-2",
      "f": "What is the outermost layer of the Dahlgren-Whitehead model?",
-     "b": "General socio-economic, cultural and environmental conditions."
+     "b": "General socio-economic, cultural and environmental conditions.",
+     "k": 1
     },
     {
      "id": "pop-2-11",
@@ -839,52 +783,31 @@
      "b": "Social, environmental, behavioural and healthcare access."
     },
     {
-     "id": "pop-2-15",
-     "l": "pop-2",
-     "f": "Which group of determinants do housing quality and clean water belong to?",
-     "b": "Environmental."
-    },
-    {
-     "id": "pop-2-16",
-     "l": "pop-2",
-     "f": "Which group of determinants do education, income and employment belong to?",
-     "b": "Social."
-    },
-    {
      "id": "pop-2-17",
      "l": "pop-2",
      "f": "What does \"social gradient\" mean in oral health?",
-     "b": "Oral disease varies with the social determinants a person experiences: the more disadvantaged, the more disease."
+     "b": "Oral disease varies with the social determinants a person experiences: the more disadvantaged, the more disease.",
+     "k": 1
     },
     {
      "id": "pop-2-18",
      "l": "pop-2",
      "f": "What does the slope index of inequality (SII) measure?",
-     "b": "Absolute inequality: the gap in outcomes between the most and least deprived."
+     "b": "Absolute inequality: the gap in outcomes between the most and least deprived.",
+     "k": 1
     },
     {
      "id": "pop-2-19",
      "l": "pop-2",
      "f": "What does the relative index of inequality (RII) measure?",
-     "b": "Relative inequality: how many times more likely an outcome is in the most deprived group."
+     "b": "Relative inequality: how many times more likely an outcome is in the most deprived group.",
+     "k": 1
     },
     {
      "id": "pop-2-20",
      "l": "pop-2",
      "f": "What does an SII of 0 mean?",
      "b": "There is no inequality."
-    },
-    {
-     "id": "pop-2-21",
-     "l": "pop-2",
-     "f": "In the 2024 survey, how much more likely was decay in 5-year-olds in the most deprived areas?",
-     "b": "3.4 times more likely."
-    },
-    {
-     "id": "pop-2-22",
-     "l": "pop-2",
-     "f": "What was the slope index of inequality for decay in 5-year-olds in 2024?",
-     "b": "24.9%."
     },
     {
      "id": "pop-2-23",
@@ -899,112 +822,73 @@
      "b": "Having no natural teeth."
     },
     {
-     "id": "pop-2-25",
-     "l": "pop-2",
-     "f": "How did edentulism differ between the most and least deprived areas in 2018?",
-     "b": "1.8% in the most deprived and 0.7% in the least deprived."
-    },
-    {
      "id": "pop-2-26",
      "l": "pop-2",
      "f": "What is health inequality?",
-     "b": "People experience health differently depending on who they are and where they live."
+     "b": "People experience health differently depending on who they are and where they live.",
+     "k": 1
     },
     {
      "id": "pop-2-27",
      "l": "pop-2",
      "f": "What is health inequity?",
-     "b": "Differences in health that come from lack of opportunity to be healthy. They are unjust and avoidable."
+     "b": "Differences in health that come from lack of opportunity to be healthy. They are unjust and avoidable.",
+     "k": 1
     },
     {
      "id": "pop-2-28",
      "l": "pop-2",
      "f": "Which word means the difference is unfair and avoidable: inequality or inequity?",
-     "b": "Inequity."
+     "b": "Inequity.",
+     "k": 1
     },
     {
      "id": "pop-2-29",
      "l": "pop-2",
      "f": "What is equality?",
-     "b": "Giving everyone the same resources."
+     "b": "Giving everyone the same resources.",
+     "k": 1
     },
     {
      "id": "pop-2-30",
      "l": "pop-2",
      "f": "What is equity?",
-     "b": "Giving resources by need, to reach a fair outcome."
-    },
-    {
-     "id": "pop-2-31",
-     "l": "pop-2",
-     "f": "In the football match picture, what does the fence stand for?",
-     "b": "The barrier in society that stops some people from having the same chance."
-    },
-    {
-     "id": "pop-2-32",
-     "l": "pop-2",
-     "f": "Give four reasons to understand both inequalities and inequities.",
-     "b": "To clarify the problem, guide policy and action, share out resources, and see the ethical and legal implications."
-    },
-    {
-     "id": "pop-2-33",
-     "l": "pop-2",
-     "f": "In Scotland, how many fewer years in good health does someone from a most deprived area have, on average?",
-     "b": "24 years."
-    },
-    {
-     "id": "pop-2-34",
-     "l": "pop-2",
-     "f": "Who told the river story about upstream thinking?",
-     "b": "McKinlay, in 1979."
+     "b": "Giving resources by need, to reach a fair outcome.",
+     "k": 1
     },
     {
      "id": "pop-2-35",
      "l": "pop-2",
      "f": "What is the message of the river story?",
-     "b": "Don't only rescue people. Look upstream and stop the cause."
+     "b": "Don't only rescue people. Look upstream and stop the cause.",
+     "k": 1
     },
     {
      "id": "pop-2-36",
      "l": "pop-2",
      "f": "Is a sugar tax upstream, midstream or downstream?",
-     "b": "Upstream."
+     "b": "Upstream.",
+     "k": 1
     },
     {
      "id": "pop-2-37",
      "l": "pop-2",
      "f": "Is training health visitors in oral health upstream, midstream or downstream?",
-     "b": "Midstream."
+     "b": "Midstream.",
+     "k": 1
     },
     {
      "id": "pop-2-38",
      "l": "pop-2",
      "f": "Is chairside prevention upstream, midstream or downstream?",
-     "b": "Downstream."
+     "b": "Downstream.",
+     "k": 1
     },
     {
      "id": "pop-2-39",
      "l": "pop-2",
      "f": "Is water fluoridation legislation upstream, midstream or downstream?",
      "b": "Upstream."
-    },
-    {
-     "id": "pop-2-40",
-     "l": "pop-2",
-     "f": "What is Dental Check by One an example of?",
-     "b": "A downstream, practice-based initiative."
-    },
-    {
-     "id": "pop-2-41",
-     "l": "pop-2",
-     "f": "What sits at the most downstream end of Watt's list?",
-     "b": "Clinical prevention."
-    },
-    {
-     "id": "pop-2-42",
-     "l": "pop-2",
-     "f": "What sits at the most upstream end of Watt's list?",
-     "b": "National and local policy."
     },
     {
      "id": "pop-2-43",
@@ -1016,7 +900,8 @@
      "id": "pop-2-44",
      "l": "pop-2",
      "f": "What is Delivering Better Oral Health?",
-     "b": "An evidence-based toolkit to help dental teams with prevention."
+     "b": "An evidence-based toolkit to help dental teams with prevention.",
+     "k": 1
     }
    ],
    "questions": [
@@ -1714,133 +1599,78 @@
      "id": "pop-3-1",
      "l": "pop-3",
      "f": "What does the Ottawa Charter define?",
-     "b": "Health promotion."
-    },
-    {
-     "id": "pop-3-2",
-     "l": "pop-3",
-     "f": "When was the Ottawa Charter written?",
-     "b": "1986."
+     "b": "Health promotion.",
+     "k": 1
     },
     {
      "id": "pop-3-3",
      "l": "pop-3",
      "f": "How does the Ottawa Charter define health promotion?",
-     "b": "The process of enabling people to increase control over, and to improve, their health."
-    },
-    {
-     "id": "pop-3-4",
-     "l": "pop-3",
-     "f": "How many key action areas does the Ottawa Charter have?",
-     "b": "Five."
+     "b": "The process of enabling people to increase control over, and to improve, their health.",
+     "k": 1
     },
     {
      "id": "pop-3-5",
      "l": "pop-3",
      "f": "Name the five Ottawa Charter action areas.",
-     "b": "Healthy public policy, supportive environments, community action, personal skills, and re-orienting health services."
+     "b": "Healthy public policy, supportive environments, community action, personal skills, and re-orienting health services.",
+     "k": 1
     },
     {
      "id": "pop-3-6",
      "l": "pop-3",
      "f": "Which Ottawa Charter action area is about laws and policy?",
-     "b": "Building healthy public policy."
+     "b": "Building healthy public policy.",
+     "k": 1
     },
     {
      "id": "pop-3-7",
      "l": "pop-3",
      "f": "Teaching a parent how to brush a child's teeth fits which Ottawa Charter action area?",
-     "b": "Developing personal skills."
-    },
-    {
-     "id": "pop-3-8",
-     "l": "pop-3",
-     "f": "What is called the cornerstone of modern dentistry?",
-     "b": "Oral health promotion."
-    },
-    {
-     "id": "pop-3-9",
-     "l": "pop-3",
-     "f": "Besides being clinicians, what role do dental professionals have in communities?",
-     "b": "Advocates for healthier communities."
-    },
-    {
-     "id": "pop-3-10",
-     "l": "pop-3",
-     "f": "Which Sustainable Development Goal is good health and well-being?",
-     "b": "SDG 3."
-    },
-    {
-     "id": "pop-3-11",
-     "l": "pop-3",
-     "f": "Which Sustainable Development Goal is reduced inequalities?",
-     "b": "SDG 10."
-    },
-    {
-     "id": "pop-3-12",
-     "l": "pop-3",
-     "f": "Which Sustainable Development Goal is responsible consumption and production?",
-     "b": "SDG 12."
-    },
-    {
-     "id": "pop-3-13",
-     "l": "pop-3",
-     "f": "Which Sustainable Development Goal is climate action?",
-     "b": "SDG 13."
+     "b": "Developing personal skills.",
+     "k": 1
     },
     {
      "id": "pop-3-14",
      "l": "pop-3",
      "f": "How does preventing oral disease help with climate action?",
-     "b": "Fewer high-carbon procedures, such as fillings and extractions under general anaesthetic, and less single-use plastic."
-    },
-    {
-     "id": "pop-3-15",
-     "l": "pop-3",
-     "f": "Which Sustainable Development Goal does cutting sugar consumption support?",
-     "b": "SDG 12: Responsible consumption and production."
-    },
-    {
-     "id": "pop-3-16",
-     "l": "pop-3",
-     "f": "Who developed the three levels of prevention, and when?",
-     "b": "Leavell and Clark, in 1953."
+     "b": "Fewer high-carbon procedures, such as fillings and extractions under general anaesthetic, and less single-use plastic.",
+     "k": 1
     },
     {
      "id": "pop-3-17",
      "l": "pop-3",
      "f": "What is primary prevention?",
-     "b": "Preventing disease before it occurs."
+     "b": "Preventing disease before it occurs.",
+     "k": 1
     },
     {
      "id": "pop-3-18",
      "l": "pop-3",
      "f": "What is secondary prevention?",
-     "b": "Finding disease early and stepping in."
+     "b": "Finding disease early and stepping in.",
+     "k": 1
     },
     {
      "id": "pop-3-19",
      "l": "pop-3",
      "f": "What is tertiary prevention?",
-     "b": "Managing established disease and reducing complications."
+     "b": "Managing established disease and reducing complications.",
+     "k": 1
     },
     {
      "id": "pop-3-20",
      "l": "pop-3",
      "f": "What level of prevention are fissure sealants?",
-     "b": "Primary."
-    },
-    {
-     "id": "pop-3-21",
-     "l": "pop-3",
-     "f": "What level of prevention is dietary advice to someone without disease?",
-     "b": "Primary."
+     "b": "Primary.",
+     "k": 1
     },
     {
      "id": "pop-3-22",
      "l": "pop-3",
      "f": "What level of prevention is screening?",
-     "b": "Secondary."
+     "b": "Secondary.",
+     "k": 1
     },
     {
      "id": "pop-3-23",
@@ -1852,7 +1682,8 @@
      "id": "pop-3-24",
      "l": "pop-3",
      "f": "What level of prevention are dentures, bridges and implants?",
-     "b": "Tertiary."
+     "b": "Tertiary.",
+     "k": 1
     },
     {
      "id": "pop-3-25",
@@ -1861,28 +1692,25 @@
      "b": "Tertiary."
     },
     {
-     "id": "pop-3-26",
-     "l": "pop-3",
-     "f": "Why is the three-level prevention model called stage-based?",
-     "b": "It is about when to step in."
-    },
-    {
      "id": "pop-3-27",
      "l": "pop-3",
      "f": "What are Rose's two approaches to prevention?",
-     "b": "The whole-population approach and the high-risk approach."
+     "b": "The whole-population approach and the high-risk approach.",
+     "k": 1
     },
     {
      "id": "pop-3-28",
      "l": "pop-3",
      "f": "What does the whole-population approach do?",
-     "b": "Shifts risk factors across everyone, to lower the overall number of new cases."
+     "b": "Shifts risk factors across everyone, to lower the overall number of new cases.",
+     "k": 1
     },
     {
      "id": "pop-3-29",
      "l": "pop-3",
      "f": "What does the high-risk approach do?",
-     "b": "Targets the people at greatest risk with personalised interventions."
+     "b": "Targets the people at greatest risk with personalised interventions.",
+     "k": 1
     },
     {
      "id": "pop-3-30",
@@ -1891,94 +1719,74 @@
      "b": "High-risk."
     },
     {
-     "id": "pop-3-31",
-     "l": "pop-3",
-     "f": "What was the Marmot Review of 2010 called?",
-     "b": "Fair Society, Healthy Lives."
-    },
-    {
-     "id": "pop-3-32",
-     "l": "pop-3",
-     "f": "What was the Marmot Review looking for?",
-     "b": "The most effective evidence-based ways to reduce health inequalities in England."
-    },
-    {
      "id": "pop-3-33",
      "l": "pop-3",
      "f": "According to the Marmot Review, what do health inequalities result from?",
-     "b": "Social inequalities."
+     "b": "Social inequalities.",
+     "k": 1
     },
     {
      "id": "pop-3-34",
      "l": "pop-3",
      "f": "What is proportionate universalism?",
-     "b": "Action for everyone, but scaled to the level of disadvantage."
-    },
-    {
-     "id": "pop-4-1",
-     "l": "pop-4",
-     "f": "What does CRFA stand for?",
-     "b": "Common Risk Factor Approach."
+     "b": "Action for everyone, but scaled to the level of disadvantage.",
+     "k": 1
     },
     {
      "id": "pop-4-2",
      "l": "pop-4",
      "f": "What is the main idea of the common risk factor approach?",
-     "b": "Oral and general diseases share risk factors, so tackling those factors helps both."
+     "b": "Oral and general diseases share risk factors, so tackling those factors helps both.",
+     "k": 1
     },
     {
      "id": "pop-4-3",
      "l": "pop-4",
      "f": "Which risk factor is linked with both dental caries and obesity?",
-     "b": "Diet."
+     "b": "Diet.",
+     "k": 1
     },
     {
      "id": "pop-4-4",
      "l": "pop-4",
      "f": "Besides periodontal disease, which four diseases is smoking linked with?",
-     "b": "Diabetes, cancers, cardiovascular disease and respiratory disease."
-    },
-    {
-     "id": "pop-4-5",
-     "l": "pop-4",
-     "f": "In the common risk factor diagram, which two diseases are linked with poor hygiene?",
-     "b": "Periodontal disease and skin diseases."
-    },
-    {
-     "id": "pop-4-6",
-     "l": "pop-4",
-     "f": "In the common risk factor diagram, what are injuries linked with?",
-     "b": "Trauma to teeth and bones."
+     "b": "Diabetes, cancers, cardiovascular disease and respiratory disease.",
+     "k": 1
     },
     {
      "id": "pop-4-7",
      "l": "pop-4",
      "f": "Which kind of risk factors does the common risk factor approach target: fixed or modifiable?",
-     "b": "Modifiable."
+     "b": "Modifiable.",
+     "k": 1
     },
     {
      "id": "pop-4-8",
      "l": "pop-4",
      "f": "Give four benefits of the common risk factor approach.",
-     "b": "Links mouth and body, supports upstream action, joins oral with general health promotion, and is more cost-effective."
+     "b": "Links mouth and body, supports upstream action, joins oral with general health promotion, and is more cost-effective.",
+     "k": 1
     },
     {
      "id": "pop-4-9",
      "l": "pop-4",
      "f": "Why is the common risk factor approach more cost-effective?",
-     "b": "One action tackles several diseases, instead of one programme for each."
+     "b": "One action tackles several diseases, instead of one programme for each.",
+     "k": 1
     },
     {
      "id": "pop-4-10",
      "l": "pop-4",
      "f": "What happens if the common risk factor approach is applied too narrowly?",
-     "b": "It only covers individual behaviour and misses the wider social determinants."
+     "b": "It only covers individual behaviour and misses the wider social determinants.",
+     "k": 1
     },
     {
      "id": "pop-4-11",
      "l": "pop-4",
      "f": "How could the common risk factor approach widen inequalities?",
-     "b": "It helps most those who want to, or are able to, change their behaviour."
+     "b": "It helps most those who want to, or are able to, change their behaviour.",
+     "k": 1
     },
     {
      "id": "pop-4-12",
@@ -1993,22 +1801,11 @@
      "b": "The surrounding risk conditions, such as school, workplace, housing, policy and the political, physical and social environment."
     },
     {
-     "id": "pop-4-14",
-     "l": "pop-4",
-     "f": "Who wrote about the common risk factor approach in 2000?",
-     "b": "Sheiham and Watt."
-    },
-    {
-     "id": "pop-4-15",
-     "l": "pop-4",
-     "f": "Finish Peter Drucker's quote: \"You can't manage what…\"",
-     "b": "\"…you can't measure.\""
-    },
-    {
      "id": "pop-4-16",
      "l": "pop-4",
      "f": "Give three reasons for measuring oral health.",
-     "b": "To provide evidence, guide where resources go, and track progress."
+     "b": "To provide evidence, guide where resources go, and track progress.",
+     "k": 1
     },
     {
      "id": "pop-4-17",
@@ -2017,58 +1814,24 @@
      "b": "National Dental Epidemiology Programme."
     },
     {
-     "id": "pop-4-18",
-     "l": "pop-4",
-     "f": "When did England's dental epidemiology programme start?",
-     "b": "1985."
-    },
-    {
      "id": "pop-4-19",
      "l": "pop-4",
      "f": "Which age groups does the NDEP survey?",
-     "b": "3-year-olds, 5-year-olds and Year 6 children (10–11 years)."
-    },
-    {
-     "id": "pop-4-20",
-     "l": "pop-4",
-     "f": "How often are 5-year-olds surveyed in the NDEP?",
-     "b": "Every two years."
+     "b": "3-year-olds, 5-year-olds and Year 6 children (10–11 years).",
+     "k": 1
     },
     {
      "id": "pop-4-21",
      "l": "pop-4",
      "f": "Which NDEP survey is the key national benchmark for early childhood oral health?",
-     "b": "The survey of 5-year-olds."
-    },
-    {
-     "id": "pop-4-22",
-     "l": "pop-4",
-     "f": "Where are 3-year-olds surveyed for the NDEP?",
-     "b": "In nurseries."
-    },
-    {
-     "id": "pop-4-23",
-     "l": "pop-4",
-     "f": "Which three regions had the most decay in 5-year-olds in 2024?",
-     "b": "North West, Yorkshire and the Humber, and London."
-    },
-    {
-     "id": "pop-4-24",
-     "l": "pop-4",
-     "f": "Which three regions had the least decay in 5-year-olds in 2024?",
-     "b": "East of England, South East and South West."
+     "b": "The survey of 5-year-olds.",
+     "k": 1
     },
     {
      "id": "pop-4-25",
      "l": "pop-4",
      "f": "Name four ways to cluster public health data.",
      "b": "Demographic, geographic, risk factor and temporal."
-    },
-    {
-     "id": "pop-4-26",
-     "l": "pop-4",
-     "f": "What is temporal clustering?",
-     "b": "Grouping data by time."
     },
     {
      "id": "pop-4-27",
@@ -2080,7 +1843,8 @@
      "id": "pop-4-28",
      "l": "pop-4",
      "f": "What are the two aims of Childsmile?",
-     "b": "To improve children's oral health and to reduce inequalities in it."
+     "b": "To improve children's oral health and to reduce inequalities in it.",
+     "k": 1
     },
     {
      "id": "pop-4-29",
@@ -2092,7 +1856,8 @@
      "id": "pop-4-30",
      "l": "pop-4",
      "f": "Is supervised toothbrushing in Childsmile upstream, midstream or downstream?",
-     "b": "Midstream."
+     "b": "Midstream.",
+     "k": 1
     },
     {
      "id": "pop-4-31",
@@ -2104,19 +1869,22 @@
      "id": "pop-4-32",
      "l": "pop-4",
      "f": "Which part of Childsmile is upstream?",
-     "b": "The national oral health action plan and funded prevention."
+     "b": "The national oral health action plan and funded prevention.",
+     "k": 1
     },
     {
      "id": "pop-4-33",
      "l": "pop-4",
      "f": "Is Childsmile's daily nursery toothbrushing for everyone or targeted?",
-     "b": "For the whole population."
+     "b": "For the whole population.",
+     "k": 1
     },
     {
      "id": "pop-4-34",
      "l": "pop-4",
      "f": "Are health visitor home visits in Childsmile for everyone or targeted?",
-     "b": "Targeted."
+     "b": "Targeted.",
+     "k": 1
     },
     {
      "id": "pop-4-35",
@@ -2125,46 +1893,11 @@
      "b": "Fluoride varnish in nurseries and schools."
     },
     {
-     "id": "pop-4-36",
-     "l": "pop-4",
-     "f": "Which risk factors does supervised toothbrushing target?",
-     "b": "Poor oral hygiene and low fluoride exposure."
-    },
-    {
      "id": "pop-4-37",
      "l": "pop-4",
      "f": "Which children benefited most from Childsmile?",
-     "b": "Those at greatest risk, including the most deprived and those with special educational needs."
-    },
-    {
-     "id": "pop-4-38",
-     "l": "pop-4",
-     "f": "In the most deprived fifth, how far did decay fall with Childsmile?",
-     "b": "From 52.7% to 45.7%."
-    },
-    {
-     "id": "pop-4-39",
-     "l": "pop-4",
-     "f": "How long did it take for every group to benefit from Childsmile's supervised toothbrushing?",
-     "b": "More than 36 months."
-    },
-    {
-     "id": "pop-4-40",
-     "l": "pop-4",
-     "f": "How many children is England's supervised toothbrushing scheme meant to reach?",
-     "b": "Up to 600,000."
-    },
-    {
-     "id": "pop-4-41",
-     "l": "pop-4",
-     "f": "Which years does the WHO oral health strategy cover?",
-     "b": "2023 to 2030."
-    },
-    {
-     "id": "pop-4-42",
-     "l": "pop-4",
-     "f": "How many guiding principles are in the WHO oral health strategy?",
-     "b": "Six."
+     "b": "Those at greatest risk, including the most deprived and those with special educational needs.",
+     "k": 1
     },
     {
      "id": "pop-4-43",
@@ -3178,58 +2911,53 @@
    ],
    "cards": [
     {
-     "id": "soc-1-1",
-     "l": "soc-1",
-     "f": "What does sociology give you a critical way of looking at?",
-     "b": "Society, and the forces and structures that shape our lives."
-    },
-    {
      "id": "soc-1-2",
      "l": "soc-1",
      "f": "What does positivism assume?",
-     "b": "Things in the world can be observed, measured and defined, with facts kept apart from values."
+     "b": "Things in the world can be observed, measured and defined, with facts kept apart from values.",
+     "k": 1
     },
     {
      "id": "soc-1-3",
      "l": "soc-1",
      "f": "What does interpretivism suggest about facts and values?",
-     "b": "They can't be separated. Values shape what we understand."
+     "b": "They can't be separated. Values shape what we understand.",
+     "k": 1
     },
     {
      "id": "soc-1-4",
      "l": "soc-1",
      "f": "Positivism or interpretivism: which is common in the natural sciences?",
-     "b": "Positivism."
+     "b": "Positivism.",
+     "k": 1
     },
     {
      "id": "soc-1-5",
      "l": "soc-1",
      "f": "Positivism or interpretivism: which is common in the social sciences?",
-     "b": "Interpretivism."
+     "b": "Interpretivism.",
+     "k": 1
     },
     {
      "id": "soc-1-6",
      "l": "soc-1",
      "f": "What is social constructionism?",
-     "b": "The theory that knowledge and reality are created through social interactions, not independently of people."
-    },
-    {
-     "id": "soc-1-7",
-     "l": "soc-1",
-     "f": "According to social constructionism, does knowledge stay the same over time?",
-     "b": "No. It changes over time and across cultures."
+     "b": "The theory that knowledge and reality are created through social interactions, not independently of people.",
+     "k": 1
     },
     {
      "id": "soc-1-8",
      "l": "soc-1",
      "f": "What is the sociological imagination?",
-     "b": "Understanding that historical, cultural, environmental and social processes shape people's experiences and social problems."
+     "b": "Understanding that historical, cultural, environmental and social processes shape people's experiences and social problems.",
+     "k": 1
     },
     {
      "id": "soc-1-9",
      "l": "soc-1",
      "f": "What does the sociological imagination turn \"personal troubles\" into?",
-     "b": "Public issues."
+     "b": "Public issues.",
+     "k": 1
     },
     {
      "id": "soc-1-10",
@@ -3238,70 +2966,39 @@
      "b": "By looking at wider causes, such as funding, staffing, contracts, dental deserts and the cost of living."
     },
     {
-     "id": "soc-1-11",
-     "l": "soc-1",
-     "f": "Which two kinds of bad circumstances does the sociological imagination help you tell apart?",
-     "b": "Those from poor choices, and those from structural forces that limit choices."
-    },
-    {
-     "id": "soc-1-12",
-     "l": "soc-1",
-     "f": "In its simplest form, what does the idea of class describe?",
-     "b": "Inequality."
-    },
-    {
      "id": "soc-1-13",
      "l": "soc-1",
      "f": "In Marx's idea of class, who are the bourgeoisie?",
-     "b": "The capitalist class, interested in higher profits."
+     "b": "The capitalist class, interested in higher profits.",
+     "k": 1
     },
     {
      "id": "soc-1-14",
      "l": "soc-1",
      "f": "In Marx's idea of class, who are the proletariat?",
-     "b": "The working class, interested in higher wages."
+     "b": "The working class, interested in higher wages.",
+     "k": 1
     },
     {
      "id": "soc-1-15",
      "l": "soc-1",
      "f": "Which three things make up Weber's idea of class?",
-     "b": "Class (occupation), status and power."
-    },
-    {
-     "id": "soc-1-16",
-     "l": "soc-1",
-     "f": "Whose model of class does the Office for National Statistics follow?",
-     "b": "Weber's."
-    },
-    {
-     "id": "soc-1-17",
-     "l": "soc-1",
-     "f": "How many groups are in the Office for National Statistics' full class list?",
-     "b": "Eight."
-    },
-    {
-     "id": "soc-1-18",
-     "l": "soc-1",
-     "f": "What are the three shortened class groups used in research?",
-     "b": "Managerial and professional, intermediate, and routine and manual."
-    },
-    {
-     "id": "soc-1-19",
-     "l": "soc-1",
-     "f": "What can you say instead of \"lower class\"?",
-     "b": "Working class, or describe the person's socio-economic position."
+     "b": "Class (occupation), status and power.",
+     "k": 1
     },
     {
      "id": "soc-1-20",
      "l": "soc-1",
      "f": "What does \"sex\" refer to?",
-     "b": "The biological differences between male and female forms."
+     "b": "The biological differences between male and female forms.",
+     "k": 1
     },
     {
      "id": "soc-1-21",
      "l": "soc-1",
      "f": "What does \"gender\" refer to?",
-     "b": "How society understands, and gives meaning to, the biological division of sex."
+     "b": "How society understands, and gives meaning to, the biological division of sex.",
+     "k": 1
     },
     {
      "id": "soc-1-22",
@@ -3313,7 +3010,8 @@
      "id": "soc-1-23",
      "l": "soc-1",
      "f": "What is an ethnic group?",
-     "b": "People who claim common ancestors and are usually united by language, religion, customs, culture and history."
+     "b": "People who claim common ancestors and are usually united by language, religion, customs, culture and history.",
+     "k": 1
     },
     {
      "id": "soc-1-24",
@@ -3337,25 +3035,22 @@
      "id": "soc-1-27",
      "l": "soc-1",
      "f": "What is racism, in sociology?",
-     "b": "A system of dominance, power and privilege based on racial groups."
+     "b": "A system of dominance, power and privilege based on racial groups.",
+     "k": 1
     },
     {
      "id": "soc-1-28",
      "l": "soc-1",
      "f": "What is institutional racism?",
-     "b": "Organisational policies and practices that favour the dominant group."
-    },
-    {
-     "id": "soc-1-29",
-     "l": "soc-1",
-     "f": "What is cultural racism?",
-     "b": "Treating the dominant group's values and beliefs as the normal ones."
+     "b": "Organisational policies and practices that favour the dominant group.",
+     "k": 1
     },
     {
      "id": "soc-1-30",
      "l": "soc-1",
      "f": "What is culture?",
-     "b": "A shared system of values, beliefs and meanings passed on within a society."
+     "b": "A shared system of values, beliefs and meanings passed on within a society.",
+     "k": 1
     },
     {
      "id": "soc-1-31",
@@ -3367,85 +3062,43 @@
      "id": "soc-1-32",
      "l": "soc-1",
      "f": "What is agency?",
-     "b": "A person's capacity for free thought and action."
+     "b": "A person's capacity for free thought and action.",
+     "k": 1
     },
     {
      "id": "soc-1-33",
      "l": "soc-1",
      "f": "What is structure, in sociology?",
-     "b": "The limits on people that come from social institutions and the environment."
-    },
-    {
-     "id": "soc-1-34",
-     "l": "soc-1",
-     "f": "Give four examples of social institutions.",
-     "b": "Any four of: law, education, police, policy, religion, family, media, work."
+     "b": "The limits on people that come from social institutions and the environment.",
+     "k": 1
     },
     {
      "id": "soc-hist-1",
      "l": "soc-hist",
      "f": "What is an undifferentiated occupation?",
-     "b": "Work done by a lay person as a second job, such as a barber pulling teeth."
+     "b": "Work done by a lay person as a second job, such as a barber pulling teeth.",
+     "k": 1
     },
     {
      "id": "soc-hist-2",
      "l": "soc-hist",
      "f": "What marks the start of an organised profession?",
-     "b": "Formal training and minimum standards of admission."
+     "b": "Formal training and minimum standards of admission.",
+     "k": 1
     },
     {
      "id": "soc-hist-3",
      "l": "soc-hist",
      "f": "Name the five things professional status depends on.",
-     "b": "Expert full-time practice, structured training, associations, exclusive jurisdiction, and a code of ethics."
-    },
-    {
-     "id": "soc-hist-4",
-     "l": "soc-hist",
-     "f": "Which craftspeople made the Etruscans' dental appliances?",
-     "b": "Goldsmiths."
-    },
-    {
-     "id": "soc-hist-5",
-     "l": "soc-hist",
-     "f": "Why did the ancient Greeks develop dental forceps?",
-     "b": "Ordinary pliers could shatter fragile crowns."
-    },
-    {
-     "id": "soc-hist-6",
-     "l": "soc-hist",
-     "f": "In ancient Greece, who managed dental pain with narcotics?",
-     "b": "Pharmacists."
-    },
-    {
-     "id": "soc-hist-7",
-     "l": "soc-hist",
-     "f": "Where were teeth commonly pulled in ancient Rome?",
-     "b": "In barbershops and pharmacies."
+     "b": "Expert full-time practice, structured training, associations, exclusive jurisdiction, and a code of ethics.",
+     "k": 1
     },
     {
      "id": "soc-hist-8",
      "l": "soc-hist",
      "f": "Who commonly extracted teeth in the Middle Ages in the UK?",
-     "b": "Barber-surgeons."
-    },
-    {
-     "id": "soc-hist-9",
-     "l": "soc-hist",
-     "f": "Why were barber-surgeons trusted to pull teeth?",
-     "b": "They were skilled with blades and at dealing with cuts and wounds."
-    },
-    {
-     "id": "soc-hist-10",
-     "l": "soc-hist",
-     "f": "Who could call themselves a dentist in 1840s Britain?",
-     "b": "Anyone."
-    },
-    {
-     "id": "soc-hist-11",
-     "l": "soc-hist",
-     "f": "What did dentists ask Parliament for in 1841?",
-     "b": "To recognise dental surgery as a legitimate branch of medicine. It failed."
+     "b": "Barber-surgeons.",
+     "k": 1
     },
     {
      "id": "soc-hist-12",
@@ -3457,49 +3110,43 @@
      "id": "soc-hist-13",
      "l": "soc-hist",
      "f": "What did the Dentists Act of 1878 bring in?",
-     "b": "A diploma or licence was needed, and the title of dentist was protected."
-    },
-    {
-     "id": "soc-hist-14",
-     "l": "soc-hist",
-     "f": "When was the British Dental Association set up?",
-     "b": "1879."
+     "b": "A diploma or licence was needed, and the title of dentist was protected.",
+     "k": 1
     },
     {
      "id": "soc-hist-15",
      "l": "soc-hist",
      "f": "What did the Dentists Act of 1921 do?",
-     "b": "Set up the Dental Register and abolished unregistered practice."
+     "b": "Set up the Dental Register and abolished unregistered practice.",
+     "k": 1
     },
     {
      "id": "soc-hist-16",
      "l": "soc-hist",
      "f": "When was the General Dental Council set up?",
-     "b": "1956."
-    },
-    {
-     "id": "soc-hist-17",
-     "l": "soc-hist",
-     "f": "Who had authority over dentists before the General Dental Council?",
-     "b": "The General Medical Council."
+     "b": "1956.",
+     "k": 1
     },
     {
      "id": "soc-hist-18",
      "l": "soc-hist",
      "f": "Which Act gave the GDC powers to regulate dentistry?",
-     "b": "The Dentists Act 1984."
+     "b": "The Dentists Act 1984.",
+     "k": 1
     },
     {
      "id": "soc-hist-19",
      "l": "soc-hist",
      "f": "What did the 1946 NHS Act mean for dental care?",
-     "b": "Free dental treatment for the whole population."
+     "b": "Free dental treatment for the whole population.",
+     "k": 1
     },
     {
      "id": "soc-hist-20",
      "l": "soc-hist",
      "f": "Why were patient charges brought in for NHS dentistry in 1951?",
-     "b": "Huge demand for free dentures."
+     "b": "Huge demand for free dentures.",
+     "k": 1
     },
     {
      "id": "soc-hist-21",
@@ -3523,49 +3170,21 @@
      "id": "soc-hist-24",
      "l": "soc-hist",
      "f": "What were the two aims of professionalising dentistry?",
-     "b": "Recognition from the medical profession, and separating trained experts from untrained \"charlatans\"."
+     "b": "Recognition from the medical profession, and separating trained experts from untrained \"charlatans\".",
+     "k": 1
     },
     {
      "id": "soc-hist-25",
      "l": "soc-hist",
      "f": "Which three groups were left out by the professionalisation of dentistry?",
-     "b": "Working-class practitioners, women and people from ethnic minorities."
-    },
-    {
-     "id": "soc-hist-26",
-     "l": "soc-hist",
-     "f": "How did working-class practitioners usually learn dentistry?",
-     "b": "Through an apprenticeship."
+     "b": "Working-class practitioners, women and people from ethnic minorities.",
+     "k": 1
     },
     {
      "id": "soc-hist-27",
      "l": "soc-hist",
      "f": "Why were unqualified practitioners popular in working-class communities?",
      "b": "They were cheaper and more trusted."
-    },
-    {
-     "id": "soc-hist-28",
-     "l": "soc-hist",
-     "f": "Besides registration, what helped push out unqualified practitioners?",
-     "b": "Scare stories in the press."
-    },
-    {
-     "id": "soc-hist-29",
-     "l": "soc-hist",
-     "f": "Who was the first qualified female dentist in the UK?",
-     "b": "Lilian Lindsay."
-    },
-    {
-     "id": "soc-hist-30",
-     "l": "soc-hist",
-     "f": "What did dental dressers do in the First World War?",
-     "b": "They cleaned, filled and extracted teeth."
-    },
-    {
-     "id": "soc-hist-31",
-     "l": "soc-hist",
-     "f": "Why was ending the dental dresser role bad for the public?",
-     "b": "It served the profession's interests but harmed public health."
     },
     {
      "id": "soc-hist-32",
@@ -3580,82 +3199,53 @@
      "b": "2014."
     },
     {
-     "id": "soc-hist-34",
-     "l": "soc-hist",
-     "f": "Who was one of the first black dentists to qualify in the UK, in 1910?",
-     "b": "Edward Tull-Warnock."
-    },
-    {
-     "id": "soc-hist-35",
-     "l": "soc-hist",
-     "f": "What support helped Edward Tull-Warnock into dental school?",
-     "b": "Educational, financial and social support, including an adoptive uncle who was a dentist."
-    },
-    {
      "id": "soc-hist-36",
      "l": "soc-hist",
      "f": "What keeps the mouth separate from the rest of the body in healthcare today?",
-     "b": "Separate care, contracts and patient records."
+     "b": "Separate care, contracts and patient records.",
+     "k": 1
     },
     {
      "id": "soc-2-1",
      "l": "soc-2",
      "f": "What was the main focus of dental care before the 1950s?",
-     "b": "Extraction."
+     "b": "Extraction.",
+     "k": 1
     },
     {
      "id": "soc-2-2",
      "l": "soc-2",
      "f": "What was the main focus of dental care after the 1970s?",
-     "b": "Restoration."
+     "b": "Restoration.",
+     "k": 1
     },
     {
      "id": "soc-2-3",
      "l": "soc-2",
      "f": "What has been the main focus of dental care since the 1980s?",
-     "b": "Prevention."
+     "b": "Prevention.",
+     "k": 1
     },
     {
      "id": "soc-2-4",
      "l": "soc-2",
      "f": "In what order did beliefs about the source of health risks change?",
-     "b": "The gods, then the environment, then lifestyle."
+     "b": "The gods, then the environment, then lifestyle.",
+     "k": 1
     },
     {
      "id": "soc-2-5",
      "l": "soc-2",
      "f": "What is the theurgical theory of disease?",
-     "b": "Disease is a punishment or test from the gods."
-    },
-    {
-     "id": "soc-2-6",
-     "l": "soc-2",
-     "f": "Why were chewing sticks first used, according to the sociology lecture?",
-     "b": "As a spiritual habit, rather than for oral health."
+     "b": "Disease is a punishment or test from the gods.",
+     "k": 1
     },
     {
      "id": "soc-2-7",
      "l": "soc-2",
      "f": "What did the tooth worm theory say?",
-     "b": "Small worms were eating the teeth, causing decay and pain."
-    },
-    {
-     "id": "soc-2-8",
-     "l": "soc-2",
-     "f": "Until when was the tooth worm theory widely accepted?",
-     "b": "The 18th century."
-    },
-    {
-     "id": "soc-2-9",
-     "l": "soc-2",
-     "f": "Who disproved the tooth worm theory?",
-     "b": "Pierre Fauchard."
-    },
-    {
-     "id": "soc-2-10",
-     "l": "soc-2",
-     "f": "How did the tooth worm theory encourage extraction?",
-     "b": "Removing the tooth was thought to get rid of the worm and stop the pain."
+     "b": "Small worms were eating the teeth, causing decay and pain.",
+     "k": 1
     },
     {
      "id": "soc-2-11",
@@ -3667,73 +3257,42 @@
      "id": "soc-2-12",
      "l": "soc-2",
      "f": "What does the miasma theory say causes disease?",
-     "b": "The local environment and a person's constitution."
+     "b": "The local environment and a person's constitution.",
+     "k": 1
     },
     {
      "id": "soc-2-13",
      "l": "soc-2",
      "f": "What does germ theory say?",
-     "b": "One germ causes each disease, and removing that germ would wipe out the disease."
-    },
-    {
-     "id": "soc-2-14",
-     "l": "soc-2",
-     "f": "Under germ theory, why did surveillance become important?",
-     "b": "Disease was now seen to come from people and the contact between them."
+     "b": "One germ causes each disease, and removing that germ would wipe out the disease.",
+     "k": 1
     },
     {
      "id": "soc-2-15",
      "l": "soc-2",
      "f": "What is the theory of focal infection?",
-     "b": "Bacteria in one part of the body can spread and cause disease elsewhere."
-    },
-    {
-     "id": "soc-2-16",
-     "l": "soc-2",
-     "f": "Why was the mouth blamed in the theory of focal infection?",
-     "b": "The mouth and airways are often exposed to the environment."
-    },
-    {
-     "id": "soc-2-17",
-     "l": "soc-2",
-     "f": "Which two operations boomed because of the theory of focal infection?",
-     "b": "Tonsillectomies and tooth extractions."
-    },
-    {
-     "id": "soc-2-18",
-     "l": "soc-2",
-     "f": "Why did dentists welcome the theory of focal infection?",
-     "b": "It made dentistry look like an ally of science and medicine."
-    },
-    {
-     "id": "soc-2-19",
-     "l": "soc-2",
-     "f": "When did interest in the theory of focal infection fade?",
-     "b": "In the 1940s and 1950s."
+     "b": "Bacteria in one part of the body can spread and cause disease elsewhere.",
+     "k": 1
     },
     {
      "id": "soc-2-20",
      "l": "soc-2",
      "f": "Which two theories kept dentistry focused on extraction?",
-     "b": "The tooth worm theory and the theory of focal infection."
+     "b": "The tooth worm theory and the theory of focal infection.",
+     "k": 1
     },
     {
      "id": "soc-2-21",
      "l": "soc-2",
      "f": "What is medicalisation?",
-     "b": "The spread of scientific medicine into more areas of human life."
+     "b": "The spread of scientific medicine into more areas of human life.",
+     "k": 1
     },
     {
      "id": "soc-2-22",
      "l": "soc-2",
      "f": "What is mind-body dualism?",
      "b": "The belief that the mind is separate from the body and controls it."
-    },
-    {
-     "id": "soc-2-23",
-     "l": "soc-2",
-     "f": "In the idea of \"civilised bodies\", what was sickness a sign of?",
-     "b": "Weakness: the body taking over."
     },
     {
      "id": "soc-2-24",
@@ -3745,13 +3304,15 @@
      "id": "soc-2-25",
      "l": "soc-2",
      "f": "What does the biomedical model say about the cause of disease?",
-     "b": "Every disease has a specific physical cause, such as infection, genes or injury."
+     "b": "Every disease has a specific physical cause, such as infection, genes or injury.",
+     "k": 1
     },
     {
      "id": "soc-2-26",
      "l": "soc-2",
      "f": "What does the biomedical model compare the body to?",
-     "b": "A machine that can be repaired."
+     "b": "A machine that can be repaired.",
+     "k": 1
     },
     {
      "id": "soc-2-27",
@@ -3760,40 +3321,39 @@
      "b": "Freedom from pain, disease or defect."
     },
     {
-     "id": "soc-2-28",
-     "l": "soc-2",
-     "f": "In the biomedical model, what is the professional's role?",
-     "b": "To identify and treat the cause, for example with medication, surgery or radiation."
-    },
-    {
      "id": "soc-2-29",
      "l": "soc-2",
      "f": "Which factors does the biomedical model neglect?",
-     "b": "Social, psychological and political factors."
+     "b": "Social, psychological and political factors.",
+     "k": 1
     },
     {
      "id": "soc-2-30",
      "l": "soc-2",
      "f": "Why can't the biomedical model explain health inequalities?",
-     "b": "It looks only at biological changes in the individual and leaves out social factors."
+     "b": "It looks only at biological changes in the individual and leaves out social factors.",
+     "k": 1
     },
     {
      "id": "soc-2-31",
      "l": "soc-2",
      "f": "What does the medical model say disability is?",
-     "b": "An entirely physical problem that must be cured to make the person \"normal\"."
+     "b": "An entirely physical problem that must be cured to make the person \"normal\".",
+     "k": 1
     },
     {
      "id": "soc-2-32",
      "l": "soc-2",
      "f": "In the social model, what is the difference between impairment and disability?",
-     "b": "Impairment is a physical limitation. Disability is social exclusion."
+     "b": "Impairment is a physical limitation. Disability is social exclusion.",
+     "k": 1
     },
     {
      "id": "soc-2-33",
      "l": "soc-2",
      "f": "In the social model, what should be accepted and what should be removed?",
-     "b": "Accept impairment, remove disability."
+     "b": "Accept impairment, remove disability.",
+     "k": 1
     },
     {
      "id": "soc-2-34",
@@ -3802,22 +3362,10 @@
      "b": "Unfairly favouring non-disabled people, or seeing them as more valuable."
     },
     {
-     "id": "soc-2-35",
-     "l": "soc-2",
-     "f": "Which term signals the social model: \"disabled people\" or \"people with disabilities\"?",
-     "b": "Disabled people."
-    },
-    {
      "id": "soc-2-36",
      "l": "soc-2",
      "f": "How did UK dental contracts encourage restoration over prevention?",
      "b": "They paid per activity, for treatment performed."
-    },
-    {
-     "id": "soc-2-37",
-     "l": "soc-2",
-     "f": "In sociology, what does \"lifestyle\" mean?",
-     "b": "People's style of living, shaped by their patterns of consumption."
     },
     {
      "id": "soc-2-38",
@@ -3835,25 +3383,29 @@
      "id": "soc-2-40",
      "l": "soc-2",
      "f": "What does the individualist approach say health depends on?",
-     "b": "Self-discipline, self-denial, self-control and willpower."
+     "b": "Self-discipline, self-denial, self-control and willpower.",
+     "k": 1
     },
     {
      "id": "soc-2-41",
      "l": "soc-2",
      "f": "What is a harmful message in the individualist approach to health?",
-     "b": "That people who make \"bad\" choices deserve their ill health."
+     "b": "That people who make \"bad\" choices deserve their ill health.",
+     "k": 1
     },
     {
      "id": "soc-2-42",
      "l": "soc-2",
      "f": "What is the \"logic of choice\"?",
-     "b": "Patients are consumers with a right and a responsibility to make informed choices."
+     "b": "Patients are consumers with a right and a responsibility to make informed choices.",
+     "k": 1
     },
     {
      "id": "soc-2-43",
      "l": "soc-2",
      "f": "What does the logic of choice ignore?",
-     "b": "The social and cultural factors that shape the choices people can make."
+     "b": "The social and cultural factors that shape the choices people can make.",
+     "k": 1
     },
     {
      "id": "soc-2-44",
@@ -3862,28 +3414,17 @@
      "b": "Recognising social, cultural, economic and political forces."
     },
     {
-     "id": "soc-2-45",
-     "l": "soc-2",
-     "f": "Why might genetics and AI take us back towards the biomedical model?",
-     "b": "They place the cause and treatment of disease inside the individual's body again."
-    },
-    {
      "id": "soc-2-46",
      "l": "soc-2",
      "f": "What is the \"medicalisation of the smile\"?",
      "b": "Treating smiles that don't match an ideal look as something needing treatment."
     },
     {
-     "id": "soc-2-47",
-     "l": "soc-2",
-     "f": "What does \"sickness\" mean in sociology?",
-     "b": "The social process of creating medical knowledge and conditions."
-    },
-    {
      "id": "soc-2-48",
      "l": "soc-2",
      "f": "In sociology, how does illness differ from disease?",
-     "b": "Disease is pathological change in the body. Illness is the person's own interpretation of and response to it."
+     "b": "Disease is pathological change in the body. Illness is the person's own interpretation of and response to it.",
+     "k": 1
     },
     {
      "id": "soc-2-49",
@@ -4461,19 +4002,8 @@
      "id": "enq-psych-1",
      "l": "enq-psych",
      "f": "What is psychology?",
-     "b": "The scientific study of the mind and behaviour: how people think, feel and act."
-    },
-    {
-     "id": "enq-psych-2",
-     "l": "enq-psych",
-     "f": "Name three mental processes that psychology studies.",
-     "b": "Perception, memory and decision-making."
-    },
-    {
-     "id": "enq-psych-3",
-     "l": "enq-psych",
-     "f": "Give three ways psychology helps in dentistry.",
-     "b": "Any three of: managing anxiety, communication, pain management, promoting healthy behaviour, wellbeing."
+     "b": "The scientific study of the mind and behaviour: how people think, feel and act.",
+     "k": 1
     },
     {
      "id": "enq-psych-4",
@@ -4485,193 +4015,147 @@
      "id": "enq-psych-5",
      "l": "enq-psych",
      "f": "How can fear of dental treatment harm oral health?",
-     "b": "It can delay care and make oral health worse."
-    },
-    {
-     "id": "enq-psych-6",
-     "l": "enq-psych",
-     "f": "What can stress and coping strategies affect over time?",
-     "b": "Immune health and how disease progresses."
-    },
-    {
-     "id": "enq-psych-7",
-     "l": "enq-psych",
-     "f": "How do social support and cultural norms affect health?",
-     "b": "They shape health decisions and encourage positive habits."
+     "b": "It can delay care and make oral health worse.",
+     "k": 1
     },
     {
      "id": "enq-psych-8",
      "l": "enq-psych",
      "f": "Which technique helps improve patients' health behaviours?",
-     "b": "Motivational interviewing."
+     "b": "Motivational interviewing.",
+     "k": 1
     },
     {
      "id": "enq-psych-9",
      "l": "enq-psych",
      "f": "Name the five approaches to health promotion.",
-     "b": "Medical or prevention, behaviour change, educational, client-centred (empowerment), and social change."
+     "b": "Medical or prevention, behaviour change, educational, client-centred (empowerment), and social change.",
+     "k": 1
     },
     {
      "id": "enq-psych-10",
      "l": "enq-psych",
      "f": "What is another name for the client-centred approach to health promotion?",
-     "b": "The empowerment approach."
-    },
-    {
-     "id": "enq-psych-11",
-     "l": "enq-psych",
-     "f": "Give four settings used in the settings approach to prevention.",
-     "b": "Any four of: cities, schools, hospitals, workplaces, dental practices."
-    },
-    {
-     "id": "enq-psych-12",
-     "l": "enq-psych",
-     "f": "What is an example of the settings approach in schools?",
-     "b": "Toothbrushing clubs."
-    },
-    {
-     "id": "enq-psych-13",
-     "l": "enq-psych",
-     "f": "Which chapter of Delivering Better Oral Health covers behaviour change?",
-     "b": "Chapter 3."
-    },
-    {
-     "id": "enq-psych-14",
-     "l": "enq-psych",
-     "f": "What four things do people wrongly assume patients lack when they don't change?",
-     "b": "Awareness, knowledge, skills and care."
+     "b": "The empowerment approach.",
+     "k": 1
     },
     {
      "id": "enq-psych-15",
      "l": "enq-psych",
      "f": "Besides a person's own knowledge, what can stop behaviour change?",
-     "b": "The wider determinants of health."
+     "b": "The wider determinants of health.",
+     "k": 1
     },
     {
      "id": "enq-psych-16",
      "l": "enq-psych",
      "f": "Which four things does two-way communication need?",
-     "b": "Collaboration, rapport, empathy and evocation."
+     "b": "Collaboration, rapport, empathy and evocation.",
+     "k": 1
     },
     {
      "id": "enq-psych-17",
      "l": "enq-psych",
      "f": "In two-way communication, what is collaboration?",
-     "b": "Working in partnership rather than directing."
+     "b": "Working in partnership rather than directing.",
+     "k": 1
     },
     {
      "id": "enq-psych-18",
      "l": "enq-psych",
      "f": "In two-way communication, what is rapport?",
-     "b": "Trust and a comfortable relationship."
+     "b": "Trust and a comfortable relationship.",
+     "k": 1
     },
     {
      "id": "enq-psych-19",
      "l": "enq-psych",
      "f": "In two-way communication, what is empathy?",
-     "b": "Reflecting and validating feelings or experiences."
+     "b": "Reflecting and validating feelings or experiences.",
+     "k": 1
     },
     {
      "id": "enq-psych-20",
      "l": "enq-psych",
      "f": "In two-way communication, what is evocation?",
-     "b": "Drawing out the patient's own motivations and ideas for change."
-    },
-    {
-     "id": "enq-psych-21",
-     "l": "enq-psych",
-     "f": "Which three things make up motivational interviewing in the Enquire lecture?",
-     "b": "Listening, empowering and respecting."
+     "b": "Drawing out the patient's own motivations and ideas for change.",
+     "k": 1
     },
     {
      "id": "enq-psych-22",
      "l": "enq-psych",
      "f": "What does OARS stand for?",
-     "b": "Open questions, affirmations, reflections, summaries."
+     "b": "Open questions, affirmations, reflections, summaries.",
+     "k": 1
     },
     {
      "id": "enq-psych-23",
      "l": "enq-psych",
      "f": "In OARS, what are open questions for?",
-     "b": "Inviting detailed answers about thoughts, feelings and reasons."
+     "b": "Inviting detailed answers about thoughts, feelings and reasons.",
+     "k": 1
     },
     {
      "id": "enq-psych-24",
      "l": "enq-psych",
      "f": "In OARS, what are affirmations?",
-     "b": "Noticing and reinforcing strengths, efforts and positive intentions."
+     "b": "Noticing and reinforcing strengths, efforts and positive intentions.",
+     "k": 1
     },
     {
      "id": "enq-psych-25",
      "l": "enq-psych",
      "f": "In OARS, what are reflections?",
-     "b": "Paraphrasing or mirroring what the person says, to show understanding."
+     "b": "Paraphrasing or mirroring what the person says, to show understanding.",
+     "k": 1
     },
     {
      "id": "enq-psych-26",
      "l": "enq-psych",
      "f": "In OARS, what are summaries for?",
-     "b": "Pulling together key points and change talk, then closing or moving on."
+     "b": "Pulling together key points and change talk, then closing or moving on.",
+     "k": 1
     },
     {
      "id": "enq-research-1",
      "l": "enq-research",
      "f": "What is the strongest evidence for whether a treatment works?",
-     "b": "A systematic review of randomised controlled trials."
+     "b": "A systematic review of randomised controlled trials.",
+     "k": 1
     },
     {
      "id": "enq-research-2",
      "l": "enq-research",
      "f": "If there is no systematic review, what is the next best evidence for effectiveness?",
-     "b": "A well-conducted randomised controlled trial."
+     "b": "A well-conducted randomised controlled trial.",
+     "k": 1
     },
     {
      "id": "enq-research-3",
      "l": "enq-research",
      "f": "Is a cohort study the best design for an effectiveness question?",
-     "b": "No. That is a common trap."
+     "b": "No. That is a common trap.",
+     "k": 1
     },
     {
      "id": "enq-research-4",
      "l": "enq-research",
      "f": "Which is stronger: expert opinion or experimental evidence?",
-     "b": "Experimental evidence."
+     "b": "Experimental evidence.",
+     "k": 1
     },
     {
      "id": "enq-research-5",
      "l": "enq-research",
      "f": "What should you not confuse an effectiveness question with?",
-     "b": "A question about patients' experience or acceptability."
-    },
-    {
-     "id": "enq-research-6",
-     "l": "enq-research",
-     "f": "What will research questions in the Enquire exam not ask you to do?",
-     "b": "Write full search strings or use reference management software."
+     "b": "A question about patients' experience or acceptability.",
+     "k": 1
     },
     {
      "id": "enq-research-7",
      "l": "enq-research",
      "f": "Which two joining words should you understand for search questions?",
      "b": "AND and OR."
-    },
-    {
-     "id": "enq-research-8",
-     "l": "enq-research",
-     "f": "What are the three parts of a single best answer question?",
-     "b": "The stem, the lead in and the options."
-    },
-    {
-     "id": "enq-research-9",
-     "l": "enq-research",
-     "f": "In a single best answer question, what is the stem?",
-     "b": "The text, image or graph you have to interpret."
-    },
-    {
-     "id": "enq-research-10",
-     "l": "enq-research",
-     "f": "In a single best answer question, what is the lead in?",
-     "b": "The question asked about the stem."
     },
     {
      "id": "enq-research-11",
@@ -5591,43 +5075,22 @@
      "id": "b2a-1-1",
      "l": "b2a-1",
      "f": "Name five things a community can be based on.",
-     "b": "Geography, practice or situation, identity, purpose or cause, and interest or hobby."
-    },
-    {
-     "id": "b2a-1-2",
-     "l": "b2a-1",
-     "f": "What kind of community is a workplace?",
-     "b": "One based on practice or situation."
-    },
-    {
-     "id": "b2a-1-3",
-     "l": "b2a-1",
-     "f": "What kind of community is a religious group?",
-     "b": "One based on identity."
-    },
-    {
-     "id": "b2a-1-4",
-     "l": "b2a-1",
-     "f": "What kind of community is a sports club?",
-     "b": "One based on interest or hobby."
-    },
-    {
-     "id": "b2a-1-5",
-     "l": "b2a-1",
-     "f": "What kind of community is a support or activist group?",
-     "b": "One based on purpose or cause."
+     "b": "Geography, practice or situation, identity, purpose or cause, and interest or hobby.",
+     "k": 1
     },
     {
      "id": "b2a-1-6",
      "l": "b2a-1",
      "f": "What is social accountability in dental schools?",
-     "b": "The obligation to direct education, research and service towards the community's priority health concerns."
+     "b": "The obligation to direct education, research and service towards the community's priority health concerns.",
+     "k": 1
     },
     {
      "id": "b2a-1-7",
      "l": "b2a-1",
      "f": "In social accountability, who agrees the priority health concerns?",
-     "b": "Governments, healthcare organisations, health professionals and the public, together."
+     "b": "Governments, healthcare organisations, health professionals and the public, together.",
+     "k": 1
     },
     {
      "id": "b2a-1-8",
@@ -5645,49 +5108,43 @@
      "id": "b2a-1-10",
      "l": "b2a-1",
      "f": "What makes social accountability go further than responsiveness?",
-     "b": "It proactively identifies public health needs and matches education, research and service to them."
+     "b": "It proactively identifies public health needs and matches education, research and service to them.",
+     "k": 1
     },
     {
      "id": "b2a-1-11",
      "l": "b2a-1",
      "f": "In the Bridge2Aid workshop, what does health equity mean?",
-     "b": "Everyone has a fair and just opportunity to be as healthy as possible."
+     "b": "Everyone has a fair and just opportunity to be as healthy as possible.",
+     "k": 1
     },
     {
      "id": "b2a-1-12",
      "l": "b2a-1",
      "f": "Who are the experts on a community?",
-     "b": "Its own members and leaders."
+     "b": "Its own members and leaders.",
+     "k": 1
     },
     {
      "id": "b2a-1-13",
      "l": "b2a-1",
      "f": "Should health professionals work \"on\" or \"with\" communities?",
-     "b": "With them."
+     "b": "With them.",
+     "k": 1
     },
     {
      "id": "b2a-1-14",
      "l": "b2a-1",
      "f": "How does trust with a community help dental care?",
-     "b": "People follow treatment better and seek care earlier."
+     "b": "People follow treatment better and seek care earlier.",
+     "k": 1
     },
     {
      "id": "b2a-1-15",
      "l": "b2a-1",
      "f": "Name four factors that affect a community's health.",
-     "b": "Physical, social and cultural, community organisation, and individual behaviours."
-    },
-    {
-     "id": "b2a-1-16",
-     "l": "b2a-1",
-     "f": "Which NHS services sit alongside primary care, close to home?",
-     "b": "Community health services, pharmacy, community mental health, urgent care and ambulance."
-    },
-    {
-     "id": "b2a-1-17",
-     "l": "b2a-1",
-     "f": "Which wider services support health and care besides the NHS?",
-     "b": "Social care, housing, schools, the voluntary sector and emergency services."
+     "b": "Physical, social and cultural, community organisation, and individual behaviours.",
+     "k": 1
     },
     {
      "id": "b2a-1-18",
@@ -5699,25 +5156,8 @@
      "id": "b2a-1-19",
      "l": "b2a-1",
      "f": "How does socio-economic position affect health risk?",
-     "b": "The lower the position, the higher the risk of poor health, in every country."
-    },
-    {
-     "id": "b2a-1-20",
-     "l": "b2a-1",
-     "f": "How much higher is the risk of dying before five in sub-Saharan Africa?",
-     "b": "14 times higher than in the rest of the world."
-    },
-    {
-     "id": "b2a-1-21",
-     "l": "b2a-1",
-     "f": "What do under-fives most often die of worldwide?",
-     "b": "Pneumonia, malaria, diarrhoea and other diseases."
-    },
-    {
-     "id": "b2a-1-22",
-     "l": "b2a-1",
-     "f": "What share of maternal deaths happen in developing countries?",
-     "b": "99%."
+     "b": "The lower the position, the higher the risk of poor health, in every country.",
+     "k": 1
     },
     {
      "id": "b2a-1-23",
@@ -5726,40 +5166,11 @@
      "b": "It shows wide gaps between rich and poor, both between and within countries."
     },
     {
-     "id": "b2a-1-24",
-     "l": "b2a-1",
-     "f": "What share of early deaths from non-communicable diseases are in low and middle-income countries?",
-     "b": "87%."
-    },
-    {
-     "id": "b2a-1-25",
-     "l": "b2a-1",
-     "f": "By how many years does life expectancy vary between countries?",
-     "b": "34 years (Sierra Leone 50, Japan 84)."
-    },
-    {
-     "id": "b2a-1-26",
-     "l": "b2a-1",
-     "f": "When were the Sustainable Development Goals adopted?",
-     "b": "2015, by the United Nations."
-    },
-    {
-     "id": "b2a-1-27",
-     "l": "b2a-1",
-     "f": "By when should the Sustainable Development Goals be met?",
-     "b": "2030."
-    },
-    {
-     "id": "b2a-1-28",
-     "l": "b2a-1",
-     "f": "Which Sustainable Development Goal is about good health and well-being?",
-     "b": "Goal 3."
-    },
-    {
      "id": "b2a-1-29",
      "l": "b2a-1",
      "f": "How many people worldwide are affected by oral diseases?",
-     "b": "3.5 billion, or 45% of the world."
+     "b": "3.5 billion, or 45% of the world.",
+     "k": 1
     },
     {
      "id": "b2a-1-30",
@@ -5780,34 +5191,10 @@
      "b": "82%."
     },
     {
-     "id": "b2a-1-33",
-     "l": "b2a-1",
-     "f": "How many people are there for each dentist in the UK?",
-     "b": "2,500."
-    },
-    {
-     "id": "b2a-1-34",
-     "l": "b2a-1",
-     "f": "How many people are there for each dentist in Tanzania?",
-     "b": "117,000."
-    },
-    {
      "id": "b2a-1-35",
      "l": "b2a-1",
      "f": "What number of people per dentist does the WHO recommend?",
      "b": "7,500."
-    },
-    {
-     "id": "b2a-1-36",
-     "l": "b2a-1",
-     "f": "What share of children in Tanzania have ever visited a dental clinic?",
-     "b": "0.5%."
-    },
-    {
-     "id": "b2a-1-37",
-     "l": "b2a-1",
-     "f": "Name the six WHO strategic objectives for oral health.",
-     "b": "Governance, promotion and prevention, workforce, access to care, information systems, and research."
     },
     {
      "id": "b2a-1-38",
@@ -5819,37 +5206,22 @@
      "id": "b2a-2-1",
      "l": "b2a-2",
      "f": "What is the oral health paradox?",
-     "b": "Oral diseases are among the most common non-communicable diseases, yet among the most preventable."
-    },
-    {
-     "id": "b2a-2-2",
-     "l": "b2a-2",
-     "f": "What share of UK adults had bleeding gums, in the workshop's figures?",
-     "b": "53%."
-    },
-    {
-     "id": "b2a-2-3",
-     "l": "b2a-2",
-     "f": "What share of 5-year-olds had experience of decay, in the workshop's figures?",
-     "b": "23.4%."
-    },
-    {
-     "id": "b2a-2-4",
-     "l": "b2a-2",
-     "f": "How much more likely were 3-year-olds in the most deprived areas to have had decay?",
-     "b": "Almost 3 times as likely as in the least deprived areas."
+     "b": "Oral diseases are among the most common non-communicable diseases, yet among the most preventable.",
+     "k": 1
     },
     {
      "id": "b2a-2-5",
      "l": "b2a-2",
      "f": "What three things does an individual need to look after their teeth?",
-     "b": "Money, time and motivation."
+     "b": "Money, time and motivation.",
+     "k": 1
     },
     {
      "id": "b2a-2-6",
      "l": "b2a-2",
      "f": "Who is less likely to seek dental help: people with pain, or people with a need but no pain?",
-     "b": "People with a need but no pain."
+     "b": "People with a need but no pain.",
+     "k": 1
     },
     {
      "id": "b2a-2-7",
@@ -5867,7 +5239,8 @@
      "id": "b2a-2-9",
      "l": "b2a-2",
      "f": "What are the four reasons for the oral health paradox?",
-     "b": "The same pattern as other diseases, a patchwork system, barriers to access, and neglect in public health policy."
+     "b": "The same pattern as other diseases, a patchwork system, barriers to access, and neglect in public health policy.",
+     "k": 1
     },
     {
      "id": "b2a-2-10",
@@ -5885,55 +5258,64 @@
      "id": "b2a-2-12",
      "l": "b2a-2",
      "f": "What are the five As of access to care?",
-     "b": "Affordability, accessibility, availability, accommodation and acceptability."
+     "b": "Affordability, accessibility, availability, accommodation and acceptability.",
+     "k": 1
     },
     {
      "id": "b2a-2-13",
      "l": "b2a-2",
      "f": "In the five As, what does affordability mean?",
-     "b": "Prices match people's ability to pay."
+     "b": "Prices match people's ability to pay.",
+     "k": 1
     },
     {
      "id": "b2a-2-14",
      "l": "b2a-2",
      "f": "In the five As, what does accessibility mean?",
-     "b": "The location of the service and how far people must travel."
+     "b": "The location of the service and how far people must travel.",
+     "k": 1
     },
     {
      "id": "b2a-2-15",
      "l": "b2a-2",
      "f": "In the five As, what does availability mean?",
-     "b": "Whether the amount and type of care meets people's needs."
+     "b": "Whether the amount and type of care meets people's needs.",
+     "k": 1
     },
     {
      "id": "b2a-2-16",
      "l": "b2a-2",
      "f": "In the five As, what does accommodation mean?",
-     "b": "Whether opening hours, booking and contact suit people."
+     "b": "Whether opening hours, booking and contact suit people.",
+     "k": 1
     },
     {
      "id": "b2a-2-17",
      "l": "b2a-2",
      "f": "In the five As, what does acceptability mean?",
-     "b": "Everyone is accepted, whatever their age, sex, class, ethnicity or insurance."
+     "b": "Everyone is accepted, whatever their age, sex, class, ethnicity or insurance.",
+     "k": 1
     },
     {
      "id": "b2a-2-18",
      "l": "b2a-2",
      "f": "What are the three levels in Watt and Sheiham's model of oral health inequalities?",
-     "b": "Structural, intermediate and proximal determinants."
+     "b": "Structural, intermediate and proximal determinants.",
+     "k": 1
     },
     {
      "id": "b2a-2-19",
      "l": "b2a-2",
      "f": "In Watt and Sheiham's model, what are structural determinants?",
-     "b": "Economic, social and education policies, cultural norms and early life."
+     "b": "Economic, social and education policies, cultural norms and early life.",
+     "k": 1
     },
     {
      "id": "b2a-2-20",
      "l": "b2a-2",
      "f": "In Watt and Sheiham's model, what are proximal determinants?",
-     "b": "Diet, alcohol, tobacco and hygiene, plus inflammation, infection and immune response."
+     "b": "Diet, alcohol, tobacco and hygiene, plus inflammation, infection and immune response.",
+     "k": 1
     },
     {
      "id": "b2a-2-21",
@@ -5942,46 +5324,39 @@
      "b": "Intermediate."
     },
     {
-     "id": "b2a-2-22",
-     "l": "b2a-2",
-     "f": "Give three \"enabling\" processes for good oral health.",
-     "b": "Any three of: rights, respect, empowerment, opportunities, resources, inclusion, autonomy, support."
-    },
-    {
-     "id": "b2a-2-23",
-     "l": "b2a-2",
-     "f": "Give three \"disabling\" processes for oral health.",
-     "b": "Any three of: discrimination, stigma, stress, abuse, exclusion, adverse childhood events, poor self-esteem."
-    },
-    {
      "id": "b2a-2-24",
      "l": "b2a-2",
      "f": "What does midstream work focus on?",
-     "b": "People's social needs and living conditions, such as housing, transport and jobs."
+     "b": "People's social needs and living conditions, such as housing, transport and jobs.",
+     "k": 1
     },
     {
      "id": "b2a-2-25",
      "l": "b2a-2",
      "f": "What does upstream work try to improve?",
-     "b": "Laws and policies behind social and institutional inequalities."
+     "b": "Laws and policies behind social and institutional inequalities.",
+     "k": 1
     },
     {
      "id": "b2a-2-26",
      "l": "b2a-2",
      "f": "Who should lead a community oral health programme?",
-     "b": "Local people. It should be locally led and co-designed."
+     "b": "Local people. It should be locally led and co-designed.",
+     "k": 1
     },
     {
      "id": "b2a-2-27",
      "l": "b2a-2",
      "f": "When should you plan how to leave a community programme?",
-     "b": "At the start. Have an exit plan from the beginning."
+     "b": "At the start. Have an exit plan from the beginning.",
+     "k": 1
     },
     {
      "id": "b2a-2-28",
      "l": "b2a-2",
      "f": "What should a new community programme build upon?",
-     "b": "The healthcare structures that already exist."
+     "b": "The healthcare structures that already exist.",
+     "k": 1
     },
     {
      "id": "b2a-2-29",
@@ -5990,22 +5365,10 @@
      "b": "Its overall purpose."
     },
     {
-     "id": "b2a-2-30",
-     "l": "b2a-2",
-     "f": "Which dental workers does Bridge2Aid train in Tanzania?",
-     "b": "Dental therapists in rural communities."
-    },
-    {
      "id": "b2a-2-31",
      "l": "b2a-2",
      "f": "What is task shifting, in Tanzania's dental care?",
      "b": "Training dental therapists to dentist-level skills, so more people can get care locally."
-    },
-    {
-     "id": "b2a-2-32",
-     "l": "b2a-2",
-     "f": "What are the four strands of Bridge2Aid's work in Tanzania?",
-     "b": "Training and mentoring, health systems strengthening, community awareness, and child protection."
     },
     {
      "id": "b2a-2-33",
@@ -6014,112 +5377,24 @@
      "b": "A harmful, illegal practice, such as removing tooth buds, the uvula or the frenum in young children."
     },
     {
-     "id": "b2a-2-34",
-     "l": "b2a-2",
-     "f": "How many children does infant oral mutilation affect each year in East Africa?",
-     "b": "Over 2.5 million children under three."
-    },
-    {
-     "id": "b2a-2-35",
-     "l": "b2a-2",
-     "f": "Why are infants' tooth buds removed in infant oral mutilation?",
-     "b": "In the mistaken belief that it cures fever or illness."
-    },
-    {
-     "id": "b2a-2-36",
-     "l": "b2a-2",
-     "f": "Why is the uvula removed in infant oral mutilation?",
-     "b": "In the mistaken belief that it treats coughing."
-    },
-    {
-     "id": "b2a-2-37",
-     "l": "b2a-2",
-     "f": "Why is the frenum cut in infant oral mutilation?",
-     "b": "In the mistaken belief that it causes speech delay."
-    },
-    {
-     "id": "b2a-2-38",
-     "l": "b2a-2",
-     "f": "What do dental therapists in Malawi go on to do after their training?",
-     "b": "Train community-based oral health promoters."
-    },
-    {
-     "id": "b2a-2-39",
-     "l": "b2a-2",
-     "f": "What are Oral Health Ambassadors?",
-     "b": "People trained by Bridge2Aid and dental schools in left-behind UK communities."
-    },
-    {
-     "id": "enq-intro-1",
-     "l": "enq-intro",
-     "f": "What are the four themes of the Enquire module?",
-     "b": "Population health, psychology and sociology, research skills, and community engagement."
-    },
-    {
      "id": "enq-intro-2",
      "l": "enq-intro",
      "f": "How many questions are in the Enquire exam, and how long is it?",
-     "b": "50 single best answers in 1 hour."
+     "b": "50 single best answers in 1 hour.",
+     "k": 1
     },
     {
      "id": "enq-intro-3",
      "l": "enq-intro",
      "f": "Is the Enquire exam open book or closed book?",
-     "b": "Closed book."
-    },
-    {
-     "id": "enq-intro-4",
-     "l": "enq-intro",
-     "f": "When is the Enquire exam?",
-     "b": "In the May exam period."
+     "b": "Closed book.",
+     "k": 1
     },
     {
      "id": "enq-intro-5",
      "l": "enq-intro",
      "f": "What does the Enquire coursework reflect on?",
      "b": "The World Café event."
-    },
-    {
-     "id": "enq-intro-6",
-     "l": "enq-intro",
-     "f": "How long is the Enquire coursework?",
-     "b": "1,500 words."
-    },
-    {
-     "id": "enq-intro-7",
-     "l": "enq-intro",
-     "f": "When is the Enquire coursework due?",
-     "b": "Before 2 pm on 29 April 2027."
-    },
-    {
-     "id": "enq-intro-8",
-     "l": "enq-intro",
-     "f": "How should you name your Enquire coursework file?",
-     "b": "With only your student number, as a Word document."
-    },
-    {
-     "id": "enq-intro-9",
-     "l": "enq-intro",
-     "f": "What may AI be used for in the Enquire coursework?",
-     "b": "Planning the structure, and checking spelling and grammar. Nothing else."
-    },
-    {
-     "id": "enq-intro-10",
-     "l": "enq-intro",
-     "f": "What must you state if you use AI in the Enquire coursework?",
-     "b": "Its name and version, the publisher, the web address, and how you used it."
-    },
-    {
-     "id": "enq-intro-11",
-     "l": "enq-intro",
-     "f": "Which communities does the Year 1 World Café focus on?",
-     "b": "People experiencing homelessness, older adults and vulnerable groups."
-    },
-    {
-     "id": "enq-intro-12",
-     "l": "enq-intro",
-     "f": "What did the GDC's \"safe practitioner\" framework replace?",
-     "b": "The \"safe beginner\" model."
     },
     {
      "id": "enq-intro-13",

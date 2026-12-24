@@ -79,7 +79,7 @@ await Promise.all([
   check('cards, own cards and mocks reach the second device', async () => {
     const [a, b] = await pair();
     await go(a, '#/cards/mine'); await a.fill('#front', 'Shared front'); await a.fill('#back', 'Shared back'); await a.click('button:text-is("Add card")');
-    await go(a, '#/cards/study/lecture/enq-intro'); for (let n = 0; n < 13; n++) { await a.click('text=Show answer'); await a.click('.rate.easy'); } await a.waitForSelector('text=Deck finished');
+    await go(a, '#/cards/study/lecture/enq-intro'); for (let n = 0; n < 4; n++) { await a.click('text=Show answer'); await a.click('.rate.easy'); } await a.waitForSelector('text=Deck finished');
     await go(a, '#/mocks'); await a.click('.choice'); await a.waitForSelector('.timer'); await a.locator('.option').nth(2).click(); await go(a, '#/mocks'); await synced(a);
     await go(b, '#/cards/mine'); await b.waitForSelector('text=Shared front');
     await go(b, '#/cards'); await b.waitForFunction(() => /My cards/.test(document.querySelector('.decks').textContent)); await go(b, '#/cards/study/lecture/enq-intro'); await b.waitForSelector('text=Deck finished');

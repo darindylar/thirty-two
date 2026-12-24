@@ -4,11 +4,17 @@ import { DAY, dayKey, dayNumber } from './anki.js';
 export const PARTS = ['settings', 'q', 'c', 'conf', 'notes', 'mine', 'mocks', 'days'];
 export const emptyState = () => Object.fromEntries(PARTS.map((p) => [p, {}]));
 
-// Gives every lecture its own cards and questions, so a lecture and a topic can be asked the same things.
+export const keyFirst = (cards) => [...cards].sort((a, b) => (b.k || 0) - (a.k || 0));
+
+// Puts key cards first, and gives every lecture its own cards and questions, so a lecture and a topic can be asked the same things.
 export function prepare(module) {
-  for (const topic of module.topics) for (const lecture of topic.lectures) {
-    lecture.cards = topic.cards.filter((c) => c.l === lecture.id);
-    lecture.questions = topic.questions.filter((q) => q.l === lecture.id);
+  for (const topic of module.topics) {
+    topic.cards = keyFirst(topic.cards);
+    for (const card of topic.cards) card.m = module.code;
+    for (const lecture of topic.lectures) {
+      lecture.cards = topic.cards.filter((c) => c.l === lecture.id);
+      lecture.questions = topic.questions.filter((q) => q.l === lecture.id);
+    }
   }
   return module;
 }
@@ -64,15 +70,16 @@ export const weakest = (modules, state, count) => allLectures(modules)
   .map((x) => ({ ...x, wrong: mistakes(x.lecture, state).length })).filter((x) => x.wrong > 0)
   .sort((a, b) => b.wrong / b.lecture.questions.length - a.wrong / a.lecture.questions.length || b.wrong - a.wrong).slice(0, count);
 
-// The order new cards arrive in: lectures already started first, then a little from every module, each in its own order.
-export function newOrder(modules, state) {
-  const going = [], rest = [];
+// The order new cards arrive in: every key card before the others, and in each of those, lectures already started first.
+// Modules take turns. "fair" gives bigger modules more turns, so they all finish together.
+export function newOrder(modules, state, fair = false) {
+  const out = [];
   for (const m of modules) {
-    const later = [];
-    for (const { lecture } of allLectures([m])) (started(lecture, state) ? going : later).push(...lecture.cards);
-    rest.push(...later.map((card, i) => ({ card, at: (i + 0.5) / later.length })));
+    const parts = [[], [], [], []];
+    for (const { lecture } of allLectures([m])) for (const card of lecture.cards) parts[(card.k ? 0 : 2) + (started(lecture, state) ? 0 : 1)].push(card);
+    parts.forEach((cards, part) => cards.forEach((card, i) => out.push({ card, part, at: fair ? (i + 0.5) / cards.length : i })));
   }
-  return [...going, ...rest.sort((a, b) => a.at - b.at).map((x) => x.card)];
+  return out.sort((a, b) => a.part - b.part || a.at - b.at).map((x) => x.card);
 }
 
 /* Days */

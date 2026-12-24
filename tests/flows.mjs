@@ -37,7 +37,7 @@ await Promise.all([
     for (let n = 0; n < 5; n++) { await page.waitForSelector('.stem'); await page.locator('.option').first().click(); await page.click('.feedback .button'); }
     await page.waitForSelector('text=All clean!'); await go(page, '#/');
     assert.match(await page.textContent('.brush'), /All brushed!.*1 day in a row/); assert.equal(await page.locator('.week .done').count(), 1);
-    const day = Object.values((await saved(page)).days)[0]; assert.deepEqual(day, { c: 10, n: 10, q: 5, b: 1 }); assert.deepEqual(page.problems, []);
+    const { c, n, q, b, ...each } = Object.values((await saved(page)).days)[0]; assert.deepEqual([c, n, q, b], [10, 10, 5, 1]); assert.equal(Object.values(each).reduce((x, y) => x + y), 10, 'each new card counts for its module'); assert.deepEqual(page.problems, []);
   }),
   check('topic: read, learn and quiz each lecture', async () => {
     const page = await open(browser); await go(page, '#/topic/mouth-neck'); assert.equal(await page.locator('.lectures li').count(), 5); assert.match(await page.textContent('.page-head'), /Not started/);
@@ -123,25 +123,28 @@ await Promise.all([
     await page.click('text="Hide this"'); await go(page, '#/settings'); await page.click('text=Show the tips again'); await go(page, '#/'); assert.equal(await page.locator('.start-here').count(), 1); await go(page, '#/notes/an-trigem'); assert.equal(await page.locator('.tip').count(), 1);
     await synced(page); await page.reload(); await page.waitForSelector('.tip'); // Still showing on the next visit.
   }),
-  check('cards: Anki buttons, waits, counts, keys and undo', async () => {
+  check('cards: Anki buttons, waits, counts, keys and undo, 50 new ones a day for each module and more on request', async () => {
     const page = await open(browser); await go(page, '#/cards');
-    assert.equal(await page.textContent('.actions .button'), 'Study 20 cards');
-    await page.click('.actions .button'); assert.match(await page.textContent('.totals'), /^20 new0 learning0 due$/);
+    assert.equal(await page.textContent('.actions .button'), 'Study 200 cards'); assert.deepEqual(await page.locator('.decks tbody .new').allTextContents(), ['New 50', 'New 50', 'New 50', 'New 50']);
+    await page.click('.actions .button'); assert.match(await page.textContent('.totals'), /^200 new0 learning0 due$/);
     const first = await page.textContent('.card-front');
     await page.keyboard.press('Space'); await page.waitForSelector('.rates');
     assert.deepEqual(await page.locator('.rate').allTextContents(), ['<1mAgain', '<6mHard', '<10mGood', '4dEasy']);
-    await page.keyboard.press('3'); assert.match(await page.textContent('.totals'), /^19 new1 learning0 due$/);
-    await page.keyboard.press('z'); assert.equal(await page.textContent('.card-front'), first); assert.match(await page.textContent('.totals'), /^20 new0 learning/);
-    for (let n = 0; n < 20; n++) { await page.click('text=Show answer'); await page.click('.rate.easy'); }
+    await page.keyboard.press('3'); assert.match(await page.textContent('.totals'), /^199 new1 learning0 due$/);
+    await page.keyboard.press('z'); assert.equal(await page.textContent('.card-front'), first); assert.match(await page.textContent('.totals'), /^200 new0 learning/);
+    await go(page, '#/cards'); await page.click('.decks >> text="Dental and Biomedical Sciences"'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), /^50 new/);
+    for (let n = 0; n < 50; n++) { await page.click('text=Show answer'); await page.click('.rate.easy'); }
     await page.waitForSelector('text=Deck finished for now'); assert.match(await page.textContent('.finish'), /[\d,]+ more are waiting/);
-    await page.click('text=Learn 20 more'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), /^20 new/);
+    await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 150 cards', 'the other modules keep their own 50');
+    await page.goBack(); await page.click('text=Learn 20 more'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), /^20 new/);
+    await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 170 cards');
     assert.deepEqual(page.problems, []);
   }),
   check('cards: a card marked Again comes back, and a due card shows as due', async () => {
     const page = await open(browser);
     await go(page, '#/cards/study/lecture/enq-intro'); await page.click('text=Show answer'); await page.click('.rate.again');
     await page.waitForSelector('.totals .learn'); await synced(page); assert.equal(Object.values((await saved(page)).c)[0].s, 'learn');
-    for (let n = 0; n < 12; n++) { await page.click('text=Show answer'); await page.click('.rate.easy'); }
+    for (let n = 0; n < 3; n++) { await page.click('text=Show answer'); await page.click('.rate.easy'); }
     await page.waitForSelector('.totals .learn.on'); await page.click('text=Show answer'); await page.click('.rate.good'); await page.click('text=Show answer'); await page.click('.rate.good');
     await page.waitForSelector('text=comes back tomorrow');
     await change(page, "(s) => { for (const c of Object.values(s.c)) c.due -= 1; }"); await page.reload(); await page.waitForSelector('.totals .due.on');
@@ -149,9 +152,9 @@ await Promise.all([
   check('cards: decks open down to lectures, and the daily number can be changed', async () => {
     const page = await open(browser); await go(page, '#/cards'); assert.equal(await page.locator('.decks tbody tr').count(), 4);
     await page.click('.toggle[data-id="1254"]'); await page.click('.toggle[data-id="communities"]'); assert.equal(await page.locator('.decks tbody tr').count(), 12);
-    await page.click('.decks >> text="The Enquire module and its assessments"'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), /^13 new/);
-    await go(page, '#/settings'); await page.locator('[name=pace][value="10"]').check(); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 10 cards');
-    await synced(page); await page.reload(); await page.waitForSelector('.decks'); assert.equal(await page.textContent('.actions .button'), 'Study 10 cards'); assert.deepEqual(page.problems, []);
+    await page.click('.decks >> text="The Enquire module and its assessments"'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), /^4 new/);
+    await go(page, '#/settings'); await page.locator('[name=pace][value="100"]').check(); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 400 cards');
+    await synced(page); await page.reload(); await page.waitForSelector('.decks'); assert.equal(await page.textContent('.actions .button'), 'Study 400 cards'); assert.deepEqual(page.problems, []);
   }),
   check('own cards: add, edit, study and delete', async () => {
     const page = await open(browser); await go(page, '#/cards/mine');
