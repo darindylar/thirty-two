@@ -1,0 +1,55 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "data",
+      "fieldPath": "settings",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "data",
+      "fieldPath": "conf",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "data",
+      "fieldPath": "days",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "data",
+      "fieldPath": "mine",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "learn",
+      "fieldPath": "c",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "learn",
+      "fieldPath": "q",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "notes",
+      "fieldPath": "body",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "mocks",
+      "fieldPath": "items",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "mocks",
+      "fieldPath": "by",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "mocks",
+      "fieldPath": "names",
+      "indexes": []
+    }
+  ]
+}

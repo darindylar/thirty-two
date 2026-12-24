@@ -1,0 +1,55 @@
+# Thirty-two
+
+A dentistry revision site. Every tooth is a topic.
+
+Run it with `npm start`, then open http://localhost:4173.
+
+## Changing the content
+
+Each module is one file: `content/year1/semester1/1252.json`. It has a `code`, `name`, `credits`, `colour` and a list of `topics`. Every topic is a tooth. Inside a topic:
+
+- `lectures`: the notes. Each lecture has an `id`, a `name` and `parts`. A part can have a `title`, then any of `points` (a list), `steps` (a numbered list), `table` (`head` and `rows`) and `remember` (one tip). The first part is always "The key points". Put `**` around a key term to make it bold. The student can change the notes on the site. Their changes are kept in their account, never in these files.
+- `cards`: flashcards. `f` is the front, `b` is the back and `l` is the lecture they belong to.
+- `questions`: `q` is the question, `a` the right answer, `x` the four wrong ones, `why` the reason and `l` the lecture. The site shuffles the answers.
+
+The dates and rules of the real exams are in `content/site.json`.
+
+Rules to keep:
+
+- Never change or reuse an `id` once the site is in use. Progress and changed notes are saved against it.
+- Never put lecture slides or past papers in this folder. It will be public.
+
+Run `npm run check` after every change. It finds missing answers, repeated ids and broken files.
+
+## Opening a new semester or year
+
+1. Make the folder, for example `content/year1/semester2/`, with one file per module. Copy an existing one to start. `colour` can be blue, green, yellow, orange, teal or red.
+2. In `content/site.json`, list the module codes under `upper` and `lower` (the two arches) for that semester, and set `"open": true`. For a new year, set the year to open as well.
+3. To make it the one the site opens on, change `start` in the same file.
+4. Run `npm run check`.
+
+Any number of topics works. Old years stay open and keep their progress.
+
+## Saving and syncing
+
+- Nothing opens until someone signs in, and everything saves to their account. A change is held on the device only until the account confirms it. Once signed in, the site also works offline.
+- `js/cloud.js` lists what is saved where. Progress is split up by lecture, so nothing gets too big.
+- `js/firebase-config.js`: which Firebase project to use. These values are public by design.
+- `firestore.rules`: only the owner of each account can read or change its data. After changing it, run `npx firebase-tools deploy --only firestore`.
+
+## Putting changes online
+
+The site is on GitHub Pages. Commit and push to `main`, and the live site updates by itself in a minute or two. Raise the number in `CACHE` at the top of `sw.js` when files are added, renamed or removed.
+
+## Tests
+
+- `npm test`: content, flashcard timing and mock rules.
+- The browser tests need the site on port 4173 (`node tools/serve.mjs 4173`) and the local test database (`npx firebase-tools emulators:start --only auth,firestore --project demo-thirty-two`). They make practice accounts there and never touch the real project.
+  - `node tests/pages.mjs <folder>`: layouts, with screenshots.
+  - `node tests/flows.mjs <folder>`: every feature. It also saves `one.apkg` and `two.apkg`.
+  - `node tests/sync.mjs`: signing in, two devices, offline and privacy rules.
+- `python tests/anki-import.py one.apkg two.apkg` with `EXTRA=1` set: opens the decks with Anki's own code (needs `pip install anki`).
+
+## Colours and other choices
+
+Settings has a "Make it yours" section: colour, light or dark, background, what the tooth wears, text size and animations. The lists are in `js/look.js` and the colours in `css/themes.css`. To add a colour, copy a light and a dark line there, add its name to the list, then run `npm test`, which checks the text stays readable.

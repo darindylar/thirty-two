@@ -1,0 +1,231 @@
+import { h, put, plural, tally } from '../dom.js';
+import { mascot } from '../mascot.js';
+import { celebrate } from '../confetti.js';
+import * as A from '../anki.js';
+import { allLectures, newOrder } from '../logic.js';
+import { getState, save } from '../store.js';
+import { bump, download, empty, findLecture, findTopic, keys, link, livePage, missing, pageHead, runHead, tip, today } from './ui.js';
+
+export const perDay = () => getState().settings.newCards || A.NEW_PER_DAY;
+export const newLeft = () => Math.max(0, perDay() + (today().more || 0) - (today().n || 0));
+
+const placeOf = (course) => `${course.year}-${course.semester}`;
+// Cards the student wrote. Deleted ones stay as a marker so they go from every device.
+export const ownCards = (course) => Object.entries(getState().mine)
+  .filter(([, c]) => !c.del && c.place === placeOf(course)).map(([id, c]) => ({ id, f: c.f, b: c.b }));
+
+// Every card, with the student's own first.
+export const everyCard = (course) => [...ownCards(course), ...newOrder(course.modules, getState())];
+
+// "daily" decks share the day's new cards. Smaller ones were picked on purpose, so they always give a full set.
+function deckFor(course, kind, id) {
+  if (kind === 'all') return { title: 'All cards', back: '#/cards', daily: true, cards: () => everyCard(course) };
+  if (kind === 'mine') return { title: 'My cards', back: '#/cards', cards: () => ownCards(course) };
+  if (kind === 'module') {
+    const m = course.modules.find((x) => x.code === id);
+    return m && { title: m.name, back: '#/cards', daily: true, cards: () => newOrder([m], getState()) };
+  }
+  if (kind === 'lecture') {
+    const hit = findLecture(course, id);
+    return hit && { title: hit.lecture.name, back: `#/topic/${hit.topic.id}`, cards: () => hit.lecture.cards, quiz: hit.lecture.questions.length > 0 && `#/quiz/lecture/${id}` };
+  }
+  const hit = kind === 'topic' && findTopic(course, id);
+  return hit ? { title: hit.topic.name, back: `#/topic/${id}`, cards: () => hit.topic.cards } : null;
+}
+
+export function cardsPage(course, page = '', kind, id) {
+  if (page === '') return deckList(course);
+  if (page === 'study') return study(course, kind, id);
+  if (page === 'mine') return myCards(course);
+  if (page === 'export') return exportPage(course);
+  return missing();
+}
+
+/* The deck list */
+
+const number = (cls, n, label) => h('td', { class: `${n ? cls : 'zero'}` }, h('span', { class: 'unseen' }, `${label} `), n);
+
+function deckList(course) {
+  const open = new Set();
+  return livePage('Cards', 'narrow', (draw) => {
+    const now = Date.now(), left = newLeft(), { c } = getState();
+    const row = (href, name, cards, { colour, cls = '', toggle, most = left } = {}) => {
+      const n = A.counts(A.sortDeck(cards, c, now, most));
+      return h('tr', { class: cls, 'data-colour': colour }, h('th', { scope: 'row' }, h('span', { class: 'deck-name' }, toggle, link(href, name, colour ? 'key' : ''))),
+        number('new', n.fresh, 'New'), number('learn', n.learning, 'Learning'), number('due', n.review, 'Due'));
+    };
+    const mine = ownCards(course), all = everyCard(course), set = perDay();
+    const folder = (id, label) => h('button', { class: 'toggle', 'data-id': id, 'aria-expanded': String(open.has(id)), 'aria-label': label,
+      onclick: () => { if (!open.delete(id)) open.add(id); draw(); document.querySelector(`.toggle[data-id="${id}"]`)?.focus(); } });
+    const waiting = Object.values(A.counts(A.sortDeck(all, c, now, left))).reduce((a, b) => a + b, 0);
+    return [
+      pageHead('Cards', waiting ? 'Think of the answer, flip the card, say how it went.' : 'You\'re all caught up. More cards will come back soon.'),
+      h('div', { class: 'actions' }, link('#/cards/study/all', waiting ? `Study ${plural(waiting, 'card')}` : 'Study all cards', 'button big')),
+      h('table', { class: 'decks' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Deck'), ['New', 'Learn', 'Due'].map((x) => h('th', { scope: 'col' }, x)))),
+        h('tbody', {}, course.modules.map((m) => [
+          row(`#/cards/study/module/${m.code}`, m.name, m.topics.flatMap((t) => t.cards), { colour: m.colour, toggle: folder(m.code, `Topics in ${m.name}`) }),
+          open.has(m.code) && m.topics.filter((t) => t.cards.length).map((t) => [
+            row(`#/cards/study/topic/${t.id}`, t.name, t.cards, { cls: 'sub', most: set, toggle: folder(t.id, `Lectures in ${t.name}`) }),
+            open.has(t.id) && t.lectures.filter((l) => l.cards.length).map((l) => row(`#/cards/study/lecture/${l.id}`, l.name, l.cards, { cls: 'sub deep', most: set }))])]).flat(2),
+        mine.length > 0 && row('#/cards/study/mine', 'My cards', mine, { most: set }))),
+      tip('cards', 'New cards are blue, ones you\'re still learning are red, and green ones are due for another look. Tap a deck to study just that one, or the arrow to see what\'s inside.'),
+      h('div', { class: 'choices two' },
+        link('#/cards/mine', [h('strong', {}, 'Make your own'), h('span', {}, mine.length ? `${plural(mine.length, 'card')} so far` : 'Add cards in your own words')], 'choice'),
+        link('#/cards/export', [h('strong', {}, 'Take them to Anki'), h('span', {}, 'Download a ready-made deck')], 'choice'))];
+  });
+}
+
+/* Studying */
+
+// Shows cards inside el until nothing is left to do now. limit() gives how many new cards are allowed.
+export function studyRun(el, { title, cards, back, limit, onDone }) {
+  let open = false, turn = 0, done = 0, undo = null, card = null, left = 0;
+  const deckNow = () => A.sortDeck(cards, getState().c, Date.now(), limit());
+
+  function rate(rating) {
+    const now = Date.now(), old = getState().c[card.id];
+    const isNew = !old?.s || old.s === 'new';
+    undo = { id: card.id, old: old || A.newCard(), isNew };
+    save({ c: { [card.id]: A.answer(old, rating, now) }, ...bump({ c: 1, n: isNew ? 1 : 0 }) });
+    turn++; done++;
+    move();
+  }
+  function takeBack() {
+    if (!undo) return;
+    save({ c: { [undo.id]: { ...undo.old, at: Date.now() } }, ...bump({ c: -1, n: undo.isNew ? -1 : 0 }) });
+    const again = cards.find((x) => x.id === undo.id);
+    undo = null; turn--; done--;
+    move(again);
+  }
+  function move(to) {
+    open = false;
+    const deck = deckNow();
+    card = to || A.nextCard(deck, getState().c, Date.now(), turn);
+    if (!card) return onDone({ done, deck });
+    draw(deck);
+    el.querySelector('.card-front')?.focus();
+  }
+  function show() { open = true; draw(deckNow()); el.querySelector('.rate.good')?.focus(); }
+
+  function draw(deck) {
+    const now = Date.now(), state = getState().c[card.id];
+    const n = A.counts(deck);
+    left = n.fresh + n.learning + n.review;
+    const kind = !state?.s || state.s === 'new' ? 'new' : state.s === 'review' ? 'due' : 'learn';
+    const total = (cls, value, label) => h('span', { class: `${cls}${cls === kind ? ' on' : ''}` }, value, h('span', { class: 'unseen' }, ` ${label}`));
+    const button = (rating, cls, label) => h('button', { class: `rate ${cls}`, onclick: () => rate(rating) }, h('span', {}, A.waitText(state, rating, now)), h('strong', {}, label));
+    put(el, runHead(back, title, done, done + left),
+      h('div', { class: `card${open ? ' open' : ''}` }, h('h1', { class: 'card-front', tabindex: '-1' }, card.f), h('div', { 'aria-live': 'polite' }, open && h('p', { class: 'card-back' }, card.b))),
+      h('p', { class: 'totals' }, total('new', n.fresh, 'new'), total('learn', n.learning, 'learning'), total('due', n.review, 'due')),
+      open ? h('div', { class: 'rates' }, button(A.AGAIN, 'again', 'Again'), button(A.HARD, 'hard', 'Hard'), button(A.GOOD, 'good', 'Good'), button(A.EASY, 'easy', 'Easy'))
+        : h('button', { class: 'button big wide', onclick: show }, 'Show answer'),
+      undo && h('button', { class: 'text-button undo', onclick: takeBack }, 'Undo last card'),
+      open && tip('rating', 'Again: you forgot. Hard: only just. Good: you remembered. Easy: instant. The time above each button is when you\'ll see it next.'));
+  }
+  move();
+  return keys((e) => {
+    if (!card) return;
+    const press = e.key === ' ' || e.key === 'Enter';
+    if (e.key.toLowerCase() === 'z') takeBack();
+    else if (!open && press && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'A') { e.preventDefault(); show(); }
+    else if (open && /^[1-4]$/.test(e.key)) rate(Number(e.key));
+  });
+}
+
+function study(course, kind, id) {
+  const deck = deckFor(course, kind, id);
+  if (!deck) return missing();
+  if (!deck.cards().length) return empty(deck.title, 'There are no cards in here yet.', deck.back, 'Go back');
+  const el = h('div', { class: 'narrow' });
+  let off = () => {};
+  function start() {
+    off();
+    off = () => {};
+    let finished = false;
+    const before = today().n || 0;
+    const limit = deck.daily ? newLeft : () => Math.max(0, perDay() - Math.max(0, (today().n || 0) - before));
+    const stop = studyRun(el, { title: deck.title, cards: deck.cards(), back: deck.back, limit, onDone: (r) => { finished = true; end(r); } });
+    if (finished) stop(); else off = stop;
+  }
+  const more = (left) => Math.min(20, perDay(), left.held);
+  function end({ done, deck: left }) {
+    off();
+    const { c } = getState();
+    const now = Date.now(), waits = left.learning.map((x) => c[x.id].due);
+    const days = left.later.map((x) => c[x.id].due - A.dayNumber(now));
+    const next = waits.length ? `The next one is ready in ${plural(Math.max(1, Math.ceil((Math.min(...waits) - now) / 60000)), 'minute')}.`
+      : days.length ? `The next one comes back ${Math.min(...days) === 1 ? 'tomorrow' : `in ${Math.min(...days)} days`}.` : '';
+    put(el, h('div', { class: 'finish' }, mascot('proud'),
+      pageHead('Deck finished for now', `${done ? `You went through ${plural(done, 'card')}. ` : ''}${next}`),
+      left.held > 0 && h('p', { class: 'hint' }, `${deck.daily ? `${perDay()} new cards a day keeps the pile small. ` : ''}${tally(left.held)} more ${left.held === 1 ? 'is' : 'are'} waiting.`),
+      h('div', { class: 'actions' }, deck.quiz && !left.held ? [link(deck.quiz, 'Take the quiz', 'button'), link(deck.back, 'Done', 'button quiet')] : link(deck.back, 'Done', 'button'),
+        left.held > 0 && h('button', { class: 'button quiet', onclick: () => { if (deck.daily) save(bump({ more: more(left) })); start(); } }, `Learn ${more(left)} more`))));
+    scrollTo(0, 0);
+    el.querySelector('h1').focus();
+    if (done) celebrate();
+  }
+  start();
+  return { el, title: deck.title, leave: () => off() };
+}
+
+/* Cards the student makes */
+
+function myCards(course) {
+  const el = h('div', { class: 'narrow' });
+  const list = h('ul', { class: 'review' });
+  const said = h('p', { class: 'form-message', role: 'status' });
+  const front = h('textarea', { id: 'front', rows: 2, maxlength: 1000, required: true });
+  const back = h('textarea', { id: 'back', rows: 3, maxlength: 3000, required: true });
+  const submit = h('button', { class: 'button', type: 'submit' }, 'Add card');
+  let editing = null;
+  const form = h('form', { class: 'sheet form', onsubmit: (e) => {
+    e.preventDefault();
+    const f = front.value.trim(), b = back.value.trim();
+    if (!f || !b) { said.textContent = 'Fill in both sides first.'; return; }
+    const now = Date.now();
+    save({ mine: { [editing || `my-${now.toString(36)}`]: { f, b, place: placeOf(course), at: now } } });
+    said.textContent = editing ? 'Card changed' : 'Card added';
+    editing = null; submit.textContent = 'Add card';
+    form.reset(); front.focus();
+  } }, h('label', { for: 'front' }, 'Front'), front, h('label', { for: 'back' }, 'Back'), back, h('div', { class: 'actions' }, submit, said));
+  function draw() {
+    const mine = ownCards(course).reverse();
+    put(list, mine.map((c) => h('li', {}, h('p', { class: 'review-a' }, c.f), h('p', {}, c.b),
+      h('div', { class: 'small-actions' },
+        h('button', { class: 'text-button', 'aria-label': `Edit ${c.f}`, onclick: () => { editing = c.id; front.value = c.f; back.value = c.b; submit.textContent = 'Save card'; front.focus(); } }, 'Edit'),
+        h('button', { class: 'text-button', 'aria-label': `Delete ${c.f}`, onclick: () => { if (editing === c.id) { editing = null; submit.textContent = 'Add card'; form.reset(); } save({ mine: { [c.id]: { del: true, at: Date.now() } } }); said.textContent = 'Card deleted'; } }, 'Delete')))));
+  }
+  draw();
+  el.append(link('#/cards', 'All decks', 'back'), pageHead('Make your own', 'Keep each card to one small fact. Your own words stick best.'), form, list);
+  return { el, title: 'Make your own', onData: draw };
+}
+
+/* Sending cards to Anki */
+
+function exportPage(course) {
+  const said = h('p', { class: 'form-message', role: 'status' });
+  const top = `Thirty-two::Year ${course.year} Semester ${course.semester}`;
+  const tidy = (name) => name.replaceAll('::', ' ');
+  const packed = () => [
+    ...allLectures(course.modules).flatMap(({ lecture, topic, module }) => lecture.cards.map((c) => ({ ...c, deck: [top, ...[module, topic, lecture].map((x) => tidy(x.name))].join('::'), tag: `year${course.year}-semester${course.semester}` }))),
+    ...ownCards(course).map((c) => ({ ...c, deck: `${top}::My cards`, tag: 'my-cards' }))];
+  const total = packed().length;
+  const button = h('button', { class: 'button big', onclick: async () => {
+    button.disabled = true;
+    said.textContent = 'Making your deck';
+    try {
+      const { makeDeckFile } = await import('../apkg.js');
+      download(await makeDeckFile(packed()), `Thirty-two Year ${course.year} Semester ${course.semester}.apkg`, 'application/octet-stream');
+      said.textContent = 'Downloaded. Now open the file.';
+    } catch (e) { console.warn(e); said.textContent = 'The deck couldn\'t be made. Check your connection and try again.'; }
+    button.disabled = false;
+  } }, `Download ${plural(total, 'card')} for Anki`);
+  return { title: 'Take them to Anki', el: h('div', { class: 'narrow' }, link('#/cards', 'All decks', 'back'),
+    pageHead('Take them to Anki', 'Get every card here as a normal Anki deck, sorted by topic and lecture.'),
+    h('div', { class: 'actions' }, button, said),
+    h('ol', { class: 'steps sheet' },
+      h('li', {}, h('strong', {}, 'Get Anki. '), 'It\'s free on computers from ', h('a', { href: 'https://apps.ankiweb.net', target: '_blank', rel: 'noopener' }, 'apps.ankiweb.net'), '.'),
+      h('li', {}, h('strong', {}, 'Open the file you downloaded. '), 'Double-click it, or choose File, then Import, in Anki.'),
+      h('li', {}, h('strong', {}, 'Press Import. '), 'The cards appear under "Thirty-two".')),
+    h('p', { class: 'hint' }, 'On a phone or tablet, open the file with the Anki app instead. Download again when there are new cards: Anki adds them and keeps your progress there.')) };
+}

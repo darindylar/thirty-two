@@ -1,0 +1,46 @@
+{
+  "start": { "year": 1, "semester": 1 },
+  "years": [
+    {
+      "year": 1,
+      "open": true,
+      "semesters": [
+        {
+          "semester": 1,
+          "open": true,
+          "upper": ["1252"],
+          "lower": ["1251", "1253", "1254"],
+          "mock": { "questions": 80, "minutes": 120 },
+          "moduleMock": { "questions": 50, "minutes": 60 },
+          "exams": [
+            {
+              "name": "Practice exam, January 2027",
+              "lines": [
+                "80 single best answer questions in 2 hours, on a computer in an exam room.",
+                "All four modules. The more credits a module has, the more questions it gets.",
+                "Semester 1 only, in the same style as the end-of-year exam.",
+                "It doesn't count towards your marks. You get a score for each module.",
+                "You can take a simple calculator. Any notes you make stay in the room.",
+                "If you miss it, you can't take it another day."
+              ]
+            },
+            {
+              "name": "End-of-year exams, May 2027",
+              "lines": [
+                "Personal and Professional Development: 50 questions in 1 hour.",
+                "Enquire: 50 questions in 1 hour, closed book.",
+                "Clinical Skills and Practice: 1 hour, pass or fail.",
+                "The dates will be on your timetable."
+              ]
+            }
+          ]
+        },
+        { "semester": 2, "open": false, "upper": [], "lower": [] }
+      ]
+    },
+    { "year": 2, "open": false, "semesters": [] },
+    { "year": 3, "open": false, "semesters": [] },
+    { "year": 4, "open": false, "semesters": [] },
+    { "year": 5, "open": false, "semesters": [] }
+  ]
+}

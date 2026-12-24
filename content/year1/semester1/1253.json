@@ -1,0 +1,5629 @@
+{
+ "code": "1253",
+ "name": "Personal and Professional Development",
+ "credits": 20,
+ "colour": "yellow",
+ "topics": [
+  {
+   "id": "professional",
+   "name": "Being a professional",
+   "lectures": [
+    {
+     "id": "ppd-gdc",
+     "name": "PPD, the GDC and the Safe Practitioner",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "The **GDC** is the UK regulator for dental professionals. It protects patients and the public.",
+        "The **Safe Practitioner** framework has four domains: clinical knowledge and skills, interpersonal skills, professionalism, self-management.",
+        "Know the **9 Standards for the Dental Team**."
+       ]
+      },
+      {
+       "title": "What PPD is",
+       "points": [
+        "Personal and Professional Development means growth in:",
+        "Knowledge and skills",
+        "Attitudes and behaviours",
+        "Reflection and self-awareness",
+        "Wellbeing and resilience",
+        "It runs through **every year** of the course, in teaching, clinic and portfolio work."
+       ]
+      },
+      {
+       "title": "Why we need it",
+       "points": [
+        "To build **patient trust** and public confidence",
+        "To meet GDC standards",
+        "To build resilience and self-management",
+        "To develop a **professional identity** from Year 1"
+       ],
+       "remember": "Becoming a dental professional starts now. Professionalism is seen in lectures, on clinics, online and on social media."
+      },
+      {
+       "title": "What the GDC does",
+       "points": [
+        "Protects patients and the public by **regulating** dental professionals",
+        "Keeps the **register** of dentists and dental care professionals (DCPs)",
+        "Sets **standards** for conduct, performance, ethics and patient care",
+        "**Quality assures** dental education and training",
+        "Investigates **fitness to practise** concerns and acts where patient safety may be at risk",
+        "Requires **continuing professional development** (CPD)",
+        "It is a UK-wide statutory regulator of around 110,000 members of the dental team."
+       ]
+      },
+      {
+       "title": "The Safe Practitioner framework",
+       "points": [
+        "It sets the **behaviours** and **learning outcomes** expected at the point of registration, for all UK dental courses.",
+        "It dates from 2023 and came in from **September 2025**, with new content, more focus on professional behaviours, and continuous assessment of those behaviours."
+       ],
+       "table": {
+        "head": [
+         "Domain",
+         "Covers"
+        ],
+        "rows": [
+         [
+          "Clinical knowledge and skills",
+          "Clinical knowledge and its application, technical skills"
+         ],
+         [
+          "Interpersonal skills",
+          "Effective communication, teamwork and the wellbeing of others"
+         ],
+         [
+          "Professionalism",
+          "Ethics and integrity, leadership, social accountability"
+         ],
+         [
+          "Self-management",
+          "Insight, reflection and self-directed learning, adaptability, wellbeing and personal growth, organisation and time management"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "What a safe practitioner is",
+       "points": [
+        "A **rounded professional** who is a competent clinician or technician and also has the professional skills to start working in a dental team.",
+        "They can assess their own **capabilities and limitations**, act within these boundaries, and know when to ask for support and advice."
+       ]
+      },
+      {
+       "title": "How PPD links to the GDC",
+       "table": {
+        "head": [
+         "PPD theme",
+         "GDC domain"
+        ],
+        "rows": [
+         [
+          "Professional behaviours",
+          "Professionalism and integrity"
+         ],
+         [
+          "Ethics and values",
+          "Patient-centred care"
+         ],
+         [
+          "Reflection and learning",
+          "Development as a reflective practitioner"
+         ],
+         [
+          "Wellbeing and resilience",
+          "Safety, sustainability"
+         ],
+         [
+          "Communication",
+          "Communication and teamwork"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "GDC Standards for the Dental Team",
+       "steps": [
+        "Put patients' interests first",
+        "Communicate effectively with patients",
+        "Obtain valid consent",
+        "Maintain and protect patients' information",
+        "Have a clear and effective complaints procedure",
+        "Work with colleagues in a way that is in patients' best interests",
+        "Maintain, develop and work within your professional knowledge and skills",
+        "Raise concerns if patients are at risk",
+        "Make sure your personal behaviour maintains patients' confidence in you and the dental profession"
+       ]
+      },
+      {
+       "title": "Cultural humility",
+       "points": [
+        "Short videos of patients with **protected characteristics** share their experiences of dental care.",
+        "Online pre-learning, then a 3-hour workshop, then a reflective task for your portfolio on CAFS.",
+        "Every part is **required** to progress. The aim is culturally sensitive care."
+       ]
+      },
+      {
+       "title": "Cowton's criteria for a profession",
+       "points": [
+        "Extensive specialist skill and knowledge base",
+        "Use of discretion and judgement",
+        "Long period of training, formal certification and a licence to practise",
+        "Independence and self-regulation",
+        "Often higher levels of personal and financial reward",
+        "An **ethical code** demanding more than conventional morality"
+       ]
+      },
+      {
+       "title": "Good email habits",
+       "points": [
+        "Use a clear subject line, professional language (no text speak or emojis), and keep it short and polite.",
+        "Check your university email at least **daily**. Allow staff about **2 working days** to reply.",
+        "Before you send, ask: is it clear, courteous and to the point?"
+       ]
+      },
+      {
+       "title": "Lecture etiquette",
+       "points": [
+        "Arrive on time. If you're late, enter quietly and take the nearest seat.",
+        "Keep side conversations to a minimum and avoid phone use.",
+        "If you must leave early, sit near an exit and leave quietly."
+       ],
+       "remember": "Be prepared, be professional, be present."
+      }
+     ]
+    },
+    {
+     "id": "ppd-prof",
+     "name": "Shaping the student dental professional",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "**Integrity**: being honest and having strong moral principles. Do the right thing even when **no one is watching**.",
+        "**Fit to practise** means having the skills, knowledge, character and health to practise safely and effectively.",
+        "What you do on **social media** can affect your fitness to practise."
+       ]
+      },
+      {
+       "title": "Student professionalism",
+       "points": [
+        "Patients trust you with confidential information and let you take part in their care, so you have a high degree of responsibility.",
+        "Student professionalism is how you respond to the **standards required** of you and the issues you meet in training.",
+        "It includes your attitude to patients and colleagues, knowing when to **seek advice and support**, and how you respond when it is offered."
+       ]
+      },
+      {
+       "title": "What the public expects",
+       "points": [
+        "The dental team will **act promptly to protect their safety** if there are concerns about a professional's health, performance or behaviour, or the place where treatment is given.",
+        "All members of the dental team will be **honest and act with integrity**."
+       ]
+      },
+      {
+       "title": "The Hippocratic Oath",
+       "points": [
+        "The original oath, about 2,000 years old, asked physicians to swear by healing gods to uphold ethical standards. It has been called a **moral compass**."
+       ],
+       "table": {
+        "head": [
+         "Principle",
+         "Meaning"
+        ],
+        "rows": [
+         [
+          "Autonomy",
+          "Patients make decisions for themselves, without coercion"
+         ],
+         [
+          "Confidentiality",
+          "Respect the privacy of patient information"
+         ],
+         [
+          "Beneficence",
+          "Act in the patient's best interests and give beneficial treatment"
+         ],
+         [
+          "Non-maleficence (prima non nocere)",
+          "Avoid causing harm to patients"
+         ],
+         [
+          "Professionalism",
+          "Uphold professional standards"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Fit to practise",
+       "points": [
+        "You have the clinical skills, underpinning **knowledge, character and health** to practise safely and effectively.",
+        "It involves professional conduct, professional competence and clinical competence.",
+        "It makes sure patients aren't at risk and upholds public confidence.",
+        "**Duty of candour**: a student must be open and honest with patients when something goes wrong with their care that causes, or could cause, harm or distress."
+       ]
+      },
+      {
+       "title": "What goes wrong",
+       "points": [
+        "From GDC fitness to practise figures, 2022 to 2024. The most common issue each year was **failure to provide good quality care**."
+       ],
+       "table": {
+        "head": [
+         "Issue",
+         "2022",
+         "2023",
+         "2024"
+        ],
+        "rows": [
+         [
+          "Not providing good quality care",
+          "141",
+          "123",
+          "116"
+         ],
+         [
+          "Personal behaviour",
+          "88",
+          "95",
+          "73"
+         ],
+         [
+          "Not protecting patients from risks",
+          "58",
+          "46",
+          "48"
+         ],
+         [
+          "Patient records",
+          "39",
+          "37",
+          "27"
+         ],
+         [
+          "Laws and regulations",
+          "34",
+          "31",
+          "18"
+         ],
+         [
+          "Not communicating effectively",
+          "26",
+          "28",
+          "22"
+         ],
+         [
+          "Not acting honestly and fairly",
+          "16",
+          "18",
+          "20"
+         ],
+         [
+          "Consent",
+          "19",
+          "19",
+          "14"
+         ],
+         [
+          "Charge",
+          "22",
+          "17",
+          "9"
+         ],
+         [
+          "Conviction",
+          "16",
+          "17",
+          "10"
+         ],
+         [
+          "Confidentiality",
+          "6",
+          "7",
+          "5"
+         ],
+         [
+          "Raising concerns",
+          "1",
+          "1",
+          "1"
+         ],
+         [
+          "Other",
+          "15",
+          "20",
+          "22"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Examples of professional behaviour",
+       "points": [
+        "**Engage** in your learning: attend, be on time and prepare.",
+        "**Respect** colleagues, patients, staff and partner organisations, and act in patients' best interests.",
+        "**Conduct** yourself in an honest, decent and courteous way.",
+        "**Abide** by the dress policy and health and safety rules.",
+        "**Report** any health issue that may affect your education or your ability to treat patients.",
+        "**Maintain** confidentiality. Never take photos or videos in clinical areas on your phone.",
+        "If you'll be absent, tell the right person or department and make up the learning you missed."
+       ]
+      },
+      {
+       "title": "Documents to know",
+       "points": [
+        "GDC Standards for the Dental Team",
+        "Student professionalism and fitness to practise",
+        "Code of Professional Conduct",
+        "Dignity and Mutual Respect",
+        "Social Media policy",
+        "GDC Scope of Practice"
+       ]
+      },
+      {
+       "title": "Using social media",
+       "points": [
+        "Never discuss patients or compromise confidentiality in **any** way.",
+        "Keep boundaries: don't accept friend requests from patients without a very good reason.",
+        "Don't bring the profession into disrepute, even on **anonymous** accounts. You could be identified.",
+        "Review your **privacy settings** regularly."
+       ],
+       "remember": "Don't let curiosity kill your career."
+      },
+      {
+       "title": "Reflection and insight",
+       "points": [
+        "Gibbs' reflective cycle helps you look at your viewpoint, preconceptions, bias and behaviour.",
+        "**Insight** matters for safe, effective patient care and for personal development."
+       ]
+      },
+      {
+       "title": "Situations to think through",
+       "table": {
+        "head": [
+         "Situation",
+         "What it touches on"
+        ],
+        "rows": [
+         [
+          "A classmate arrives unprepared, scans the attendance code, then leaves",
+          "Honesty, responsibility for your own learning"
+         ],
+         [
+          "Friends suggest buying an essay from someone else",
+          "Academic misconduct, integrity"
+         ],
+         [
+          "You get points for driving through a red light",
+          "Personal behaviour, openness with the School"
+         ],
+         [
+          "A friend is withdrawn, missing lectures and avoiding their tutor",
+          "Looking after colleagues, seeking support"
+         ],
+         [
+          "A photo of you in uniform, or drunk with traffic cones, goes viral",
+          "Social media, public confidence"
+         ],
+         [
+          "A student reads their neighbour's patient records out of curiosity",
+          "Confidentiality"
+         ],
+         [
+          "A tutor forgets to wash their hands and change gloves",
+          "Duty to raise a concern"
+         ],
+         [
+          "A dentist takes out the wrong tooth and says nothing",
+          "Duty of candour"
+         ],
+         [
+          "A dentist pushes a high-cost treatment as the \"only way\" and hides cheaper options",
+          "Honesty and behaviour"
+         ],
+         [
+          "A student posts a photo of a patient's mouth, or jokes about a patient in a group chat",
+          "Confidentiality, respect, social media"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "ppd-gdc-1",
+     "l": "ppd-gdc",
+     "f": "What does GDC stand for?",
+     "b": "General Dental Council"
+    },
+    {
+     "id": "ppd-gdc-2",
+     "l": "ppd-gdc",
+     "f": "What is the GDC's main purpose?",
+     "b": "To protect patients and the public by regulating dental professionals"
+    },
+    {
+     "id": "ppd-gdc-3",
+     "l": "ppd-gdc",
+     "f": "Whose names are on the GDC register?",
+     "b": "Dentists and dental care professionals (DCPs)"
+    },
+    {
+     "id": "ppd-gdc-4",
+     "l": "ppd-gdc",
+     "f": "What does DCP stand for?",
+     "b": "Dental care professional"
+    },
+    {
+     "id": "ppd-gdc-5",
+     "l": "ppd-gdc",
+     "f": "Why does the GDC require CPD?",
+     "b": "So registrants keep their knowledge and skills up to date"
+    },
+    {
+     "id": "ppd-gdc-6",
+     "l": "ppd-gdc",
+     "f": "What does the GDC do when patient safety may be at risk?",
+     "b": "Investigates fitness to practise concerns and takes action"
+    },
+    {
+     "id": "ppd-gdc-7",
+     "l": "ppd-gdc",
+     "f": "What are the four domains of the Safe Practitioner framework?",
+     "b": "Clinical knowledge and skills, interpersonal skills, professionalism, self-management"
+    },
+    {
+     "id": "ppd-gdc-8",
+     "l": "ppd-gdc",
+     "f": "Which Safe Practitioner domain includes ethics and integrity?",
+     "b": "Professionalism"
+    },
+    {
+     "id": "ppd-gdc-9",
+     "l": "ppd-gdc",
+     "f": "Which Safe Practitioner domain includes insight?",
+     "b": "Self-management"
+    },
+    {
+     "id": "ppd-gdc-10",
+     "l": "ppd-gdc",
+     "f": "Which Safe Practitioner domain includes effective communication?",
+     "b": "Interpersonal skills"
+    },
+    {
+     "id": "ppd-gdc-11",
+     "l": "ppd-gdc",
+     "f": "Which Safe Practitioner domain includes social accountability?",
+     "b": "Professionalism"
+    },
+    {
+     "id": "ppd-gdc-12",
+     "l": "ppd-gdc",
+     "f": "Which Safe Practitioner domain includes time management?",
+     "b": "Self-management"
+    },
+    {
+     "id": "ppd-gdc-13",
+     "l": "ppd-gdc",
+     "f": "When did the Safe Practitioner framework come in?",
+     "b": "September 2025"
+    },
+    {
+     "id": "ppd-gdc-14",
+     "l": "ppd-gdc",
+     "f": "At what point must someone meet the Safe Practitioner framework?",
+     "b": "At the point of registration"
+    },
+    {
+     "id": "ppd-gdc-15",
+     "l": "ppd-gdc",
+     "f": "What does the Safe Practitioner framework assess continuously?",
+     "b": "Personal and professional behaviours, social accountability, insight and reflective practice"
+    },
+    {
+     "id": "ppd-gdc-16",
+     "l": "ppd-gdc",
+     "f": "What does a safe practitioner do about their own limits?",
+     "b": "Works within them and asks for support when needed"
+    },
+    {
+     "id": "ppd-gdc-17",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 1",
+     "b": "Put patients' interests first"
+    },
+    {
+     "id": "ppd-gdc-18",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 2",
+     "b": "Communicate effectively with patients"
+    },
+    {
+     "id": "ppd-gdc-19",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 3",
+     "b": "Obtain valid consent"
+    },
+    {
+     "id": "ppd-gdc-20",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 4",
+     "b": "Maintain and protect patients' information"
+    },
+    {
+     "id": "ppd-gdc-21",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 5",
+     "b": "Have a clear and effective complaints procedure"
+    },
+    {
+     "id": "ppd-gdc-22",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 6",
+     "b": "Work with colleagues in a way that is in patients' best interests"
+    },
+    {
+     "id": "ppd-gdc-23",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 7",
+     "b": "Maintain, develop and work within your professional knowledge and skills"
+    },
+    {
+     "id": "ppd-gdc-24",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 8",
+     "b": "Raise concerns if patients are at risk"
+    },
+    {
+     "id": "ppd-gdc-25",
+     "l": "ppd-gdc",
+     "f": "GDC Standard 9",
+     "b": "Make sure your personal behaviour maintains patients' confidence in you and the profession"
+    },
+    {
+     "id": "ppd-gdc-26",
+     "l": "ppd-gdc",
+     "f": "How many GDC Standards for the Dental Team are there?",
+     "b": "9"
+    },
+    {
+     "id": "ppd-gdc-27",
+     "l": "ppd-gdc",
+     "f": "Who set out criteria for what makes a profession?",
+     "b": "Cowton"
+    },
+    {
+     "id": "ppd-gdc-28",
+     "l": "ppd-gdc",
+     "f": "In Cowton's criteria, what does a profession's ethical code demand?",
+     "b": "More than conventional morality"
+    },
+    {
+     "id": "ppd-gdc-29",
+     "l": "ppd-gdc",
+     "f": "In Cowton's criteria, who regulates a profession?",
+     "b": "The profession itself (independence and self-regulation)"
+    },
+    {
+     "id": "ppd-gdc-30",
+     "l": "ppd-gdc",
+     "f": "What are the four areas of growth in PPD?",
+     "b": "Knowledge and skills, attitudes and behaviours, reflection and self-awareness, wellbeing and resilience"
+    },
+    {
+     "id": "ppd-gdc-31",
+     "l": "ppd-gdc",
+     "f": "How long should you usually allow staff to answer an email?",
+     "b": "2 working days"
+    },
+    {
+     "id": "ppd-gdc-32",
+     "l": "ppd-gdc",
+     "f": "How often should you check your university email?",
+     "b": "At least daily"
+    },
+    {
+     "id": "ppd-prof-1",
+     "l": "ppd-prof",
+     "f": "What is integrity?",
+     "b": "Being honest and having strong moral principles, even when no one is watching"
+    },
+    {
+     "id": "ppd-prof-2",
+     "l": "ppd-prof",
+     "f": "What does \"fit to practise\" mean?",
+     "b": "Having the skills, knowledge, character and health to practise safely and effectively"
+    },
+    {
+     "id": "ppd-prof-3",
+     "l": "ppd-prof",
+     "f": "What does autonomy mean?",
+     "b": "Patients making decisions for themselves without coercion"
+    },
+    {
+     "id": "ppd-prof-4",
+     "l": "ppd-prof",
+     "f": "What does beneficence mean?",
+     "b": "Acting in the patient's best interests"
+    },
+    {
+     "id": "ppd-prof-5",
+     "l": "ppd-prof",
+     "f": "What does non-maleficence mean?",
+     "b": "The obligation to avoid causing harm to patients"
+    },
+    {
+     "id": "ppd-prof-6",
+     "l": "ppd-prof",
+     "f": "What does \"prima non nocere\" mean?",
+     "b": "To do no harm"
+    },
+    {
+     "id": "ppd-prof-7",
+     "l": "ppd-prof",
+     "f": "What does confidentiality mean?",
+     "b": "Respecting the privacy of patient information"
+    },
+    {
+     "id": "ppd-prof-8",
+     "l": "ppd-prof",
+     "f": "How old is the Hippocratic Oath?",
+     "b": "About 2,000 years"
+    },
+    {
+     "id": "ppd-prof-9",
+     "l": "ppd-prof",
+     "f": "What phrase has been used to describe the Hippocratic Oath?",
+     "b": "A moral compass"
+    },
+    {
+     "id": "ppd-prof-10",
+     "l": "ppd-prof",
+     "f": "What was the most common issue in GDC fitness to practise hearings in 2022–2024?",
+     "b": "Failure to provide good quality care"
+    },
+    {
+     "id": "ppd-prof-11",
+     "l": "ppd-prof",
+     "f": "What was the second most common issue in GDC fitness to practise hearings in 2022–2024?",
+     "b": "Personal behaviour"
+    },
+    {
+     "id": "ppd-prof-12",
+     "l": "ppd-prof",
+     "f": "Should you accept a patient's friend request on social media?",
+     "b": "No, not without a very good reason"
+    },
+    {
+     "id": "ppd-prof-13",
+     "l": "ppd-prof",
+     "f": "Why can an anonymous social media post still harm your career?",
+     "b": "You could still be identified"
+    },
+    {
+     "id": "ppd-prof-14",
+     "l": "ppd-prof",
+     "f": "What should you check regularly on your social media?",
+     "b": "Your privacy settings"
+    },
+    {
+     "id": "ppd-prof-15",
+     "l": "ppd-prof",
+     "f": "Can you take a photo in the clinic on your phone?",
+     "b": "No"
+    },
+    {
+     "id": "ppd-prof-16",
+     "l": "ppd-prof",
+     "f": "Who is responsible for a student's learning?",
+     "b": "The student"
+    },
+    {
+     "id": "ppd-prof-17",
+     "l": "ppd-prof",
+     "f": "What should you do if you will be absent?",
+     "b": "Tell the right person or department, and make up the missed learning"
+    },
+    {
+     "id": "ppd-prof-18",
+     "l": "ppd-prof",
+     "f": "What does Standard 9 cover for a student?",
+     "b": "Behaviour in person and online, in both personal and professional life"
+    },
+    {
+     "id": "ppd-prof-19",
+     "l": "ppd-prof",
+     "f": "What must a student do about a health issue that could affect patient care?",
+     "b": "Report it"
+    },
+    {
+     "id": "ppd-prof-20",
+     "l": "ppd-prof",
+     "f": "Which reflective model can help you look at your bias and behaviour?",
+     "b": "Gibbs' reflective cycle"
+    },
+    {
+     "id": "ppd-prof-21",
+     "l": "ppd-prof",
+     "f": "What do patients expect if there are concerns about a dental professional?",
+     "b": "That the dental team will act promptly to protect their safety"
+    },
+    {
+     "id": "ppd-prof-22",
+     "l": "ppd-prof",
+     "f": "What was the most common GDC fitness to practise issue in 2022, 2023 and 2024?",
+     "b": "Failure to provide good quality care"
+    },
+    {
+     "id": "ppd-prof-23",
+     "l": "ppd-prof",
+     "f": "What was the second most common GDC fitness to practise issue in 2022 to 2024?",
+     "b": "Personal behaviour"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ppd-gdc-q1",
+     "l": "ppd-gdc",
+     "q": "A dentist reports that a colleague is putting patients at risk. Which GDC standard are they following most directly?",
+     "a": "Raise concerns if patients are at risk",
+     "x": [
+      "Obtain valid consent",
+      "Have a clear and effective complaints procedure",
+      "Communicate effectively with patients",
+      "Maintain and protect patients' information"
+     ],
+     "why": "This is Standard 8."
+    },
+    {
+     "id": "ppd-gdc-q2",
+     "l": "ppd-gdc",
+     "q": "A dental student behaves badly at a public event. Which GDC standard is most relevant?",
+     "a": "Standard 9: personal behaviour maintains patients' confidence",
+     "x": [
+      "Standard 3: obtain valid consent",
+      "Standard 5: complaints procedure",
+      "Standard 2: communicate effectively",
+      "Standard 4: protect patients' information"
+     ],
+     "why": "Standard 9 covers personal behaviour as well as behaviour at work."
+    },
+    {
+     "id": "ppd-gdc-q3",
+     "l": "ppd-gdc",
+     "q": "Which of these is a job of the GDC?",
+     "a": "Setting standards for conduct and performance",
+     "x": [
+      "Paying dentists for NHS work",
+      "Representing dentists in pay talks",
+      "Running dental practices",
+      "Treating patients in emergencies"
+     ],
+     "why": "The GDC also keeps the register, quality assures training and investigates fitness to practise."
+    },
+    {
+     "id": "ppd-gdc-q4",
+     "l": "ppd-gdc",
+     "q": "You are planning a group presentation. One member hasn't replied to messages or done their tasks. What is the best first action?",
+     "a": "Contact them directly to see if something is making it hard to take part",
+     "x": [
+      "Complete their work yourself",
+      "Remove them from the group straight away",
+      "Report them to the module leader without contacting them",
+      "Ask for a new group"
+     ],
+     "why": "This is your lecturer's own example. Understand and address the issue before escalating it."
+    },
+    {
+     "id": "ppd-gdc-q5",
+     "l": "ppd-gdc",
+     "q": "Reflection, adaptability and wellbeing belong to which Safe Practitioner domain?",
+     "a": "Self-management",
+     "x": [
+      "Interpersonal skills",
+      "Professionalism",
+      "Clinical knowledge",
+      "Technical skills"
+     ],
+     "why": "Self-management also includes insight, organisation and time management."
+    },
+    {
+     "id": "ppd-gdc-q6",
+     "l": "ppd-gdc",
+     "q": "A new graduate is asked to do a procedure they haven't been trained to do. What would a safe practitioner do?",
+     "a": "Recognise the limit and ask for support or advice",
+     "x": [
+      "Try it and record the result",
+      "Ask a patient which method they prefer",
+      "Do it only if no one is watching",
+      "Refuse and say nothing to the team"
+     ],
+     "why": "Safe practitioners assess their own capabilities, act within them and know when to ask for help."
+    },
+    {
+     "id": "ppd-gdc-q7",
+     "l": "ppd-gdc",
+     "q": "Which of these is one of Cowton's criteria for a profession?",
+     "a": "A licence to practise after a long period of training",
+     "x": [
+      "A fixed working week",
+      "Being employed by the government",
+      "Working without discretion or judgement",
+      "Lower levels of reward than other jobs"
+     ],
+     "why": "The others are specialist knowledge, judgement, self-regulation, reward and a demanding ethical code."
+    },
+    {
+     "id": "ppd-prof-q1",
+     "l": "ppd-prof",
+     "q": "A student sees that the supervising tutor hasn't washed their hands or changed their gloves. Which duty applies most directly?",
+     "a": "The duty to raise a concern",
+     "x": [
+      "The duty to obtain consent",
+      "The duty to keep a record of attendance",
+      "The duty to finish the treatment",
+      "The duty to protect the tutor's reputation"
+     ],
+     "why": "Patients could be at risk, so the concern should be raised."
+    },
+    {
+     "id": "ppd-prof-q2",
+     "l": "ppd-prof",
+     "q": "A student opens a neighbour's dental records out of curiosity. Which principle have they broken?",
+     "a": "Confidentiality",
+     "x": [
+      "Autonomy",
+      "Justice",
+      "Candour",
+      "Sustainability"
+     ],
+     "why": "Patient information must be maintained and protected."
+    },
+    {
+     "id": "ppd-prof-q3",
+     "l": "ppd-prof",
+     "q": "A dentist says an expensive treatment is the \"only way\", and doesn't mention cheaper options. What is the main problem?",
+     "a": "They are not being honest with the patient",
+     "x": [
+      "They have broken cross-infection rules",
+      "They have not kept their CPD up to date",
+      "They have broken the dress policy",
+      "They have used too much time"
+     ],
+     "why": "It affects trust, and the patient can't make a properly informed choice."
+    },
+    {
+     "id": "ppd-prof-q4",
+     "l": "ppd-prof",
+     "q": "A classmate has scanned the attendance code and is about to go home. They ask you to do their work. Which value is most at stake?",
+     "a": "Honesty",
+     "x": [
+      "Confidentiality",
+      "Autonomy",
+      "Justice",
+      "Duty of candour"
+     ],
+     "why": "They are claiming attendance they haven't earned and passing off someone else's work."
+    },
+    {
+     "id": "ppd-prof-q5",
+     "l": "ppd-prof",
+     "q": "A student posts about \"Patient X\" on an anonymous account. Why is this still a problem?",
+     "a": "The patient and the student could be identified",
+     "x": [
+      "Anonymous accounts are illegal",
+      "Only the tutor may post about patients",
+      "The patient must be named instead",
+      "It is fine if there is no photo"
+     ],
+     "why": "Never discuss patients on social media in any way."
+    },
+    {
+     "id": "ppd-prof-q6",
+     "l": "ppd-prof",
+     "q": "A friend on your course has become withdrawn and is missing lectures. What is the most suitable first response?",
+     "a": "Talk to them kindly and encourage them to use the support available",
+     "x": [
+      "Report them to the GDC",
+      "Sign them in to lectures",
+      "Ignore it, as it is private",
+      "Give them your coursework to submit"
+     ],
+     "why": "Professionalism includes knowing when to seek advice and support, for yourself and others."
+    },
+    {
+     "id": "ppd-prof-q7",
+     "l": "ppd-prof",
+     "q": "Which part of fitness to practise is shown by telling the School about an illness that could affect patients?",
+     "a": "Health",
+     "x": [
+      "Knowledge",
+      "Financial reward",
+      "Independence",
+      "Discretion"
+     ],
+     "why": "Being fit to practise needs suitable skills, knowledge, character and health."
+    }
+   ]
+  },
+  {
+   "id": "ethics-trust",
+   "name": "Ethics and trust",
+   "lectures": [
+    {
+     "id": "ppd-trust",
+     "name": "Trust and the duty of candour",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Trust rests on **relationships, categories, roles, expectations and promises**, and underneath it all, **vulnerability**.",
+        "**Duty of candour**: tell the patient, apologise, offer a remedy, explain the effects.",
+        "You must also be open and honest with **colleagues, employers and regulators**."
+       ]
+      },
+      {
+       "title": "Why trust matters",
+       "points": [
+        "We depend on it from birth to death, and knowledge is based on it.",
+        "We trust others not to be intent on harming us. Without trust, **society breaks down**.",
+        "The economy, police, justice system and politicians all rely on it.",
+        "It helps to know what your profession is trusted with, and what your patient trusts you with."
+       ]
+      },
+      {
+       "title": "What trust is based on",
+       "points": [
+        "We can trust people we know, people we meet briefly, people we see in the media, and groups we trust.",
+        "Trusting by category can help (a uniform in an emergency), but it can also be harmful."
+       ],
+       "table": {
+        "head": [
+         "Basis",
+         "What it means",
+         "In dentistry"
+        ],
+        "rows": [
+         [
+          "Relationships",
+          "Built over repeated interactions",
+          "Seeing the same patient again and again"
+         ],
+         [
+          "Categories or types",
+          "We quickly link a person with a group we trust",
+          "A uniform marks out a trusted person"
+         ],
+         [
+          "Roles",
+          "What society gives someone the job of doing",
+          "Malpractice can feel like a betrayal of the role"
+         ],
+         [
+          "Expectations",
+          "What we think someone **should** do, not just what they are likely to do",
+          "Patients expect certain behaviour from a dental professional"
+         ],
+         [
+          "Promises",
+          "Explicit, or unspoken (implicit)",
+          "Working as a dentist implies a promise to care and to help"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Vulnerability",
+       "points": [
+        "Promises make other people **vulnerable** to you.",
+        "Being vulnerable means being open to harm and unable to defend yourself, with no backup plan to protect something you care about.",
+        "People can also be misled, or have the truth kept from them. Then they can't protect themselves."
+       ]
+      },
+      {
+       "title": "Why betrayal hurts",
+       "points": [
+        "When someone trusts you, they believe you care about looking after them or something they care about.",
+        "Breaking that trust suggests you **didn't care at all**."
+       ]
+      },
+      {
+       "title": "Trust and the dental professional",
+       "points": [
+        "You represent a **category**: the dental profession, which has an **entrusted role** in society.",
+        "Patients make themselves vulnerable because they expect you to care and want to help."
+       ]
+      },
+      {
+       "title": "Duty of candour",
+       "points": [
+        "Be open and honest when something goes wrong that causes, **or could cause**, harm or distress."
+       ],
+       "steps": [
+        "**Tell** the patient (or their advocate, carer or family) that something has gone wrong.",
+        "**Apologise**.",
+        "Offer a suitable **remedy** or support to put matters right, if possible.",
+        "**Explain fully** the short- and long-term effects."
+       ]
+      },
+      {
+       "title": "Candour with colleagues",
+       "points": [
+        "Be open and honest with colleagues, employers, relevant organisations and regulators.",
+        "Take part in **reviews and investigations** when asked.",
+        "Support each other to be open, and never stop someone raising a concern."
+       ],
+       "remember": "Candour means owning up to mistakes. It keeps the trust of patients and colleagues."
+      }
+     ]
+    },
+    {
+     "id": "ppd-ethics",
+     "name": "Professionalism and ethics",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "**Consequentialism** judges an act by its results. **Deontology** judges it by rules and duties.",
+        "The four pillars of medical ethics: **autonomy, beneficence, non-maleficence, justice**.",
+        "Following the rules without thinking isn't what makes an **ethical professional**."
+       ]
+      },
+      {
+       "title": "What ethics is",
+       "points": [
+        "A branch of **philosophy**, and the work of figuring out moral right from wrong.",
+        "It asks what has real value, what we are obliged to do, how we ought to act, what kind of character to have, and how to reason about these things."
+       ]
+      },
+      {
+       "title": "How do we decide what's right?",
+       "points": [
+        "**Kant** (deontology): there is a strict duty to be honest and never lie. But would you lie to an axe murderer looking for your friend?",
+        "Divine command theory is another rules-based idea."
+       ],
+       "table": {
+        "head": [
+         "Approach",
+         "How it judges an act",
+         "Problem"
+        ],
+        "rows": [
+         [
+          "Consequentialism",
+          "By its **consequences**",
+          "A villain who means harm but helps by accident would look good"
+         ],
+         [
+          "Utilitarianism (a form of consequentialism)",
+          "The best act **maximises utility**, often meaning happiness or wellbeing",
+          "Utility can mean different things"
+         ],
+         [
+          "Deontology",
+          "By **rules, duties and intentions**: an act can be right or wrong in itself",
+          "Rules can clash, be inflexible and give problematic results"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "The four pillars",
+       "points": [
+        "**Autonomy**: the patient decides for themselves.",
+        "**Beneficence**: act in the patient's best interests.",
+        "**Non-maleficence**: avoid causing harm.",
+        "**Justice**",
+        "They come from *Principles of Biomedical Ethics* by Beauchamp and Childress."
+       ]
+      },
+      {
+       "title": "Why study ethics?",
+       "points": [
+        "The GDC **requires** knowledge and skills in ethics, and the Safe Practitioner framework includes \"ethics and integrity\".",
+        "Rules don't always help. GDC standards can run into the same problems as deontology.",
+        "The Standards alone don't tell you:",
+        "How best to **interpret** or **apply** them",
+        "What to do in a **dilemma**, when two standards conflict",
+        "What to do when something **unexpected** happens",
+        "What to do when they don't seem to apply at all"
+       ]
+      },
+      {
+       "title": "Skills and tools",
+       "points": [
+        "Ethical perception",
+        "Critical thinking and analysis",
+        "Building, presenting and communicating an argument",
+        "Justifying a position",
+        "Insight and reflection"
+       ]
+      },
+      {
+       "title": "GDC principles of professionalism",
+       "points": [
+        "Professionals use these principles to **inform their judgement** for each patient's circumstances, rather than following prescriptive rules."
+       ],
+       "steps": [
+        "Treat patients with respect",
+        "Practise safely and effectively",
+        "Maintain trust in the profession",
+        "Work in partnership with others"
+       ]
+      },
+      {
+       "title": "Sustainable practice",
+       "points": [
+        "Ethics also covers **environmentally sustainable** practice: the environmental impact of care, and patient compliance.",
+        "The GDC expects dentists to understand sustainable services and priority health needs in communities."
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "ppd-trust-1",
+     "l": "ppd-trust",
+     "f": "What does the duty of candour require?",
+     "b": "Being open and honest when something goes wrong with a patient's care"
+    },
+    {
+     "id": "ppd-trust-2",
+     "l": "ppd-trust",
+     "f": "What are the four steps of the duty of candour with a patient?",
+     "b": "Tell them, apologise, offer a remedy or support, explain the short- and long-term effects"
+    },
+    {
+     "id": "ppd-trust-3",
+     "l": "ppd-trust",
+     "f": "Does the duty of candour apply if no harm has happened yet?",
+     "b": "Yes, if there is potential for harm or distress"
+    },
+    {
+     "id": "ppd-trust-4",
+     "l": "ppd-trust",
+     "f": "Who can be told instead of the patient where appropriate?",
+     "b": "The patient's advocate, carer or family"
+    },
+    {
+     "id": "ppd-trust-5",
+     "l": "ppd-trust",
+     "f": "Apart from patients, who must health professionals be open and honest with?",
+     "b": "Colleagues, employers, relevant organisations and regulators"
+    },
+    {
+     "id": "ppd-trust-6",
+     "l": "ppd-trust",
+     "f": "What must professionals do if asked to join a review or investigation?",
+     "b": "Take part"
+    },
+    {
+     "id": "ppd-trust-7",
+     "l": "ppd-trust",
+     "f": "What lies at the root of trust?",
+     "b": "Vulnerability"
+    },
+    {
+     "id": "ppd-trust-8",
+     "l": "ppd-trust",
+     "f": "What does it mean to be vulnerable?",
+     "b": "Open to harm and unable to defend yourself"
+    },
+    {
+     "id": "ppd-trust-9",
+     "l": "ppd-trust",
+     "f": "How is trust in a relationship built?",
+     "b": "Over repeated interactions"
+    },
+    {
+     "id": "ppd-trust-10",
+     "l": "ppd-trust",
+     "f": "What is trust by category?",
+     "b": "Trusting a person because of the group they seem to belong to"
+    },
+    {
+     "id": "ppd-trust-11",
+     "l": "ppd-trust",
+     "f": "How can a uniform help with trust?",
+     "b": "It helps people spot trustworthy officials, such as in an emergency"
+    },
+    {
+     "id": "ppd-trust-12",
+     "l": "ppd-trust",
+     "f": "What is an implicit promise?",
+     "b": "One that is unspoken"
+    },
+    {
+     "id": "ppd-trust-13",
+     "l": "ppd-trust",
+     "f": "What is the difference between an expectation and a prediction?",
+     "b": "An expectation is what someone should do, not just what they are likely to do"
+    },
+    {
+     "id": "ppd-trust-14",
+     "l": "ppd-trust",
+     "f": "Why do patients have to be vulnerable to dental professionals?",
+     "b": "They rely on the implied promise that you care and want to help"
+    },
+    {
+     "id": "ppd-trust-15",
+     "l": "ppd-trust",
+     "f": "What does breaking someone's trust suggest to them?",
+     "b": "That you didn't care about them"
+    },
+    {
+     "id": "ppd-trust-16",
+     "l": "ppd-trust",
+     "f": "What can happen to society without trust?",
+     "b": "It breaks down"
+    },
+    {
+     "id": "ppd-trust-17",
+     "l": "ppd-trust",
+     "f": "When malpractice is uncovered, how can it feel to the public?",
+     "b": "As a betrayal of the professional's role"
+    },
+    {
+     "id": "ppd-ethics-1",
+     "l": "ppd-ethics",
+     "f": "What is ethics?",
+     "b": "Working out moral right from wrong; it is also a branch of philosophy"
+    },
+    {
+     "id": "ppd-ethics-2",
+     "l": "ppd-ethics",
+     "f": "What does consequentialism use to judge an act?",
+     "b": "Its consequences"
+    },
+    {
+     "id": "ppd-ethics-3",
+     "l": "ppd-ethics",
+     "f": "What does utilitarianism say is the best action?",
+     "b": "The one that maximises utility"
+    },
+    {
+     "id": "ppd-ethics-4",
+     "l": "ppd-ethics",
+     "f": "In utilitarianism, what does utility commonly mean?",
+     "b": "Happiness or wellbeing"
+    },
+    {
+     "id": "ppd-ethics-5",
+     "l": "ppd-ethics",
+     "f": "What does deontology use to judge an act?",
+     "b": "Rules, duties and intentions"
+    },
+    {
+     "id": "ppd-ethics-6",
+     "l": "ppd-ethics",
+     "f": "Which philosopher said there is a strict duty never to lie?",
+     "b": "Kant"
+    },
+    {
+     "id": "ppd-ethics-7",
+     "l": "ppd-ethics",
+     "f": "What are the four pillars of medical ethics?",
+     "b": "Autonomy, beneficence, non-maleficence, justice"
+    },
+    {
+     "id": "ppd-ethics-8",
+     "l": "ppd-ethics",
+     "f": "Who wrote Principles of Biomedical Ethics?",
+     "b": "Beauchamp and Childress"
+    },
+    {
+     "id": "ppd-ethics-9",
+     "l": "ppd-ethics",
+     "f": "Give one problem with deontology.",
+     "b": "Rules can clash, be inflexible or lead to problematic results"
+    },
+    {
+     "id": "ppd-ethics-10",
+     "l": "ppd-ethics",
+     "f": "What is a dilemma when following GDC standards?",
+     "b": "A conflict between two standards"
+    },
+    {
+     "id": "ppd-ethics-11",
+     "l": "ppd-ethics",
+     "f": "Name the six ethics skills taught.",
+     "b": "Ethical perception, critical thinking, building an argument, communicating arguments, justifying a position, insight and reflection"
+    },
+    {
+     "id": "ppd-ethics-12",
+     "l": "ppd-ethics",
+     "f": "What are the four GDC principles of professionalism?",
+     "b": "Treat patients with respect; practise safely and effectively; maintain trust in the profession; work in partnership with others"
+    },
+    {
+     "id": "ppd-ethics-13",
+     "l": "ppd-ethics",
+     "f": "How are the GDC principles meant to be used?",
+     "b": "To inform judgement in each case, not as prescriptive rules"
+    },
+    {
+     "id": "ppd-ethics-14",
+     "l": "ppd-ethics",
+     "f": "Why aren't the GDC Standards enough on their own?",
+     "b": "They can't cover how to interpret or apply them, conflicts, or unexpected events"
+    },
+    {
+     "id": "ppd-ethics-15",
+     "l": "ppd-ethics",
+     "f": "What does the villain's poison example question?",
+     "b": "Whether good results alone make an act right"
+    },
+    {
+     "id": "ppd-ethics-16",
+     "l": "ppd-ethics",
+     "f": "Which approach would say lying is wrong whatever the result?",
+     "b": "Deontology"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ppd-trust-q1",
+     "l": "ppd-trust",
+     "q": "A dentist removes the wrong tooth from a child. They realise straight away. What should they do first?",
+     "a": "Tell the patient and their parent what has happened",
+     "x": [
+      "Book another appointment next week to think about it",
+      "Wait to see if the parent notices",
+      "Write it in the notes and say nothing",
+      "Ask the nurse not to mention it"
+     ],
+     "why": "The duty of candour means telling them, apologising, offering a remedy and explaining the effects."
+    },
+    {
+     "id": "ppd-trust-q2",
+     "l": "ppd-trust",
+     "q": "A wrong drug was nearly given, but no harm came to the patient. Does the duty of candour apply?",
+     "a": "Yes, because it had the potential to cause harm",
+     "x": [
+      "No, because no harm was done",
+      "Only if the patient asks",
+      "Only if the patient complains in writing",
+      "No, only employers need to know"
+     ],
+     "why": "It covers events that cause, or could cause, harm or distress."
+    },
+    {
+     "id": "ppd-trust-q3",
+     "l": "ppd-trust",
+     "q": "A patient trusts a new dentist whom they have never met because \"they are a dentist\". What is this trust based on?",
+     "a": "A category or role",
+     "x": [
+      "A repeated relationship",
+      "An explicit promise",
+      "A written contract",
+      "A personal friendship"
+     ],
+     "why": "The patient links the person with a trusted group and its role in society."
+    },
+    {
+     "id": "ppd-trust-q4",
+     "l": "ppd-trust",
+     "q": "A manager tells a nurse not to report a safety concern. Which duty has the manager broken?",
+     "a": "Duty of candour, by stopping someone raising a concern",
+     "x": [
+      "Duty to obtain valid consent",
+      "Duty to keep up CPD",
+      "Duty of confidentiality",
+      "None: managers may decide this"
+     ],
+     "why": "Professionals must encourage each other to be open and must not stop someone raising concerns."
+    },
+    {
+     "id": "ppd-trust-q5",
+     "l": "ppd-trust",
+     "q": "Why does breaking trust harm a patient, even when the treatment itself went well?",
+     "a": "It suggests the professional didn't care about them",
+     "x": [
+      "It always causes physical injury",
+      "It means the consent form was not signed",
+      "It ends the professional's registration",
+      "It makes the patient less vulnerable"
+     ],
+     "why": "Trust is based on the expectation that the other person cares about looking after you."
+    },
+    {
+     "id": "ppd-trust-q6",
+     "l": "ppd-trust",
+     "q": "Which step is NOT part of the duty of candour towards a patient?",
+     "a": "Asking them to keep it private",
+     "x": [
+      "Apologising",
+      "Telling them something went wrong",
+      "Offering a remedy or support",
+      "Explaining the long-term effects"
+     ],
+     "why": "Candour is about openness."
+    },
+    {
+     "id": "ppd-ethics-q1",
+     "l": "ppd-ethics",
+     "q": "A dentist lies to a patient because they think it will make them happier. Which approach is most likely to support this?",
+     "a": "Utilitarianism",
+     "x": [
+      "Deontology",
+      "Kant's duty of honesty",
+      "Divine command theory",
+      "The GDC Standards"
+     ],
+     "why": "Utilitarianism looks for the act that maximises utility, often happiness or wellbeing. Kant's view is that lying is always wrong."
+    },
+    {
+     "id": "ppd-ethics-q2",
+     "l": "ppd-ethics",
+     "q": "\"It is always wrong to lie, whatever happens.\" Which approach is this?",
+     "a": "Deontology",
+     "x": [
+      "Consequentialism",
+      "Utilitarianism",
+      "Justice",
+      "Beneficence"
+     ],
+     "why": "Deontology treats some acts as right or wrong in themselves."
+    },
+    {
+     "id": "ppd-ethics-q3",
+     "l": "ppd-ethics",
+     "q": "A patient with full information refuses a filling. The dentist respects the choice. Which pillar is being followed most directly?",
+     "a": "Autonomy",
+     "x": [
+      "Beneficence",
+      "Non-maleficence",
+      "Justice",
+      "Utility"
+     ],
+     "why": "Autonomy means patients make their own decisions without coercion."
+    },
+    {
+     "id": "ppd-ethics-q4",
+     "l": "ppd-ethics",
+     "q": "A dentist finds that two GDC standards point to different actions. What will help them most?",
+     "a": "Using ethical reasoning and judgement for this situation",
+     "x": [
+      "Choosing the standard with the lower number",
+      "Ignoring both standards",
+      "Asking the patient to pick a standard",
+      "Waiting until the standards are rewritten"
+     ],
+     "why": "Rules can conflict. Skills such as critical thinking and justifying a position bridge the gap."
+    },
+    {
+     "id": "ppd-ethics-q5",
+     "l": "ppd-ethics",
+     "q": "A villain pours out a poison that accidentally cures many people. Who would find it hardest to call this act wrong?",
+     "a": "A strict consequentialist",
+     "x": [
+      "A deontologist",
+      "Someone who judges by intentions",
+      "Kant",
+      "Someone who follows divine command theory"
+     ],
+     "why": "Consequentialism looks at the result, and the result was good."
+    },
+    {
+     "id": "ppd-ethics-q6",
+     "l": "ppd-ethics",
+     "q": "Which of these is one of the four GDC principles of professionalism?",
+     "a": "Work in partnership with others",
+     "x": [
+      "Maximise happiness",
+      "Never break a rule",
+      "Obtain a second opinion",
+      "Keep costs low"
+     ],
+     "why": "The others are: treat patients with respect, practise safely and effectively, maintain trust in the profession."
+    }
+   ]
+  },
+  {
+   "id": "integrity-reflection",
+   "name": "Integrity and reflection",
+   "lectures": [
+    {
+     "id": "integrity",
+     "name": "Academic integrity",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "**Academic integrity** means being honest and responsible in your academic work, and giving credit to others.",
+        "Misconduct counts **whether you meant it or not**.",
+        "Proper referencing has two parts: an **in-text citation** and a **reference list**. You must have both."
+       ]
+      },
+      {
+       "title": "What academic integrity is",
+       "points": [
+        "A commitment to good study practices and shared values.",
+        "It makes sure your work is a true expression of **your own understanding and ideas**, giving credit to others where their work contributes to yours."
+       ]
+      },
+      {
+       "title": "Why it matters in dentistry",
+       "points": [
+        "You are part of the professional healthcare community **from day one**.",
+        "The GDC expects trustworthy conduct in all environments.",
+        "**Clinical decision-making** depends on honest learning now.",
+        "Dishonesty undermines patient trust and public confidence."
+       ]
+      },
+      {
+       "title": "What the University expects",
+       "points": [
+        "All work you submit for assessment is your own **independent** work.",
+        "Acknowledge fully where you worked with others or present other people's work.",
+        "That includes work **you** have submitted before, at Leeds or elsewhere."
+       ]
+      },
+      {
+       "title": "Types of misconduct",
+       "points": [
+        "Academic misconduct is any attempt to gain an **unfair advantage** in assessment."
+       ],
+       "table": {
+        "head": [
+         "Type",
+         "What it is"
+        ],
+        "rows": [
+         [
+          "Plagiarism",
+          "Presenting someone else's work as if it were your own"
+         ],
+         [
+          "Collusion",
+          "Unauthorised collaboration, so the work isn't an independent reflection of each student's learning"
+         ],
+         [
+          "Cheating",
+          "Breaking any University rule on how exams are run"
+         ],
+         [
+          "Essay mills",
+          "Online offers of help to busy students"
+         ],
+         [
+          "Paid online platforms",
+          "Using paid sites where an expert offers to help"
+         ],
+         [
+          "Poor referencing",
+          "Very easy to do, and an offence whether you intended it or not"
+         ],
+         [
+          "Using work twice",
+          "Submitting the same work, or parts of it, for different assessments"
+         ],
+         [
+          "Proofreading issues",
+          "Using a paid or commercial proofreading service"
+         ],
+         [
+          "Misuse of assistance",
+          "Misusing help, or failing to acknowledge it"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "What happens next",
+       "points": [
+        "You may be investigated and penalised. Penalties reflect how serious the offence is.",
+        "The formal meeting involves the Academic Integrity Lead, the Module Lead, your Academic Personal Tutor and the Head of School.",
+        "A record stays on your file **until you graduate** and is included in academic references.",
+        "If the School can't resolve it, the case goes to the **Committee on Applications**, which can **exclude** students from the programme."
+       ]
+      },
+      {
+       "title": "Consequences",
+       "points": [
+        "Disciplinary action",
+        "Failed assessments",
+        "Damage to your professional record",
+        "Possible reporting to the **GDC** in serious cases"
+       ]
+      },
+      {
+       "title": "How misconduct is spotted",
+       "points": [
+        "Work is read by first markers, second markers, moderators, external examiners and expert speakers.",
+        "They notice changes in style, odd grammar, unusual word choices and referencing that doesn't match."
+       ]
+      },
+      {
+       "title": "Turnitin",
+       "points": [
+        "Software that compares your work with other material and highlights **similarities**.",
+        "It checks student papers from Leeds and other universities, resources your teachers recommend, library material and online sources.",
+        "It also holds **your own** past work, so never submit the same work twice.",
+        "It gives a percentage, but staff first check the referencing and use academic judgement."
+       ],
+       "remember": "0% similarity is not your goal. Re-word the text in your own style and reference properly."
+      },
+      {
+       "title": "Referencing",
+       "points": [
+        "Avoid direct quotations as much as possible. Use your own words to show what you have understood.",
+        "Any exact wording needs **quotation marks**, a **page number** and an entry in the reference list.",
+        "Books, journal articles, theses and chapters in edited books each have a different format."
+       ],
+       "table": {
+        "head": [
+         "Part",
+         "What it is"
+        ],
+        "rows": [
+         [
+          "In-text citation",
+          "The author's name and year, added as you write"
+         ],
+         [
+          "Reference list",
+          "A full, detailed list at the end of everything you cited"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Getting help the right way",
+       "points": [
+        "The **Academic Integrity and Assistance Policy** is new this year. It replaces the Proofreading Policy and the GenAI guidance for taught students.",
+        "The red, amber and green GenAI traffic lights are now clear statements in each assessment brief.",
+        "If you're unsure, ask your programme leader, module leader or academic personal tutor."
+       ],
+       "table": {
+        "head": [
+         "Help from",
+         "Allowed",
+         "Not allowed"
+        ],
+        "rows": [
+         [
+          "Peers (other students)",
+          "Advice on content, logic and clarity",
+          "Writing, editing or amending your work"
+         ],
+         [
+          "Friends and family (informal)",
+          "Advice from a general audience's view",
+          "Writing, editing or amending your work"
+         ],
+         [
+          "Technologies, including GenAI and translation tools",
+          "Supportive use, unless the brief restricts it",
+          "Anything the brief restricts"
+         ],
+         [
+          "Tutors",
+          "General comments, questions, extra reading, pointing out specific mistakes",
+          "Systematic correction, rewriting or editing"
+         ],
+         [
+          "Paid commercial proofreaders",
+          "Nothing",
+          "Any proofreading or editing"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Proofreading and editing",
+       "points": [
+        "Both are **your** responsibility.",
+        "You may use dictionaries, thesauri, and spelling and grammar checkers."
+       ],
+       "table": {
+        "head": [
+         "Proofreading",
+         "Editing"
+        ],
+        "rows": [
+         [
+          "Systematically checking for errors in spelling, punctuation, grammar and sentence construction",
+          "Any change beyond that: changing, correcting, expanding or condensing the academic content"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Generative AI",
+       "points": [
+        "You can use it to **help you learn** or assist with coursework, but not to **generate or falsify** work.",
+        "Acknowledge your use, for text or illustrations. Not doing so is misconduct.",
+        "Only use the tools you've been allowed, and only for the tasks specified.",
+        "The \"Using GenAI at Leeds\" training is mandatory."
+       ]
+      },
+      {
+       "title": "Good study practices",
+       "points": [
+        "Make sure you understand the assessment requirements.",
+        "Plan your learning and engage actively.",
+        "Use sources responsibly, and reference and acknowledge contributions.",
+        "Use critical thinking to compare sources and form your own conclusions.",
+        "Study together, but know when to work independently."
+       ]
+      },
+      {
+       "title": "The integrity test",
+       "points": [
+        "The Academic Integrity tutorial and test are a **compulsory** part of Level 1.",
+        "Do the tutorial first, then the test. You can repeat it until you pass.",
+        "It was due before Monday 30 November. Missing it can mean a referral to the professionalism committee."
+       ],
+       "remember": "Your knowledge and integrity = patient trust and safety."
+      }
+     ]
+    },
+    {
+     "id": "reflect",
+     "name": "Reflection and your portfolio",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Reflection means **thinking back to learn**, using what you know and feel, when there's no obvious solution.",
+        "The School uses **five levels**: description, feelings, analysis, evaluation, future action.",
+        "To meet expectations in your portfolio: **2 strengths, 2 areas for development, 2 actions for each**, with when and how."
+       ]
+      },
+      {
+       "title": "What reflection is",
+       "points": [
+        "A form of thinking used to reach an **anticipated outcome**, for complicated or unstructured ideas with **no obvious solution**.",
+        "It further processes the knowledge, understanding and **emotions** we already have. (Moon, 1999)"
+       ]
+      },
+      {
+       "title": "Reflection in healthcare",
+       "table": {
+        "head": [
+         "Who",
+         "Idea"
+        ],
+        "rows": [
+         [
+          "Schön, 1983",
+          "Health professionals learn from **clinical experience**, building theory from practice"
+         ],
+         [
+          "Boud, 1985",
+          "Emotion and personal factors matter in reflection too"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Reflecting on and in action",
+       "table": {
+        "head": [
+         "Reflection-on-action",
+         "Reflection-in-action"
+        ],
+        "rows": [
+         [
+          "Looking back at something that has happened",
+          "Reflecting in **real time**, during difficult care decisions and complex situations"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "What the GDC expects",
+       "points": [
+        "**Insight** is cultivated through regular reflection.",
+        "Assess your own capabilities and limits, and seek advice where needed.",
+        "Recognise your own assumptions, biases and prejudices, and manage their effect on care.",
+        "Recognise how the setting affects healthcare and patient safety.",
+        "Take responsibility for your own development, keep your knowledge up to date and keep improving.",
+        "Commit to **lifelong learning**, and use feedback and a personal development plan."
+       ]
+      },
+      {
+       "title": "Gibbs' reflective cycle",
+       "steps": [
+        "Description: what happened?",
+        "Feelings: what were you thinking and feeling?",
+        "Evaluation: what was good and bad about the experience?",
+        "Analysis: what sense can you make of it?",
+        "Conclusion: what else could you have done?",
+        "Action plan: if it arose again, what would you do?"
+       ]
+      },
+      {
+       "title": "The School's adapted model",
+       "table": {
+        "head": [
+         "Level",
+         "Ask yourself"
+        ],
+        "rows": [
+         [
+          "1. Description (reporting)",
+          "What happened? The key aspects"
+         ],
+         [
+          "2. Feelings (relating)",
+          "What were you thinking or feeling? Was this new to you?"
+         ],
+         [
+          "3. Analysis (reasoning)",
+          "Why? How can you explain this?"
+         ],
+         [
+          "4. Evaluation",
+          "Was this successful or not?"
+         ],
+         [
+          "5. Future action or conclusion (reconstructing)",
+          "What else could you have done? What would you do differently next time?"
+         ]
+        ]
+       },
+       "remember": "It doesn't have to go in a circle or in order. Check afterwards that you have a balance of the different elements."
+      },
+      {
+       "title": "Reflective writing prompts",
+       "points": [
+        "Starting points or guides that encourage you to think and write in a particular direction.",
+        "They are **not** set questions you must answer.",
+        "Think of an incident or feeling that fits the prompt, then write about it using Gibbs' cycle or similar, and meet the criteria."
+       ]
+      },
+      {
+       "title": "Your Year 1 portfolio",
+       "points": [
+        "Four components:",
+        "Well-being Strategies",
+        "Cultural Humility",
+        "Continuous Action on Feedback (reflecting on your formative exam)",
+        "Education Transition Document Capability Statements",
+        "You write reflections on **CAFS**, which records treatment sessions, allows two-way feedback with staff and tracks your clinical progress."
+       ]
+      },
+      {
+       "title": "How it's marked",
+       "table": {
+        "head": [
+         "Grade",
+         "What you need"
+        ],
+        "rows": [
+         [
+          "Not met",
+          "Incomplete, no strengths or development, or actions unclear or missing"
+         ],
+         [
+          "Just met",
+          "At least 1 strength and 1 area for development, with at least 1 action for each"
+         ],
+         [
+          "Met expectations",
+          "At least 2 strengths and 2 areas for development, with at least 2 actions for each, saying **when and how**"
+         ],
+         [
+          "Exceeds expectations",
+          "All of \"met\", plus **insight**: linking feedback, teaching or results to your areas for development and your action plan"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Example of reflecting on a clinical event",
+       "points": [
+        "A patient reacted badly to lidocaine 2% with adrenaline, so Citanest 3% with octapressin was used afterwards.",
+        "Looking back, the student saw that adrenaline can harm susceptible patients and worsen the symptoms of **Raynaud's**.",
+        "They recognised their own **lack of knowledge** about when it shouldn't be used, and that this put the patient at more risk."
+       ]
+      },
+      {
+       "title": "Words in the criteria",
+       "table": {
+        "head": [
+         "Term",
+         "Meaning"
+        ],
+        "rows": [
+         [
+          "Strength",
+          "Something that has positively supported your learning or performance, such as strong time management"
+         ],
+         [
+          "Area for development",
+          "Something you'd like to improve, such as examination technique"
+         ],
+         [
+          "Action for improvement",
+          "A specific activity to address an area for development, such as a weekly revision timetable"
+         ],
+         [
+          "Proposed action",
+          "How the action will be done: what, how and when. \"20 practice SBAs every Friday afternoon for six weeks\""
+         ],
+         [
+          "Feedback",
+          "Comments, marks or guidance from staff, peers or assessments"
+         ],
+         [
+          "Assessment results",
+          "Performance data, such as grades or pass and fail"
+         ],
+         [
+          "Teaching",
+          "Lectures, seminars, tutorials, practicals, workshops and clinics"
+         ],
+         [
+          "Insight",
+          "Understanding the **reasons** behind your strengths and areas for development, by linking them to evidence"
+         ],
+         [
+          "Linking",
+          "Making the connection explicit. \"Feedback from my OSCE showed I needed to improve my communication structure\""
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "integrity-1",
+     "l": "integrity",
+     "f": "What does academic integrity mean in short?",
+     "b": "Being honest and responsible in your academic work"
+    },
+    {
+     "id": "integrity-2",
+     "l": "integrity",
+     "f": "What is academic misconduct?",
+     "b": "Any attempt by a student to gain an unfair advantage in assessment"
+    },
+    {
+     "id": "integrity-3",
+     "l": "integrity",
+     "f": "What is plagiarism?",
+     "b": "Presenting someone else's work as if it were your own"
+    },
+    {
+     "id": "integrity-4",
+     "l": "integrity",
+     "f": "What is collusion?",
+     "b": "Unauthorised collaboration on work that should be independent"
+    },
+    {
+     "id": "integrity-5",
+     "l": "integrity",
+     "f": "What is cheating, in University rules?",
+     "b": "Breaking any rule on the conduct of University examinations"
+    },
+    {
+     "id": "integrity-6",
+     "l": "integrity",
+     "f": "Is poor referencing an offence if you didn't mean it?",
+     "b": "Yes, whether you intended it or not"
+    },
+    {
+     "id": "integrity-7",
+     "l": "integrity",
+     "f": "Why can't you submit the same work for two assessments?",
+     "b": "It counts as misconduct (using work twice), because you would get credit twice"
+    },
+    {
+     "id": "integrity-8",
+     "l": "integrity",
+     "f": "What kind of proofreading help is never allowed?",
+     "b": "Paid or commercial services"
+    },
+    {
+     "id": "integrity-9",
+     "l": "integrity",
+     "f": "How long does a misconduct record stay on your file?",
+     "b": "Until you graduate"
+    },
+    {
+     "id": "integrity-10",
+     "l": "integrity",
+     "f": "Where else does a misconduct record appear?",
+     "b": "In academic references"
+    },
+    {
+     "id": "integrity-11",
+     "l": "integrity",
+     "f": "Which committee can exclude a student for misconduct?",
+     "b": "The Committee on Applications"
+    },
+    {
+     "id": "integrity-12",
+     "l": "integrity",
+     "f": "Who may be told about serious misconduct outside the University?",
+     "b": "The GDC"
+    },
+    {
+     "id": "integrity-13",
+     "l": "integrity",
+     "f": "What does Turnitin do?",
+     "b": "Highlights similarities between your work and other sources"
+    },
+    {
+     "id": "integrity-14",
+     "l": "integrity",
+     "f": "Should you aim for 0% similarity on Turnitin?",
+     "b": "No"
+    },
+    {
+     "id": "integrity-15",
+     "l": "integrity",
+     "f": "What do staff check first in a Turnitin report?",
+     "b": "Whether the work has been referenced properly"
+    },
+    {
+     "id": "integrity-16",
+     "l": "integrity",
+     "f": "What are the two parts of proper referencing?",
+     "b": "In-text citation and reference list"
+    },
+    {
+     "id": "integrity-17",
+     "l": "integrity",
+     "f": "What does an in-text citation include?",
+     "b": "The author's name and the year of publication"
+    },
+    {
+     "id": "integrity-18",
+     "l": "integrity",
+     "f": "What does a direct quotation need as well as a reference?",
+     "b": "Quotation marks and a page number"
+    },
+    {
+     "id": "integrity-19",
+     "l": "integrity",
+     "f": "Why should you avoid direct quotations?",
+     "b": "Your own words show what you have understood"
+    },
+    {
+     "id": "integrity-20",
+     "l": "integrity",
+     "f": "What does peer assistance allow?",
+     "b": "Advice on content, logic and clarity"
+    },
+    {
+     "id": "integrity-21",
+     "l": "integrity",
+     "f": "What must peers not do to your work?",
+     "b": "Write, edit or amend it"
+    },
+    {
+     "id": "integrity-22",
+     "l": "integrity",
+     "f": "When may you use technologies such as GenAI for coursework?",
+     "b": "When the assessment brief doesn't restrict it, and only to support you"
+    },
+    {
+     "id": "integrity-23",
+     "l": "integrity",
+     "f": "Which policy replaced the Proofreading Policy and GenAI guidance?",
+     "b": "The Academic Integrity and Assistance Policy"
+    },
+    {
+     "id": "integrity-24",
+     "l": "integrity",
+     "f": "What replaced the GenAI traffic lights in assessment briefs?",
+     "b": "Clear statements about the use of assistance"
+    },
+    {
+     "id": "integrity-25",
+     "l": "integrity",
+     "f": "What is proofreading?",
+     "b": "Systematically checking for errors in spelling, punctuation, grammar and sentence construction"
+    },
+    {
+     "id": "integrity-26",
+     "l": "integrity",
+     "f": "What is editing?",
+     "b": "Changing text beyond proofreading, such as expanding or condensing the academic content"
+    },
+    {
+     "id": "integrity-27",
+     "l": "integrity",
+     "f": "Whose job is it to proofread your work?",
+     "b": "Yours"
+    },
+    {
+     "id": "integrity-28",
+     "l": "integrity",
+     "f": "What may a tutor NOT do to your draft?",
+     "b": "Rewrite, edit or amend it, or correct every error throughout"
+    },
+    {
+     "id": "integrity-29",
+     "l": "integrity",
+     "f": "What must you never use generative AI for?",
+     "b": "Generating or falsifying work"
+    },
+    {
+     "id": "integrity-30",
+     "l": "integrity",
+     "f": "What must you do whenever you use generative AI in your work?",
+     "b": "Acknowledge it"
+    },
+    {
+     "id": "integrity-31",
+     "l": "integrity",
+     "f": "Who should you ask if you're unsure what help is allowed?",
+     "b": "Your programme leader, module leader or academic personal tutor"
+    },
+    {
+     "id": "reflect-1",
+     "l": "reflect",
+     "f": "Who described reflection as thinking to reach an anticipated outcome?",
+     "b": "Moon (1999)"
+    },
+    {
+     "id": "reflect-2",
+     "l": "reflect",
+     "f": "What kind of problem is reflection for?",
+     "b": "A complicated or unstructured one with no obvious solution"
+    },
+    {
+     "id": "reflect-3",
+     "l": "reflect",
+     "f": "Besides knowledge and understanding, what does reflection process further?",
+     "b": "Emotions"
+    },
+    {
+     "id": "reflect-4",
+     "l": "reflect",
+     "f": "Who proposed that health professionals learn from clinical experience?",
+     "b": "Schön (1983)"
+    },
+    {
+     "id": "reflect-5",
+     "l": "reflect",
+     "f": "Reflection done in real time during a difficult decision is called...?",
+     "b": "Reflection-in-action"
+    },
+    {
+     "id": "reflect-6",
+     "l": "reflect",
+     "f": "Reflection done after an event is called...?",
+     "b": "Reflection-on-action"
+    },
+    {
+     "id": "reflect-7",
+     "l": "reflect",
+     "f": "Who said emotion and personal factors matter in reflection?",
+     "b": "Boud and colleagues (1985)"
+    },
+    {
+     "id": "reflect-8",
+     "l": "reflect",
+     "f": "How is insight cultivated, according to the GDC?",
+     "b": "Through regular reflection"
+    },
+    {
+     "id": "reflect-9",
+     "l": "reflect",
+     "f": "What are the six stages of Gibbs' cycle?",
+     "b": "Description, feelings, evaluation, analysis, conclusion, action plan"
+    },
+    {
+     "id": "reflect-10",
+     "l": "reflect",
+     "f": "What is asked at the description stage of Gibbs' cycle?",
+     "b": "What happened?"
+    },
+    {
+     "id": "reflect-11",
+     "l": "reflect",
+     "f": "What is asked at the feelings stage of Gibbs' cycle?",
+     "b": "What were you thinking and feeling?"
+    },
+    {
+     "id": "reflect-12",
+     "l": "reflect",
+     "f": "What is asked at the evaluation stage of Gibbs' cycle?",
+     "b": "What was good and bad about the experience?"
+    },
+    {
+     "id": "reflect-13",
+     "l": "reflect",
+     "f": "What is asked at the analysis stage of Gibbs' cycle?",
+     "b": "What sense can you make of the situation?"
+    },
+    {
+     "id": "reflect-14",
+     "l": "reflect",
+     "f": "What is asked at the conclusion stage of Gibbs' cycle?",
+     "b": "What else could you have done?"
+    },
+    {
+     "id": "reflect-15",
+     "l": "reflect",
+     "f": "What is asked at the action plan stage of Gibbs' cycle?",
+     "b": "If it arose again, what would you do?"
+    },
+    {
+     "id": "reflect-16",
+     "l": "reflect",
+     "f": "How many levels does the School's adapted model of reflection have?",
+     "b": "Five"
+    },
+    {
+     "id": "reflect-17",
+     "l": "reflect",
+     "f": "In the School's model, which level asks \"why?\"",
+     "b": "Analysis (reasoning)"
+    },
+    {
+     "id": "reflect-18",
+     "l": "reflect",
+     "f": "In the School's model, what is another word for description?",
+     "b": "Reporting"
+    },
+    {
+     "id": "reflect-19",
+     "l": "reflect",
+     "f": "In the School's model, what is another word for the feelings level?",
+     "b": "Relating"
+    },
+    {
+     "id": "reflect-20",
+     "l": "reflect",
+     "f": "In the School's model, what is another word for future action?",
+     "b": "Reconstructing"
+    },
+    {
+     "id": "reflect-21",
+     "l": "reflect",
+     "f": "Does reflective writing have to follow the model in order?",
+     "b": "No, but it should have a balance of the different elements"
+    },
+    {
+     "id": "reflect-22",
+     "l": "reflect",
+     "f": "What are reflective writing prompts?",
+     "b": "Starting points or guides for thinking and writing, not set questions"
+    },
+    {
+     "id": "reflect-23",
+     "l": "reflect",
+     "f": "What does CAFS record?",
+     "b": "Your treatment sessions, feedback, reflections and clinical progress"
+    },
+    {
+     "id": "reflect-24",
+     "l": "reflect",
+     "f": "What are the four parts of the Year 1 reflective portfolio?",
+     "b": "Well-being Strategies, Cultural Humility, Continuous Action on Feedback, Education Transition Document Capability Statements"
+    },
+    {
+     "id": "reflect-25",
+     "l": "reflect",
+     "f": "How many strengths and areas for development are needed to meet expectations?",
+     "b": "At least 2 of each"
+    },
+    {
+     "id": "reflect-26",
+     "l": "reflect",
+     "f": "How many actions per area for development are needed to meet expectations?",
+     "b": "At least 2, saying when and how"
+    },
+    {
+     "id": "reflect-27",
+     "l": "reflect",
+     "f": "What takes a reflection from \"met\" to \"exceeds expectations\"?",
+     "b": "Insight: linking feedback, teaching or results to your areas for development and action plan"
+    },
+    {
+     "id": "reflect-28",
+     "l": "reflect",
+     "f": "What must a proposed action explain?",
+     "b": "What will be done, how and when"
+    },
+    {
+     "id": "reflect-29",
+     "l": "reflect",
+     "f": "What is insight in the portfolio criteria?",
+     "b": "Understanding the reasons behind your strengths and areas for development by linking them to evidence"
+    },
+    {
+     "id": "reflect-30",
+     "l": "reflect",
+     "f": "What does Continuous Action on Feedback ask you to reflect on?",
+     "b": "Your formative exam"
+    }
+   ],
+   "questions": [
+    {
+     "id": "integrity-q1",
+     "l": "integrity",
+     "q": "Two students are told to work alone. They write the report together and each hand in a similar version. What is this?",
+     "a": "Collusion",
+     "x": [
+      "Plagiarism",
+      "Peer assistance",
+      "Using work twice",
+      "Proofreading"
+     ],
+     "why": "Collusion is unauthorised collaboration on work that should be independent."
+    },
+    {
+     "id": "integrity-q2",
+     "l": "integrity",
+     "q": "A student forgets to reference two sources. They didn't mean to. How will this be seen?",
+     "a": "As an offence, because intention doesn't matter",
+     "x": [
+      "As acceptable, because it was an accident",
+      "As acceptable if Turnitin shows under 10%",
+      "As cheating in an examination",
+      "As a proofreading issue only"
+     ],
+     "why": "Poor referencing is an offence whether you intended it or not."
+    },
+    {
+     "id": "integrity-q3",
+     "l": "integrity",
+     "q": "A student hands in part of an essay they already submitted for another module. What have they done?",
+     "a": "Used work twice, which is misconduct",
+     "x": [
+      "Nothing wrong, as it is their own work",
+      "Used informal assistance",
+      "Colluded with another student",
+      "Edited their work"
+     ],
+     "why": "It isn't fair to get credit twice, and Turnitin holds your earlier work."
+    },
+    {
+     "id": "integrity-q4",
+     "l": "integrity",
+     "q": "Which kind of help with a draft essay is allowed?",
+     "a": "A classmate comments on how clear the argument is",
+     "x": [
+      "A classmate rewrites the conclusion",
+      "A paid service corrects the grammar",
+      "A family member edits two paragraphs",
+      "A tutor corrects every spelling error"
+     ],
+     "why": "Peers may advise on content, logic and clarity, but must not write, edit or amend."
+    },
+    {
+     "id": "integrity-q5",
+     "l": "integrity",
+     "q": "A student copies one exact sentence from a journal article. What must they include?",
+     "a": "Quotation marks, a page number and a reference",
+     "x": [
+      "Only the author's name",
+      "Only a reference list entry",
+      "A Turnitin score of 0%",
+      "Permission from the module leader"
+     ],
+     "why": "Any use of exact wording needs quotation marks and a page number, plus the source in your reference list."
+    },
+    {
+     "id": "integrity-q6",
+     "l": "integrity",
+     "q": "A Turnitin report shows 20% similarity. What does this tell the marker?",
+     "a": "It needs interpreting, starting with whether the referencing is right",
+     "x": [
+      "The student has definitely plagiarised",
+      "The student must fail",
+      "20% of the facts are wrong",
+      "The work was written by AI"
+     ],
+     "why": "The percentage alone doesn't decide it. Markers use academic knowledge and experience to interpret the report."
+    },
+    {
+     "id": "integrity-q7",
+     "l": "integrity",
+     "q": "A brief says nothing about GenAI. A student uses it to explain a hard concept, then writes the essay themselves. What else must they do?",
+     "a": "Acknowledge that they used it",
+     "x": [
+      "Nothing, as the brief didn't mention it",
+      "Delete the conversation",
+      "Ask a paid proofreader to check it",
+      "Hand in the AI's answer as well as their own"
+     ],
+     "why": "Supportive use is allowed where the brief doesn't restrict it, but not acknowledging it is misconduct."
+    },
+    {
+     "id": "integrity-q8",
+     "l": "integrity",
+     "q": "What is the best reason academic integrity matters in dentistry?",
+     "a": "Clinical decisions depend on honest learning",
+     "x": [
+      "It makes essays quicker to mark",
+      "It keeps similarity scores at 0%",
+      "It means group work isn't needed",
+      "It removes the need for exams"
+     ],
+     "why": "Dishonesty now undermines patient trust and safety later."
+    },
+    {
+     "id": "reflect-q1",
+     "l": "reflect",
+     "q": "Halfway through a procedure, a dentist realises the plan isn't working. They think it through and change their approach. What is this?",
+     "a": "Reflection-in-action",
+     "x": [
+      "Reflection-on-action",
+      "A reflective writing prompt",
+      "Peer assistance",
+      "Reporting"
+     ],
+     "why": "Reflection-in-action happens in real time, during a complex situation."
+    },
+    {
+     "id": "reflect-q2",
+     "l": "reflect",
+     "q": "A student writes: \"I'll do 20 practice SBAs every Friday afternoon for six weeks before the exam.\" What is this an example of?",
+     "a": "A proposed action",
+     "x": [
+      "An area for development",
+      "A strength",
+      "Feedback",
+      "Insight"
+     ],
+     "why": "It says what will be done, how and when."
+    },
+    {
+     "id": "reflect-q3",
+     "l": "reflect",
+     "q": "A reflection has two strengths, two areas for development and two actions for each, with when and how. It has no links to feedback or results. What grade does it fit?",
+     "a": "Met expectations",
+     "x": [
+      "Exceeds expectations",
+      "Just met",
+      "Not met",
+      "Not marked"
+     ],
+     "why": "Exceeding expectations also needs insight: linking feedback, teaching or results to the action plan."
+    },
+    {
+     "id": "reflect-q4",
+     "l": "reflect",
+     "q": "\"I felt panicked, because I had never seen this condition before.\" Which level of the School's model is this mainly?",
+     "a": "Feelings (relating)",
+     "x": [
+      "Evaluation",
+      "Future action",
+      "Description (reporting)",
+      "Reconstructing"
+     ],
+     "why": "This level asks what you were thinking or feeling, and whether it was new to you."
+    },
+    {
+     "id": "reflect-q5",
+     "l": "reflect",
+     "q": "A student's reflection describes the event in detail but never says what they'd do differently. What is missing?",
+     "a": "Future action",
+     "x": [
+      "Reporting",
+      "Description",
+      "A longer event",
+      "Someone else's opinion"
+     ],
+     "why": "Good reflective writing has a balance of the elements."
+    },
+    {
+     "id": "reflect-q6",
+     "l": "reflect",
+     "q": "Which statement shows linking?",
+     "a": "\"Feedback from my OSCE showed I needed better communication structure, so I chose it as an area for development.\"",
+     "x": [
+      "\"I am good at time management.\"",
+      "\"I will revise more.\"",
+      "\"The exam was hard.\"",
+      "\"I attended every lecture.\""
+     ],
+     "why": "Linking makes an explicit connection between evidence and a strength or area for development."
+    },
+    {
+     "id": "reflect-q7",
+     "l": "reflect",
+     "q": "A dental student regularly notices their assumptions about certain patients and works to limit the effect on care. Which GDC area does this show?",
+     "a": "Insight",
+     "x": [
+      "Technical skill",
+      "Leadership",
+      "Record keeping",
+      "Financial management"
+     ],
+     "why": "Recognising your own assumptions, biases and prejudices is part of insight."
+    }
+   ]
+  },
+  {
+   "id": "looking-after-you",
+   "name": "Looking after yourself",
+   "lectures": [
+    {
+     "id": "wellbeing",
+     "name": "Strategies for wellbeing",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Wellbeing is **more than the absence of ill health**.",
+        "Stress is a natural response. **Eustress** is good stress; **distress** is bad stress.",
+        "**Burnout** comes from chronic workplace stress that hasn't been managed: exhaustion, distance or cynicism, and reduced effectiveness."
+       ]
+      },
+      {
+       "title": "What wellbeing is",
+       "table": {
+        "head": [
+         "Source",
+         "Definition"
+        ],
+        "rows": [
+         [
+          "WHO, 2025",
+          "A **positive state** for individuals and societies, including quality of life and being able to contribute with a sense of meaning and purpose"
+         ],
+         [
+          "ONS, 2019",
+          "Societal and personal wellbeing, looking at health, relationships, education and skills, what we do, where we live, finances and the environment"
+         ],
+         [
+          "NHS England, 2022",
+          "Not just the absence of ill health: positive emotions, feeling that what you do is meaningful, and life satisfaction"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Why it matters in dentistry",
+       "points": [
+        "Nearly **50%** of dentists say the stress in their job is more than they can cope with. (BDA, 2025)",
+        "In a 2025 UK survey, 61% of dental professionals had high emotional exhaustion. In another, 63% often felt burnt out and exhausted.",
+        "High stress in dental students is linked to impaired **professional judgement**, higher risk of **substance abuse** and leaving the course early."
+       ],
+       "table": {
+        "head": [
+         "Dental students",
+         "Figure"
+        ],
+        "rows": [
+         [
+          "Experience burnout (GDC, 2021)",
+          "57.8%"
+         ],
+         [
+          "Show psychological distress (GDC, 2021)",
+          "50.2%"
+         ],
+         [
+          "Report suicidal thoughts (GDC, 2021)",
+          "16%"
+         ],
+         [
+          "Experience burnout (2026 systematic review)",
+          "About 1 in 4"
+         ],
+         [
+          "Significant stress during training (UK studies)",
+          "About half"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Key stressors in dentistry",
+       "table": {
+        "head": [
+         "Group",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Regulation and litigation",
+          "Fear of complaints, legal action and investigations"
+         ],
+         [
+          "Working conditions",
+          "Heavy workload, time pressure, few breaks, long hours"
+         ],
+         [
+          "NHS and systems",
+          "Contract targets, bureaucracy, uncertainty about NHS dentistry"
+         ],
+         [
+          "Financial",
+          "Practice profitability, job security"
+         ],
+         [
+          "Clinical",
+          "Anxious or complex patients, fear of mistakes and complications"
+         ],
+         [
+          "COVID-19",
+          "Health concerns, financial insecurity, new guidance"
+         ],
+         [
+          "Personal and social",
+          "Perfectionism, fear of failure, isolation, stigma of not coping, negative media"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "What stress is",
+       "points": [
+        "A state of **worry or mental tension** caused by a difficult situation. It is a natural response that prompts us to deal with challenges and threats. (WHO, 2023)",
+        "Everyone has some stress. **How we respond** makes the difference to wellbeing.",
+        "Another definition: negative physical and psychological responses when people see threats to their wellbeing that they may be **unable to meet**. (McIlveen and Gross, 1997)"
+       ],
+       "table": {
+        "head": [
+         "Eustress",
+         "Distress"
+        ],
+        "rows": [
+         [
+          "Good stress (\"eu\" is Greek for good)",
+          "Bad stress"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "The Chimp Model",
+       "points": [
+        "The chimp stands for the **amygdala**, linked to **fight, flight or freeze**.",
+        "When a stressor appears, the emotional brain is activated first, then the thinking brain.",
+        "It evolved to escape real threats. Today the threats are social media, fear of litigation, demanding patients, money and assignments.",
+        "If the chimp is in charge you may act on impulse. **Feed the computer with coping strategies** to keep it in check."
+       ],
+       "table": {
+        "head": [
+         "Part",
+         "What it does"
+        ],
+        "rows": [
+         [
+          "Human",
+          "Works with facts and truth. Logical, rational, solution-focused"
+         ],
+         [
+          "Chimp",
+          "Works on impulse. Emotional and irrational, and you can't control it"
+         ],
+         [
+          "Computer",
+          "A memory bank of experiences, beliefs and habits that both use to help decide"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Long-term stress",
+       "points": [
+        "Repeated overstimulation of the stress response is thought to affect **brain structure, cognitive ability and mental health**.",
+        "Under extreme stress the amygdala becomes **hyperreactive** and may change in size."
+       ],
+       "table": {
+        "head": [
+         "Brain part",
+         "Effect of the stress hormone **cortisol**"
+        ],
+        "rows": [
+         [
+          "Prefrontal cortex",
+          "Fewer and altered connections. Harder to regulate thoughts, emotions and behaviour"
+         ],
+         [
+          "Hippocampus",
+          "Fewer connections, fewer new neurons, smaller volume. Harder to remember and store new learning"
+         ],
+         [
+          "Amygdala",
+          "Altered connections and volume. A hyperreactive stress response"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "The vicious cycle",
+       "points": [
+        "It starts with a **situation**. Stress then affects how we **think, feel (emotionally and physically) and behave**, and each one feeds the others."
+       ],
+       "table": {
+        "head": [
+         "Physical",
+         "Emotional",
+         "Behavioural",
+         "Cognitive"
+        ],
+        "rows": [
+         [
+          "Difficulty breathing, panic attacks, chest pain, high blood pressure",
+          "Irritable, angry, impatient, wound up",
+          "Snapping at people, crying or feeling tearful",
+          "Overthinking, racing thoughts"
+         ],
+         [
+          "Sleep problems, fatigue",
+          "Overwhelmed or over-burdened",
+          "**Grinding teeth or clenching the jaw**",
+          "Unable to focus"
+         ],
+         [
+          "Muscle aches, headaches, sore eyes or blurred eyesight",
+          "Anxious, nervous or afraid",
+          "Biting nails, picking or scratching skin",
+          "Difficulty deciding, avoiding decisions"
+         ],
+         [
+          "Indigestion, constipation, diarrhoea, feeling sick or dizzy",
+          "A sense of dread",
+          "Eating, drinking, smoking or spending too much",
+          "Forgetfulness"
+         ],
+         [
+          "Weight change, rashes, sweating, changes to periods, existing health problems getting worse",
+          "Worried, tense, lonely or neglected",
+          "Withdrawing, avoiding, restlessness, too much or too little exercise",
+          "Constant worry, pessimism, paranoia, jumping between thoughts"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Burnout",
+       "points": [
+        "An **occupational syndrome** from chronic workplace stress that has not been successfully managed. (WHO)"
+       ],
+       "steps": [
+        "Emotional exhaustion",
+        "Increased mental distance from work, or cynicism",
+        "Reduced professional effectiveness"
+       ]
+      },
+      {
+       "title": "Resilience",
+       "points": [
+        "The capacity to handle difficult times **and** to respond flexibly.",
+        "Psychological resilience can protect you from the effects of stress and help you regain a sense of control. (Southwick and Charney, 2018)",
+        "Stress may even help **build** resilience, because it comes from meaningful activities. (Harris, 2017)",
+        "**Workable Ranges Model** (Rose, 2018): aim to \"stay in the green\"."
+       ]
+      },
+      {
+       "title": "The stress bucket",
+       "points": [
+        "Stressors rain into the bucket: money and the cost of living, poor sleep, workload, career, family and relationships, conflict, ill health, housing, social media, climate change and politics.",
+        "**Healthy coping** is a working tap that lets the water out.",
+        "**Unhealthy coping** is a tap that pours the water back in."
+       ]
+      },
+      {
+       "title": "Moving to dental school",
+       "points": [
+        "Common challenges: new expectations, organisation, time for yourself, living alone or with flatmates, commuting, money, homesickness, balancing study with fun and preparing for failure."
+       ]
+      },
+      {
+       "title": "Strategies that help",
+       "points": [
+        "**CBT** (Cognitive Behaviour Therapy) is an evidence-based approach. It looks for alternative thoughts, images and behaviours, which changes how you feel.",
+        "**Square breathing**: breathe in for 4, hold for 4, breathe out for 4, hold for 4. If you have asthma, check with your doctor first."
+       ],
+       "table": {
+        "head": [
+         "STOPP",
+         "What to do"
+        ],
+        "rows": [
+         [
+          "Stop",
+          "Notice the distressing thought, image, memory or trigger"
+         ],
+         [
+          "Take a breath",
+          "Breathe in through the nose and out through the mouth"
+         ],
+         [
+          "Observe",
+          "What am I reacting to? Notice feelings, images, thoughts and body sensations"
+         ],
+         [
+          "Perspective",
+          "Pull back. What is the bigger picture?"
+         ],
+         [
+          "Practise",
+          "Do what works. What is the best thing to do right now?"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Looking after yourself",
+       "points": [
+        "Many causes of stress are **structural**, not just individual."
+       ],
+       "table": {
+        "head": [
+         "Area",
+         "What to do"
+        ],
+        "rows": [
+         [
+          "Rest",
+          "A regular bedtime routine, relaxation and 15 minutes of \"me time\""
+         ],
+         [
+          "Movement",
+          "150 minutes of moderate aerobic activity a week (ages 19–64)"
+         ],
+         [
+          "Food",
+          "Cook from scratch, 5 fruit and veg a day, less sugar and processed food, eat with others"
+         ],
+         [
+          "Fluids",
+          "6–8 glasses of water a day. No more than 2 coffees and 4 teas, and no caffeine after 6 pm"
+         ],
+         [
+          "Alcohol and smoking",
+          "No more than 14 units of alcohol a week. Stop smoking"
+         ],
+         [
+          "Weekly habits",
+          "Devices off 30–60 minutes before bed, walk outside, see people, volunteer or learn something"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Where to get support",
+       "points": [
+        "**Student Support Team**: first contact for any problem affecting your studies, such as health, personal or money problems.",
+        "**Pastoral Care and Wellbeing Advisor**: mental health, bereavement, homesickness and stress.",
+        "**Student Counselling and Wellbeing**: free, confidential one-to-one support, groups and workshops.",
+        "**Disability**: the School Disability Contact works with Disability Services.",
+        "**Academic**: your Academic Personal Tutor, module leads, and Denstudy for study skills.",
+        "Tell the School early about any disability, caring responsibilities or health issues, so adjustments can be explored."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "study-1",
+     "name": "Sleep, stress, food and exercise",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Young adults need **7–9 hours** of sleep. Sleep moves memories from short-term to long-term storage.",
+        "The brain is about **2% of body weight** but uses about **20% of the body's energy**.",
+        "Caffeine makes tired people **faster, not more accurate**, and can cause a hand tremor."
+       ]
+      },
+      {
+       "title": "Why sleep matters",
+       "points": [
+        "Sleep is an **active process**: the brain repairs, reorganises and strengthens neural connections.",
+        "Memories move from **short-term to long-term** storage. This strengthening is called **consolidation**.",
+        "It helps you form new insights and associations."
+       ]
+      },
+      {
+       "title": "Poor sleep",
+       "points": [
+        "Even **one week of under 6 hours** a night can change gene expression linked to metabolism, immune function and stress.",
+        "**5 hours a night for a week** reduces mood, attention, working memory and executive function.",
+        "Poor sleep is linked with lower grades, more absences and higher stress.",
+        "**75%** of students feel tired at least once a week."
+       ]
+      },
+      {
+       "title": "Catching up at the weekend",
+       "points": [
+        "It does **not** fully restore cognitive performance, especially sustained attention.",
+        "Irregular sleep disrupts the **circadian rhythm** and causes **social jet lag**: a mismatch between your biological clock and your social obligations.",
+        "Social jet lag is linked to worse mood, poorer focus and long-term risks such as depression, obesity and cardiovascular disease.",
+        "More regular sleep goes with **higher grades**."
+       ]
+      },
+      {
+       "title": "Sleep hygiene",
+       "steps": [
+        "Keep a consistent sleep schedule",
+        "Make the room dark, cool and quiet",
+        "Limit screens before bed",
+        "Use the bed only for rest and calm activities",
+        "Avoid all-nighters",
+        "Nap for 20–30 minutes, not late in the day",
+        "Exercise regularly, but not right before bed",
+        "Avoid caffeine, alcohol and large meals near bedtime",
+        "Have a relaxing pre-sleep routine",
+        "Track your sleep with a diary or app"
+       ]
+      },
+      {
+       "title": "The stress response",
+       "points": [
+        "Short-term stress boosts alertness and motivation.",
+        "Stress becomes harmful when there isn't enough **recovery time**, leading to chronic stress or burnout.",
+        "Many wellbeing books oversimplify cortisol, and some ideas have been taken over by \"junk science\". Follow what you're taught in the clinical medical sciences."
+       ],
+       "table": {
+        "head": [
+         "SAM pathway",
+         "HPA axis"
+        ],
+        "rows": [
+         [
+          "Sympathetic adrenal medullary",
+          "Hypothalamic pituitary adrenal"
+         ],
+         [
+          "Immediate: fight, flight and freeze",
+          "Slower: cortisol takes about 20 minutes to peak"
+         ],
+         [
+          "",
+          "Releases **cortisol** from the adrenal cortex"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Signs of burnout",
+       "points": [
+        "Emotional exhaustion",
+        "Negative or detached attitude to work",
+        "Low motivation and productivity",
+        "Headaches or stomach problems",
+        "Difficulty concentrating, irritability",
+        "Sleep problems"
+       ]
+      },
+      {
+       "title": "Managing stress",
+       "table": {
+        "head": [
+         "External strategies",
+         "Internal strategies"
+        ],
+        "rows": [
+         [
+          "Time management and realistic goals",
+          "Supportive social networks"
+         ],
+         [
+          "Reassess your workload when life changes",
+          "Join clubs or groups"
+         ],
+         [
+          "Regular exercise",
+          "Take breaks and do things you find relaxing"
+         ],
+         [
+          "Consistent sleep",
+          "A positive outlook, such as gratitude practices"
+         ],
+         [
+          "Proper nutrition",
+          "Giving and volunteering"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Food for the brain",
+       "points": [
+        "**Breakfast** is linked to better attention and academic performance.",
+        "Fasting for 3–48 hours can reduce cognitive function for a while.",
+        "Large meals, or meals high in fat, sugar or carbohydrate, cause drowsiness afterwards. Eat balanced meals with fibre, protein and healthy fats, stay hydrated and walk after eating."
+       ],
+       "table": {
+        "head": [
+         "Part",
+         "Good sources",
+         "Why"
+        ],
+        "rows": [
+         [
+          "Carbohydrates and glucose",
+          "Whole grains",
+          "Glucose is the brain's main fuel. Whole grains give steady energy"
+         ],
+         [
+          "Protein",
+          "Lean meat, eggs, beans, nuts, dairy",
+          "Part of a balanced diet"
+         ],
+         [
+          "Healthy fats",
+          "Nuts, olive oil, avocado, fish, chia and flax seeds, walnuts",
+          "Part of a balanced diet"
+         ],
+         [
+          "Vitamins and minerals",
+          "A balanced diet, multivitamins",
+          "Part of a balanced diet"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Eating well on a budget",
+       "points": [
+        "Plan meals weekly, use discount apps, buy staples in bulk, choose seasonal produce, cut down on meat, cook at home, use leftovers, and freeze meals."
+       ]
+      },
+      {
+       "title": "Water",
+       "points": [
+        "Even **2% dehydration** reduces attention and memory.",
+        "Keep a bottle handy, drink small amounts often, and eat fruit and vegetables."
+       ]
+      },
+      {
+       "title": "Caffeine",
+       "points": [
+        "Safe limit: **400 mg a day** or less, **200 mg** or less if pregnant."
+       ],
+       "table": {
+        "head": [
+         "Benefits",
+         "Limits and risks"
+        ],
+        "rows": [
+         [
+          "Improves alertness, attention and short-term focus",
+          "Doesn't replace sleep"
+         ],
+         [
+          "Over 90% of students have it daily",
+          "Jitteriness, anxiety or dependence"
+         ],
+         [
+          "Best in the morning or early afternoon",
+          "Withdrawal: headaches, tiredness, irritability"
+         ],
+         [
+          "Peaks about 30 minutes after intake",
+          "Reduces sleep quality: avoid within 8 hours of bed"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Caffeine and clinical work",
+       "points": [
+        "It brings tired people's **speed** back to normal, and can improve muscle endurance and strength.",
+        "It does **not** lower their error rate. They make the same mistakes, faster.",
+        "**Tremor depends on the dose**: 2.5 mg/kg may cause a fine hand tremor, and 5 mg/kg makes dexterity worse."
+       ],
+       "remember": "Tired clinicians on caffeine may feel falsely confident: they work faster but still make more errors."
+      },
+      {
+       "title": "Exercise",
+       "points": [
+        "It improves memory, attention and executive function, helps form new nerve cells and strengthens neural connections.",
+        "Fit it in with sports teams, campus gyms, home workouts, classes, walking or cycling to campus, or exercise in study breaks."
+       ],
+       "table": {
+        "head": [
+         "Type",
+         "Effect"
+        ],
+        "rows": [
+         [
+          "Regular aerobic exercise",
+          "Increases brain capacity for executive function and working memory. Best for focus"
+         ],
+         [
+          "20–30 minutes of aerobic exercise",
+          "Boosts attention and cognitive flexibility"
+         ],
+         [
+          "Even 9 minutes of moderate activity",
+          "Improves cognitive performance"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "wellbeing-1",
+     "l": "wellbeing",
+     "f": "How does the WHO describe wellbeing?",
+     "b": "A positive state for individuals and societies, including quality of life and a sense of meaning and purpose"
+    },
+    {
+     "id": "wellbeing-2",
+     "l": "wellbeing",
+     "f": "Is wellbeing just the absence of ill health?",
+     "b": "No, it includes how people feel about themselves and their lives"
+    },
+    {
+     "id": "wellbeing-3",
+     "l": "wellbeing",
+     "f": "What share of dentists say job stress exceeds their ability to cope?",
+     "b": "Nearly 50%"
+    },
+    {
+     "id": "wellbeing-4",
+     "l": "wellbeing",
+     "f": "In the GDC's 2021 figures, what percentage of dental students experienced burnout?",
+     "b": "57.8%"
+    },
+    {
+     "id": "wellbeing-5",
+     "l": "wellbeing",
+     "f": "In the GDC's 2021 figures, what percentage of dental students showed psychological distress?",
+     "b": "50.2%"
+    },
+    {
+     "id": "wellbeing-6",
+     "l": "wellbeing",
+     "f": "In the GDC's 2021 figures, what percentage of dental students reported suicidal thoughts?",
+     "b": "16%"
+    },
+    {
+     "id": "wellbeing-7",
+     "l": "wellbeing",
+     "f": "In a 2026 systematic review, about how many dental students experience burnout?",
+     "b": "About 1 in 4"
+    },
+    {
+     "id": "wellbeing-8",
+     "l": "wellbeing",
+     "f": "What three things is high stress in dental students linked to?",
+     "b": "Impaired professional judgement, risk of substance abuse, leaving the course early"
+    },
+    {
+     "id": "wellbeing-9",
+     "l": "wellbeing",
+     "f": "How does the WHO define stress?",
+     "b": "A state of worry or mental tension caused by a difficult situation"
+    },
+    {
+     "id": "wellbeing-10",
+     "l": "wellbeing",
+     "f": "What is eustress?",
+     "b": "Good stress"
+    },
+    {
+     "id": "wellbeing-11",
+     "l": "wellbeing",
+     "f": "What is distress?",
+     "b": "Bad stress"
+    },
+    {
+     "id": "wellbeing-12",
+     "l": "wellbeing",
+     "f": "Who came up with eustress and distress?",
+     "b": "Hans Selye"
+    },
+    {
+     "id": "wellbeing-13",
+     "l": "wellbeing",
+     "f": "In the Chimp Model, what does the Human do?",
+     "b": "Uses facts, logic and rational thinking"
+    },
+    {
+     "id": "wellbeing-14",
+     "l": "wellbeing",
+     "f": "In the Chimp Model, what does the Chimp do?",
+     "b": "Acts on impulse and emotion, outside your control"
+    },
+    {
+     "id": "wellbeing-15",
+     "l": "wellbeing",
+     "f": "In the Chimp Model, what is the Computer?",
+     "b": "A memory bank of experiences, beliefs and habits"
+    },
+    {
+     "id": "wellbeing-16",
+     "l": "wellbeing",
+     "f": "Which brain part does the Chimp represent?",
+     "b": "The amygdala"
+    },
+    {
+     "id": "wellbeing-17",
+     "l": "wellbeing",
+     "f": "Which response is the amygdala linked to?",
+     "b": "Fight, flight or freeze"
+    },
+    {
+     "id": "wellbeing-18",
+     "l": "wellbeing",
+     "f": "In the Chimp Model, what do you \"feed\" the Computer with?",
+     "b": "Coping strategies"
+    },
+    {
+     "id": "wellbeing-19",
+     "l": "wellbeing",
+     "f": "What may happen to the amygdala under extreme stress?",
+     "b": "It becomes hyperreactive and may change in size"
+    },
+    {
+     "id": "wellbeing-20",
+     "l": "wellbeing",
+     "f": "What three things can long-term stress affect?",
+     "b": "Brain structure, cognitive ability and mental health"
+    },
+    {
+     "id": "wellbeing-21",
+     "l": "wellbeing",
+     "f": "Which hormone is the stress hormone in long-term stress?",
+     "b": "Cortisol"
+    },
+    {
+     "id": "wellbeing-22",
+     "l": "wellbeing",
+     "f": "How can long-term stress affect the prefrontal cortex?",
+     "b": "Fewer connections, so it's harder to regulate thoughts, emotions and behaviour"
+    },
+    {
+     "id": "wellbeing-23",
+     "l": "wellbeing",
+     "f": "How can long-term stress affect the hippocampus?",
+     "b": "Smaller volume and fewer new neurons, so it's harder to store new learning"
+    },
+    {
+     "id": "wellbeing-24",
+     "l": "wellbeing",
+     "f": "What does the vicious cycle of stress link together?",
+     "b": "Thoughts, feelings (emotional and physical) and behaviours"
+    },
+    {
+     "id": "wellbeing-25",
+     "l": "wellbeing",
+     "f": "Which behavioural sign of stress could a dentist see in a patient's mouth?",
+     "b": "Teeth grinding or jaw clenching"
+    },
+    {
+     "id": "wellbeing-26",
+     "l": "wellbeing",
+     "f": "Is forgetfulness a physical, emotional, behavioural or cognitive sign of stress?",
+     "b": "Cognitive"
+    },
+    {
+     "id": "wellbeing-27",
+     "l": "wellbeing",
+     "f": "Is a sense of dread a physical, emotional, behavioural or cognitive sign of stress?",
+     "b": "Emotional"
+    },
+    {
+     "id": "wellbeing-28",
+     "l": "wellbeing",
+     "f": "Is withdrawing from people a physical, emotional, behavioural or cognitive sign of stress?",
+     "b": "Behavioural"
+    },
+    {
+     "id": "wellbeing-29",
+     "l": "wellbeing",
+     "f": "Is fatigue a physical, emotional, behavioural or cognitive sign of stress?",
+     "b": "Physical"
+    },
+    {
+     "id": "wellbeing-30",
+     "l": "wellbeing",
+     "f": "How does the WHO define burnout?",
+     "b": "An occupational syndrome from chronic workplace stress that has not been successfully managed"
+    },
+    {
+     "id": "wellbeing-31",
+     "l": "wellbeing",
+     "f": "What are the three features of burnout?",
+     "b": "Emotional exhaustion, mental distance or cynicism about work, reduced professional effectiveness"
+    },
+    {
+     "id": "wellbeing-32",
+     "l": "wellbeing",
+     "f": "What is resilience?",
+     "b": "The capacity to handle difficult times and respond flexibly"
+    },
+    {
+     "id": "wellbeing-33",
+     "l": "wellbeing",
+     "f": "In the stress bucket, what does healthy coping do?",
+     "b": "Lets the water (stress) out"
+    },
+    {
+     "id": "wellbeing-34",
+     "l": "wellbeing",
+     "f": "In the stress bucket, what does unhealthy coping do?",
+     "b": "Puts the water back in"
+    },
+    {
+     "id": "wellbeing-35",
+     "l": "wellbeing",
+     "f": "What does CBT stand for?",
+     "b": "Cognitive Behaviour Therapy"
+    },
+    {
+     "id": "wellbeing-36",
+     "l": "wellbeing",
+     "f": "What does CBT try to change?",
+     "b": "Thoughts, images and behaviours, so feelings change"
+    },
+    {
+     "id": "wellbeing-37",
+     "l": "wellbeing",
+     "f": "What does STOPP stand for?",
+     "b": "Stop, Take a breath, Observe, Perspective, Practise what works"
+    },
+    {
+     "id": "wellbeing-38",
+     "l": "wellbeing",
+     "f": "How does square breathing work?",
+     "b": "Breathe in for 4, hold for 4, breathe out for 4, hold for 4"
+    },
+    {
+     "id": "wellbeing-39",
+     "l": "wellbeing",
+     "f": "How much moderate aerobic activity is advised each week for ages 19–64?",
+     "b": "150 minutes"
+    },
+    {
+     "id": "wellbeing-40",
+     "l": "wellbeing",
+     "f": "How long before bed should devices go off?",
+     "b": "30–60 minutes"
+    },
+    {
+     "id": "wellbeing-41",
+     "l": "wellbeing",
+     "f": "What is the weekly alcohol limit on the self-care guide?",
+     "b": "14 units"
+    },
+    {
+     "id": "wellbeing-42",
+     "l": "wellbeing",
+     "f": "Who is your first contact for a problem affecting your studies?",
+     "b": "The Student Support Team"
+    },
+    {
+     "id": "wellbeing-43",
+     "l": "wellbeing",
+     "f": "Who should you see about bereavement or homesickness?",
+     "b": "The Pastoral Care and Wellbeing Advisor"
+    },
+    {
+     "id": "wellbeing-44",
+     "l": "wellbeing",
+     "f": "Are all sources of stress individual?",
+     "b": "No, many are structural"
+    },
+    {
+     "id": "wellbeing-45",
+     "l": "wellbeing",
+     "f": "How might stress help build resilience?",
+     "b": "It comes from meaningful activities, so it can act as a coping mechanism"
+    },
+    {
+     "id": "study-1-1",
+     "l": "study-1",
+     "f": "How many hours of sleep do young adults typically need?",
+     "b": "7–9 hours a night"
+    },
+    {
+     "id": "study-1-2",
+     "l": "study-1",
+     "f": "What happens to memories during sleep?",
+     "b": "They move from short-term to long-term storage"
+    },
+    {
+     "id": "study-1-3",
+     "l": "study-1",
+     "f": "What is consolidation?",
+     "b": "The strengthening of memories"
+    },
+    {
+     "id": "study-1-4",
+     "l": "study-1",
+     "f": "What can one week of under 6 hours' sleep a night change?",
+     "b": "Gene expression linked to metabolism, immune function and stress"
+    },
+    {
+     "id": "study-1-5",
+     "l": "study-1",
+     "f": "What percentage of students feel tired at least once a week?",
+     "b": "75%"
+    },
+    {
+     "id": "study-1-6",
+     "l": "study-1",
+     "f": "Which four things are reduced by a week of 5 hours' sleep a night?",
+     "b": "Mood, attention, working memory and executive function"
+    },
+    {
+     "id": "study-1-7",
+     "l": "study-1",
+     "f": "Does weekend catch-up sleep fully restore performance?",
+     "b": "No, especially not sustained attention"
+    },
+    {
+     "id": "study-1-8",
+     "l": "study-1",
+     "f": "What is social jet lag?",
+     "b": "A mismatch between your biological clock and your social obligations"
+    },
+    {
+     "id": "study-1-9",
+     "l": "study-1",
+     "f": "How long should a nap be?",
+     "b": "20–30 minutes, and not late in the day"
+    },
+    {
+     "id": "study-1-10",
+     "l": "study-1",
+     "f": "What should the bedroom be like for good sleep?",
+     "b": "Dark, cool and quiet"
+    },
+    {
+     "id": "study-1-11",
+     "l": "study-1",
+     "f": "What does SAM stand for in the stress response?",
+     "b": "Sympathetic adrenal medullary"
+    },
+    {
+     "id": "study-1-12",
+     "l": "study-1",
+     "f": "What does HPA stand for?",
+     "b": "Hypothalamic pituitary adrenal"
+    },
+    {
+     "id": "study-1-13",
+     "l": "study-1",
+     "f": "Which stress pathway causes the immediate fight, flight or freeze response?",
+     "b": "The SAM pathway"
+    },
+    {
+     "id": "study-1-14",
+     "l": "study-1",
+     "f": "Which stress pathway releases cortisol?",
+     "b": "The HPA axis"
+    },
+    {
+     "id": "study-1-15",
+     "l": "study-1",
+     "f": "Where is cortisol released from?",
+     "b": "The adrenal cortex"
+    },
+    {
+     "id": "study-1-16",
+     "l": "study-1",
+     "f": "About how long after a stressor does cortisol peak?",
+     "b": "20 minutes"
+    },
+    {
+     "id": "study-1-17",
+     "l": "study-1",
+     "f": "When does stress become harmful?",
+     "b": "When there isn't enough recovery time"
+    },
+    {
+     "id": "study-1-18",
+     "l": "study-1",
+     "f": "Is time management an external or internal strategy for stress?",
+     "b": "External"
+    },
+    {
+     "id": "study-1-19",
+     "l": "study-1",
+     "f": "Is having a supportive social network an external or internal strategy for stress?",
+     "b": "Internal"
+    },
+    {
+     "id": "study-1-20",
+     "l": "study-1",
+     "f": "How much of body weight is the brain?",
+     "b": "About 2%"
+    },
+    {
+     "id": "study-1-21",
+     "l": "study-1",
+     "f": "How much of the body's energy does the brain use?",
+     "b": "About 20%"
+    },
+    {
+     "id": "study-1-22",
+     "l": "study-1",
+     "f": "What is the brain's main fuel?",
+     "b": "Glucose from carbohydrates"
+    },
+    {
+     "id": "study-1-23",
+     "l": "study-1",
+     "f": "Which carbohydrates give steady energy?",
+     "b": "Whole grains"
+    },
+    {
+     "id": "study-1-24",
+     "l": "study-1",
+     "f": "How long can short-term fasting last before it may reduce cognitive function?",
+     "b": "3–48 hours"
+    },
+    {
+     "id": "study-1-25",
+     "l": "study-1",
+     "f": "What level of dehydration reduces attention and memory?",
+     "b": "2%"
+    },
+    {
+     "id": "study-1-26",
+     "l": "study-1",
+     "f": "How soon after intake does caffeine peak?",
+     "b": "About 30 minutes"
+    },
+    {
+     "id": "study-1-27",
+     "l": "study-1",
+     "f": "How long before bed should you stop caffeine?",
+     "b": "At least 8 hours"
+    },
+    {
+     "id": "study-1-28",
+     "l": "study-1",
+     "f": "What is the safe daily limit for caffeine?",
+     "b": "400 mg"
+    },
+    {
+     "id": "study-1-29",
+     "l": "study-1",
+     "f": "What is the safe daily limit for caffeine in pregnancy?",
+     "b": "200 mg"
+    },
+    {
+     "id": "study-1-30",
+     "l": "study-1",
+     "f": "What dose of caffeine may cause a fine hand tremor?",
+     "b": "2.5 mg/kg"
+    },
+    {
+     "id": "study-1-31",
+     "l": "study-1",
+     "f": "What does 5 mg/kg of caffeine do to dexterity?",
+     "b": "Makes it worse"
+    },
+    {
+     "id": "study-1-32",
+     "l": "study-1",
+     "f": "Does caffeine reduce the error rate in tired clinicians?",
+     "b": "No"
+    },
+    {
+     "id": "study-1-33",
+     "l": "study-1",
+     "f": "What does caffeine restore in sleep-deprived people doing tasks?",
+     "b": "Speed of completing the task"
+    },
+    {
+     "id": "study-1-34",
+     "l": "study-1",
+     "f": "How long must moderate activity last to improve cognitive performance?",
+     "b": "Even 9 minutes"
+    },
+    {
+     "id": "study-1-35",
+     "l": "study-1",
+     "f": "Which type of exercise is best for focus?",
+     "b": "Aerobic"
+    },
+    {
+     "id": "study-1-36",
+     "l": "study-1",
+     "f": "How much aerobic exercise boosts attention and cognitive flexibility?",
+     "b": "20–30 minutes"
+    }
+   ],
+   "questions": [
+    {
+     "id": "wellbeing-q1",
+     "l": "wellbeing",
+     "q": "A dentist feels exhausted, detached from work and less effective after months of unmanaged pressure. Which term fits best?",
+     "a": "Burnout",
+     "x": [
+      "Eustress",
+      "Resilience",
+      "Panic attack",
+      "The vicious cycle"
+     ],
+     "why": "Burnout has three features: exhaustion, mental distance or cynicism, and reduced effectiveness."
+    },
+    {
+     "id": "wellbeing-q2",
+     "l": "wellbeing",
+     "q": "A student feels a buzz of pressure before a presentation, which helps them prepare and perform well. What is this?",
+     "a": "Eustress",
+     "x": [
+      "Distress",
+      "Burnout",
+      "Chronic stress",
+      "Cynicism"
+     ],
+     "why": "Eustress is good stress."
+    },
+    {
+     "id": "wellbeing-q3",
+     "l": "wellbeing",
+     "q": "A patient complains and the dentist wants to snap back at once. In the Chimp Model, what is in charge?",
+     "a": "The Chimp",
+     "x": [
+      "The Human",
+      "The Computer",
+      "The memory bank",
+      "The logical brain"
+     ],
+     "why": "The Chimp is impulsive and emotional, and is activated before the Human."
+    },
+    {
+     "id": "wellbeing-q4",
+     "l": "wellbeing",
+     "q": "In the Chimp Model, what is the best way to stop the Chimp taking over?",
+     "a": "Feed the Computer with coping strategies",
+     "x": [
+      "Remove the Chimp completely",
+      "Stop the Human from thinking",
+      "Avoid every stressful situation",
+      "Stop using the Computer"
+     ],
+     "why": "You can't control the Chimp, but coping strategies stored in the Computer help keep it in check."
+    },
+    {
+     "id": "wellbeing-q5",
+     "l": "wellbeing",
+     "q": "A stressed student can't focus, overthinks and keeps forgetting things. What type of symptoms are these?",
+     "a": "Cognitive",
+     "x": [
+      "Physical",
+      "Emotional",
+      "Behavioural",
+      "Structural"
+     ],
+     "why": "Cognitive symptoms affect thinking: focus, memory, worry and decisions."
+    },
+    {
+     "id": "wellbeing-q6",
+     "l": "wellbeing",
+     "q": "A student copes with stress by drinking more alcohol. In the stress bucket model, what is happening?",
+     "a": "An unhealthy tap is pouring stress back into the bucket",
+     "x": [
+      "A healthy tap is letting stress out",
+      "The bucket is getting bigger",
+      "The stressors have stopped raining in",
+      "The bucket is empty"
+     ],
+     "why": "Unhealthy coping puts the water back in."
+    },
+    {
+     "id": "wellbeing-q7",
+     "l": "wellbeing",
+     "q": "During STOPP, a student asks \"What am I reacting to?\" Which step is this?",
+     "a": "Observe",
+     "x": [
+      "Stop",
+      "Take a breath",
+      "Perspective",
+      "Practise what works"
+     ],
+     "why": "Observe means noticing your thoughts, feelings, images and body sensations."
+    },
+    {
+     "id": "wellbeing-q8",
+     "l": "wellbeing",
+     "q": "Which best describes resilience?",
+     "a": "Handling difficult times and responding flexibly",
+     "x": [
+      "Never feeling any stress",
+      "Working longer without a break",
+      "Hiding stress from colleagues",
+      "Avoiding all challenges"
+     ],
+     "why": "It is both the capacity to cope and the ability to respond flexibly."
+    },
+    {
+     "id": "wellbeing-q9",
+     "l": "wellbeing",
+     "q": "A student has a long-term condition that may affect their exams. What does the School advise?",
+     "a": "Tell the Dentistry Student Support Team early",
+     "x": [
+      "Wait until after the exam",
+      "Tell only a friend",
+      "Tell the GDC first",
+      "Say nothing unless marks drop"
+     ],
+     "why": "The School asks students to raise health issues, disability and caring responsibilities proactively."
+    },
+    {
+     "id": "study-1-q1",
+     "l": "study-1",
+     "q": "A dental student has slept 4 hours and drinks a strong coffee before clinic. What is the main risk?",
+     "a": "They work faster but still make more mistakes",
+     "x": [
+      "They work slower and make fewer mistakes",
+      "Their error rate returns to normal",
+      "Their hand is steadier than usual",
+      "They no longer need sleep that night"
+     ],
+     "why": "Caffeine restores speed, not accuracy, and may cause a tremor and false confidence."
+    },
+    {
+     "id": "study-1-q2",
+     "l": "study-1",
+     "q": "A student sleeps 5 hours on weekdays and 11 at weekends. Which description fits best?",
+     "a": "Social jet lag, which weekend sleep doesn't fully fix",
+     "x": [
+      "Good sleep hygiene",
+      "Normal consolidation",
+      "A healthy circadian rhythm",
+      "Burnout"
+     ],
+     "why": "Irregular sleep disrupts the circadian rhythm. Catch-up doesn't fully restore sustained attention."
+    },
+    {
+     "id": "study-1-q3",
+     "l": "study-1",
+     "q": "Which part of the stress response is slower and releases cortisol?",
+     "a": "HPA axis",
+     "x": [
+      "SAM pathway",
+      "Fight or flight",
+      "Social jet lag",
+      "The sketchpad"
+     ],
+     "why": "The SAM pathway gives the immediate response. The HPA axis is slower."
+    },
+    {
+     "id": "study-1-q4",
+     "l": "study-1",
+     "q": "A student has a 15-minute gap between lectures and feels sleepy. What would help their attention most?",
+     "a": "A brisk walk",
+     "x": [
+      "An all-nighter to finish the work",
+      "A large, high-carbohydrate lunch",
+      "Scrolling on their phone",
+      "A nap late in the evening"
+     ],
+     "why": "Even 9 minutes of moderate activity improves cognitive performance."
+    },
+    {
+     "id": "study-1-q5",
+     "l": "study-1",
+     "q": "A student has a lecture straight after lunch and keeps falling asleep. Which change would help most?",
+     "a": "Eating a smaller, balanced meal and walking afterwards",
+     "x": [
+      "Eating a bigger meal with more sugar",
+      "Skipping water",
+      "Having a high-fat meal",
+      "Drinking alcohol with lunch"
+     ],
+     "why": "Large meals, and meals high in fat, sugar or carbohydrate, cause drowsiness afterwards."
+    },
+    {
+     "id": "study-1-q6",
+     "l": "study-1",
+     "q": "A student is pregnant and asks about caffeine. What is the safe limit given in the lecture?",
+     "a": "200 mg a day or less",
+     "x": [
+      "400 mg a day or less",
+      "600 mg a day or less",
+      "50 mg a day or less",
+      "There is no limit"
+     ],
+     "why": "The limit is 400 mg for most adults and 200 mg in pregnancy."
+    },
+    {
+     "id": "study-1-q7",
+     "l": "study-1",
+     "q": "Which of these is an internal strategy for managing stress?",
+     "a": "Maintaining a positive outlook",
+     "x": [
+      "Proper nutrition",
+      "Regular exercise",
+      "Reassessing the workload",
+      "Setting realistic goals"
+     ],
+     "why": "Internal strategies are about mental wellbeing, such as social support, breaks and gratitude."
+    }
+   ]
+  },
+  {
+   "id": "learning-well",
+   "name": "Learning well",
+   "lectures": [
+    {
+     "id": "study-2",
+     "name": "Memory and how you learn",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Memory needs **registration, storage and retrieval**. An exam tests **retrieval**.",
+        "Working memory is small. Lower the **bad** load so there is room for the **good** load.",
+        "The three core executive functions: **inhibitory control, working memory, cognitive flexibility**."
+       ]
+      },
+      {
+       "title": "Why use memory models?",
+       "points": [
+        "They come from the **cognitive revolution** of the 1950s and have been refined since.",
+        "They can't capture the full complexity of the brain, but they give a framework for recalling information, applying knowledge and solving problems."
+       ]
+      },
+      {
+       "title": "Three requirements for memory",
+       "table": {
+        "head": [
+         "Step",
+         "What it means"
+        ],
+        "rows": [
+         [
+          "Registration (encoding)",
+          "Input and selective attention"
+         ],
+         [
+          "Storage",
+          "The information is kept in memory"
+         ],
+         [
+          "Retrieval",
+          "Consciously getting it back"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Registration and retrieval",
+       "points": [
+        "**Context-dependent** retrieval: going back to the place helps you remember.",
+        "**State-dependent** retrieval: recalling something that angered you makes you angry again."
+       ],
+       "table": {
+        "head": [
+         "Registration type",
+         "What happens"
+        ],
+        "rows": [
+         [
+          "Acoustic",
+          "Signals become recognisable sounds"
+         ],
+         [
+          "Visual",
+          "A mental picture"
+         ],
+         [
+          "Semantic",
+          "Pictures or sounds become words"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "The multi-store model",
+       "points": [
+        "Atkinson and Shiffrin, 1960s: three stores.",
+        "Much of short-term memory is **displaced or decays**.",
+        "Long-term memories can suffer from **interference, decay or retrieval failure** (the \"tip of the tongue\")."
+       ],
+       "table": {
+        "head": [
+         "",
+         "Sensory memory",
+         "Short-term memory",
+         "Long-term memory"
+        ],
+        "rows": [
+         [
+          "Capacity",
+          "Everything coming in around you",
+          "7 bits of unrelated information (more with **chunking**)",
+          "Unlimited"
+         ],
+         [
+          "Duration",
+          "Up to 4 seconds",
+          "15–30 seconds (longer with **rehearsal**)",
+          "Seconds to years, possibly permanent"
+         ],
+         [
+          "Coding",
+          "Visual and echoic (echoic lasts 2–3 seconds longer)",
+          "Mainly acoustic, some semantic, visual possible",
+          "Semantic, visual, acoustic, olfactory and gustatory"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "The working memory model",
+       "points": [
+        "Short-term memory was developed into **working memory**, where reasoning and problem solving happen."
+       ],
+       "table": {
+        "head": [
+         "Part",
+         "Job"
+        ],
+        "rows": [
+         [
+          "Central executive",
+          "Coordinates attention and decision making"
+         ],
+         [
+          "Episodic buffer",
+          "Integrates information from the other parts and long-term memory"
+         ],
+         [
+          "Phonological loop",
+          "Your inner voice"
+         ],
+         [
+          "Visuospatial sketchpad",
+          "Creates images"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Types of long-term memory",
+       "points": [
+        "**Classical (Pavlovian) conditioning**: a strong response to a fear-evoking stimulus, learnt from experience, such as fear of the dentist.",
+        "**Operant conditioning**: behaviour reinforced by reward or punishment, such as checking your phone."
+       ],
+       "table": {
+        "head": [
+         "Type",
+         "Shown through",
+         "Includes"
+        ],
+        "rows": [
+         [
+          "Declarative: semantic",
+          "Knowledge",
+          "Facts, concepts, rules, languages"
+         ],
+         [
+          "Declarative: episodic",
+          "Experiences",
+          "Events, people, objects, time and place. Can change over time"
+         ],
+         [
+          "Non-declarative: procedural",
+          "Behaviour",
+          "Motor skills, sequence learning, mirror tracing, perceptual skills"
+         ],
+         [
+          "Non-declarative: conditioning",
+          "Behaviour",
+          "Classical and operant conditioning"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "From short-term to long-term",
+       "points": [
+        "18561939 is hard to remember, until you know Sigmund Freud was born in 1856 and died in 1939.",
+        "Look back at a lecture the next day and again at the end of the week, so it doesn't decay."
+       ],
+       "steps": [
+        "**Semantic coding**: link it to meaning by putting it into words.",
+        "**Maintenance rehearsal**: go back over it briefly and often.",
+        "**Elaborate rehearsal**: focus on meaning, not repetition."
+       ]
+      },
+      {
+       "title": "Learning clinical skills",
+       "points": [
+        "Timing, practice, duration and **sleep** affect procedural learning.",
+        "Practise with **feedback**, especially your weak spots, because mistakes that become automatic are hard to fix.",
+        "Start with the simplest skills and rehearse the steps in your mind.",
+        "Practise alone and in groups, reflect on your own and others' performance, and be patient with yourself."
+       ]
+      },
+      {
+       "title": "Better learning in general",
+       "points": [
+        "**Distributed** learning beats cramming for long-term recall.",
+        "**Meaningful** and **active, elaborated** learning beat rote learning.",
+        "Ideas practised in **different situations**, or linked to what you already know, are easier to recall and transfer.",
+        "Don't spend too long passively making revision materials."
+       ]
+      },
+      {
+       "title": "Executive functions",
+       "points": [
+        "Higher-order mental skills to plan, focus, regulate your behaviour and reach goals. Like the brain's control system."
+       ],
+       "table": {
+        "head": [
+         "Core function",
+         "What it does",
+         "Example with patients"
+        ],
+        "rows": [
+         [
+          "Inhibitory control",
+          "Holds back impulses, distractions and irrelevant information",
+          "Ignoring a patient's phone buzzing during a restoration"
+         ],
+         [
+          "Working memory",
+          "Holds and uses information for a short time",
+          "Remembering file sizes in a root canal without checking the chart"
+         ],
+         [
+          "Cognitive flexibility (set shifting)",
+          "Shifts attention, adapts, sees other viewpoints",
+          "Changing technique when a patient is unexpectedly sensitive"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Higher-order executive functions",
+       "points": [
+        "Being too optimistic about how long things take is a form of **cognitive bias**."
+       ],
+       "table": {
+        "head": [
+         "Function",
+         "What it is",
+         "With patients",
+         "When studying"
+        ],
+        "rows": [
+         [
+          "Planning and organisation",
+          "Set goals and structure tasks",
+          "Laying out instruments in the right order",
+          "Breaking a big assignment into smaller tasks"
+         ],
+         [
+          "Problem solving",
+          "Analyse, find solutions, adapt",
+          "Dealing with suction failure",
+          "Trying videos, examples or a classmate's help"
+         ],
+         [
+          "Decision making",
+          "Weigh risks and benefits",
+          "Is a carious tooth restorable?",
+          "Choosing action points for your portfolio"
+         ],
+         [
+          "Task initiation",
+          "Start without putting it off",
+          "Beginning a bad-news conversation promptly",
+          "\"Shut up and write\", then edit later"
+         ],
+         [
+          "Sustained attention",
+          "Keep up effort over time",
+          "Staying focused while observing a clinic",
+          "Following a 50-minute lecture"
+         ],
+         [
+          "Response inhibition",
+          "Resist urges",
+          "Not being defensive when a patient complains",
+          "Not checking your phone for a set time"
+         ],
+         [
+          "Emotional regulation",
+          "Manage emotions",
+          "Staying calm when a procedure gets hard",
+          "Handling frustration about grades"
+         ],
+         [
+          "Goal-directed persistence",
+          "Keep going despite setbacks",
+          "Working towards competency sign-offs",
+          "Carrying on revising after a tough topic"
+         ],
+         [
+          "Time management",
+          "Estimate and allocate time",
+          "Planning appointment length",
+          "Scheduling study between classes"
+         ],
+         [
+          "Metacognition",
+          "Reflect on your own thinking",
+          "Noticing you're using jargon and rephrasing",
+          "Checking if your study method works"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Cognitive load",
+       "points": [
+        "The mental effort used in **working memory** at any moment. If it goes over capacity, you lose focus, make mistakes and struggle to learn."
+       ],
+       "table": {
+        "head": [
+         "Type",
+         "What it is",
+         "What to do"
+        ],
+        "rows": [
+         [
+          "Germane (good)",
+          "Effort that builds understanding: explaining, practice questions, making connections",
+          "Maximise it"
+         ],
+         [
+          "Extraneous (bad)",
+          "Unnecessary effort: a buzzing phone, poor materials, noise, multitasking, busy notes",
+          "Minimise it"
+         ],
+         [
+          "Intrinsic (neutral)",
+          "The unavoidable effort of the task itself, like learning anatomy",
+          "Manage it: small steps, foundations first, gradual practice"
+         ]
+        ]
+       },
+       "remember": "In an exam, the main skill tested is retrieval. Then you use what you retrieve to solve the problem."
+      }
+     ]
+    },
+    {
+     "id": "study-3",
+     "name": "Attention, distraction and multitasking",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Attention spans haven't shrunk. Our **habits** have changed.",
+        "Focus is **top-down** (you choose it). Distraction is **bottom-up** (it's triggered).",
+        "Multitasking is really **task-switching**, and it makes learning worse."
+       ]
+      },
+      {
+       "title": "How attention works",
+       "points": [
+        "Attention **oscillates**, a bit like the stages of sleep. It isn't constant.",
+        "In a lecture, lapses become more frequent as time passes.",
+        "Exercise, diet, good sleep and cold exposure (even taking off a cardigan) can boost it."
+       ]
+      },
+      {
+       "title": "Are attention spans shrinking?",
+       "points": [
+        "There's **no evidence** that humans have shorter attention spans today, but people switch screens more often.",
+        "Possible reasons: a digital culture that expects instant replies, bite-sized content, and relying on technology for information.",
+        "Attention capacity develops through childhood and **peaks around age 43**.",
+        "Students who often multitask with several screens have more lapses and worse recall."
+       ],
+       "table": {
+        "head": [
+         "Year",
+         "Average time before switching screens"
+        ],
+        "rows": [
+         [
+          "2004",
+          "150 seconds"
+         ],
+         [
+          "2012",
+          "75 seconds"
+         ],
+         [
+          "2016",
+          "47 seconds"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "How habits shape attention",
+       "points": [
+        "Habits form through repeated behaviours reinforced by **dopamine** (conditioning).",
+        "Constant short-form content trains the brain to prefer short bursts of attention.",
+        "Deep thinking needs **sustained attention**."
+       ]
+      },
+      {
+       "title": "Four factors that decide attention span",
+       "table": {
+        "head": [
+         "Factor",
+         "What to know"
+        ],
+        "rows": [
+         [
+          "The task",
+          "Different tasks allow different attention durations"
+         ],
+         [
+          "Motivation",
+          "Higher motivation helps. Dopamine from studying with friends or enjoying the work can help"
+         ],
+         [
+          "Task difficulty",
+          "The **Goldilocks principle**: not too easy, not too hard. Break hard or dull tasks into chunks"
+         ],
+         [
+          "Mood and physical state",
+          "Sleep, food, hunger, stress and wellbeing all matter"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Building habits",
+       "points": [
+        "Focus is like a muscle that needs training. You build **mental stamina** gradually.",
+        "A habit takes **18 to 254 days** to form, 66 on average."
+       ],
+       "steps": [
+        "Start small",
+        "Be specific (\"study for one hour after breakfast\")",
+        "Use reminders",
+        "Keep the time consistent",
+        "Reward progress",
+        "Plan for obstacles",
+        "Reflect and adjust every few weeks",
+        "Find accountability, such as a study buddy"
+       ]
+      },
+      {
+       "title": "Getting into work mode",
+       "points": [
+        "The brain links places and cues with focus: **neurons that fire together wire together**.",
+        "Using the same desk or library spot helps you focus quickly.",
+        "Good study space: used only for work, tidy, well lit, quiet or with white noise, warm or green colours, plants.",
+        "If you study in your bedroom, put your study things in a box when you finish.",
+        "Don't study in bed. It disrupts sleep and lowers focus."
+       ]
+      },
+      {
+       "title": "Structuring your day",
+       "points": [
+        "Use planning tools you'll **actually use**, together with a system such as GTD (Getting Things Done).",
+        "Use **time blocking**, but be realistic. Over-scheduling leads to failure.",
+        "Young adults' peak focus often starts around **11 am** and can last into the evening. Do demanding tasks at your own peak.",
+        "Use the end of each day to plan the next."
+       ]
+      },
+      {
+       "title": "Two systems competing",
+       "points": [
+        "Top-down control uses mental energy, so it's harder when you're **stressed or tired**.",
+        "Sleep, eating well, exercise, breaks and social connection help you stay in control."
+       ],
+       "table": {
+        "head": [
+         "Top-down (focus)",
+         "Bottom-up (distraction)"
+        ],
+        "rows": [
+         [
+          "Starts in the **prefrontal cortex**, the \"executive centre\"",
+          "Starts with a stimulus, such as a phone alert or loud noise"
+         ],
+         [
+          "Strengthens relevant signals, suppresses noise",
+          "Triggered automatically"
+         ],
+         [
+          "Conscious choice",
+          "Unconscious, always competing"
+         ],
+         [
+          "Works with sensory areas and the hippocampus",
+          "Older in evolution"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Distractions",
+       "table": {
+        "head": [
+         "Internal",
+         "External"
+        ],
+        "rows": [
+         [
+          "Worry, daydreaming, overthinking",
+          "Phone notifications and alerts"
+         ],
+         [
+          "Hunger, headaches, discomfort",
+          "People interrupting: roommates, family, pets"
+         ],
+         [
+          "Stress about study, money or life",
+          "Noise, such as construction"
+         ],
+         [
+          "Health issues",
+          "Work, family duties and extracurriculars"
+         ],
+         [
+          "Procrastination, poor time management",
+          ""
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Preventing and handling distractions",
+       "points": [
+        "When distracted: break the task down, write intrusive thoughts on a list, use app blockers, and take a break **before** your attention drifts.",
+        "Review your strategies monthly."
+       ],
+       "table": {
+        "head": [
+         "Internal strategies",
+         "External strategies"
+        ],
+        "rows": [
+         [
+          "Set clear goals before each session",
+          "Choose a distraction-free place"
+         ],
+         [
+          "Schedule \"worry time\"",
+          "Use noise-cancelling headphones"
+         ],
+         [
+          "Practise mindfulness",
+          "Keep your phone out of sight"
+         ],
+         [
+          "Stay on top of health, money and responsibilities",
+          "Set boundaries with other people"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Your phone",
+       "steps": [
+        "Set limits: track your screen time and set weekly goals",
+        "Use it mindfully: avoid passive scrolling",
+        "Try a detox: delete distracting apps for a day or longer",
+        "Replace phone time with offline activities"
+       ]
+      },
+      {
+       "title": "Why multitasking is harmful",
+       "points": [
+        "People who multitask the most do **worst** on multitasking tests.",
+        "Heavy media multitaskers have weaker sustained attention, more memory lapses, more distractibility and poorer inhibitory control.",
+        "Switching tasks interrupts learning, because the brain needs sustained attention to form strong neural connections."
+       ]
+      },
+      {
+       "title": "Single-tasking",
+       "steps": [
+        "Turn off notifications",
+        "Work in a distraction-free space",
+        "Block out time for emails and messages",
+        "Prioritise tasks by deadline and importance",
+        "Use the **Pomodoro Technique**"
+       ],
+       "remember": "Pomodoro: 25 minutes on one task, then a 5-minute break. After 4 cycles, a longer break of 15–20 minutes."
+      }
+     ]
+    },
+    {
+     "id": "study-4",
+     "name": "Lectures, planning and revising",
+     "parts": [
+      {
+       "title": "The key points",
+       "points": [
+        "Being in a lecture isn't enough. Learning needs **active attention**.",
+        "Revisit a topic within **24 hours**, then every **1–2 weeks**, then more often before exams.",
+        "**Test yourself** often. It works better than rereading."
+       ]
+      },
+      {
+       "title": "What affects attention in lectures",
+       "points": [
+        "Sleep patterns over the **weeks** before an exam matter more than the night before."
+       ],
+       "table": {
+        "head": [
+         "Factor",
+         "What to do"
+        ],
+        "rows": [
+         [
+          "Task",
+          "Your job is to listen, understand and take notes. Go in with a clear goal or a question"
+         ],
+         [
+          "Motivation",
+          "Link the lecture to your interests, the course and your career"
+         ],
+         [
+          "Personal state",
+          "Eat before, sleep well and bring what you need"
+         ],
+         [
+          "Difficulty",
+          "It's normal not to follow everything the first time. Rewatch the recording"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Curiosity and memory",
+       "points": [
+        "Curiosity raises attention and focus, and makes you look for answers, so you process more deeply.",
+        "It activates the brain's **reward system** (dopaminergic pathways) and strengthens activity in the **hippocampus**.",
+        "Things learnt when curious are remembered better, even related and **incidental** information.",
+        "To build curiosity:",
+        "Turn content into questions: why does this happen? How does it work? Where is it used?",
+        "Look for surprising facts",
+        "Treat the topic as a problem to solve or a mystery",
+        "Link it to what you know and to your goals"
+       ]
+      },
+      {
+       "title": "How the brain stores memories",
+       "points": [
+        "The **hippocampus** creates new memories and stores them for a while.",
+        "**Consolidation** moves them to the **cortex**, mainly during sleep.",
+        "**Memory tagging**: the brain prioritises what is **emotionally significant** or **new and unusual**. That's why stories and real examples stick.",
+        "For microbes, try making characters with colours and images."
+       ]
+      },
+      {
+       "title": "Before and during a lecture",
+       "points": [
+        "Take notes, ask yourself questions as you go, keep your phone out of sight and avoid busy walkways.",
+        "**Doodling** can help in slow lectures: doodlers remembered about **29% more**."
+       ],
+       "steps": [
+        "Review the outline and readings",
+        "Write down two or three questions",
+        "Link the content to your own goals",
+        "Sit near the front"
+       ]
+      },
+      {
+       "title": "Handwritten or typed notes?",
+       "table": {
+        "head": [
+         "Handwritten",
+         "Laptop"
+        ],
+        "rows": [
+         [
+          "Make you summarise and process",
+          "Faster"
+         ],
+         [
+          "Deeper understanding, may improve recall",
+          "Helpful if you have working-memory difficulties"
+         ],
+         [
+          "Linked to stronger brain activation",
+          "Easy to organise and store"
+         ],
+         [
+          "",
+          "Risk: copying word for word and more distractions"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "After a lecture",
+       "points": [
+        "**Spaced repetition**: review regularly across the semester. Don't cram.",
+        "**Work actively** with your notes: summarise, draw diagrams, make connections, create acronyms, use mental images.",
+        "**Retrieval practice**: flashcards, practice questions, self-quizzing.",
+        "**Study with others**: explaining and teaching strengthens your own understanding.",
+        "Make a study guide with key ideas, terms, diagrams or mind maps, and practice questions with answers."
+       ]
+      },
+      {
+       "title": "Learning online",
+       "points": [
+        "The benefits: you can pause, replay and go at your own pace. Videos help most alongside normal teaching."
+       ],
+       "table": {
+        "head": [
+         "Challenges",
+         "Tips"
+        ],
+        "rows": [
+         [
+          "Fewer social cues, less brain engagement",
+          "Treat it like a timetabled class"
+         ],
+         [
+          "Harder to keep attention",
+          "Distraction-free space, interactive courses, structured schedule"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Setting goals",
+       "table": {
+        "head": [
+         "SMART",
+         "Means"
+        ],
+        "rows": [
+         [
+          "Specific",
+          "Clearly states the objective"
+         ],
+         [
+          "Measurable",
+          "Progress can be tracked"
+         ],
+         [
+          "Achievable",
+          "Realistic and attainable"
+         ],
+         [
+          "Relevant",
+          "Connected to broader aims"
+         ],
+         [
+          "Time-bound",
+          "Has a deadline"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "The Eisenhower box",
+       "points": [
+        "Important but not urgent tasks pile up if you don't plan them in."
+       ],
+       "table": {
+        "head": [
+         "",
+         "Urgent",
+         "Not urgent"
+        ],
+        "rows": [
+         [
+          "Important",
+          "Do it now (an assignment due tomorrow)",
+          "Schedule it (a project due in several weeks)"
+         ],
+         [
+          "Not important",
+          "Delegate or avoid (arranging a meeting time)",
+          "Cut it down (browsing clubs in exam week)"
+         ]
+        ]
+       }
+      },
+      {
+       "title": "Planning tools",
+       "points": [
+        "Use a task app such as Trello, or a paper planner or calendar.",
+        "Schedule classes, study, work, personal time and **breaks**.",
+        "Block out time for study, exercise, relaxation and admin.",
+        "Ask often: am I on track? Are my goals realistic? Am I prioritising well?",
+        "A good organising system lowers your **cognitive load**."
+       ]
+      },
+      {
+       "title": "Deep focus",
+       "points": [
+        "The ability to concentrate intensely on demanding tasks. It's a **finite resource**.",
+        "Many people work best in 25–30 minute sessions, others in 45–60. Some can manage 90.",
+        "Most people get only **2.5–3 hours** of highly productive work a day. About **6 hours** may be the upper limit.",
+        "On hard days, start with smaller tasks, do low-focus jobs or shorten your sessions."
+       ]
+      },
+      {
+       "title": "Spacing your study",
+       "points": [
+        "Several sessions beat one long cramming session, and you keep the knowledge longer.",
+        "The further away the exam, the wider the gaps can be, but not so wide that you forget most of it."
+       ],
+       "steps": [
+        "Revisit the topic within **24 hours**, even for 10 minutes",
+        "Revisit it every **1–2 weeks**",
+        "Revisit more often before exams"
+       ],
+       "remember": "Consistency matters more than a perfect schedule."
+      },
+      {
+       "title": "Good breaks",
+       "points": [
+        "A good break gives relief, is very different from the work and lets you recover."
+       ],
+       "table": {
+        "head": [
+         "Good breaks",
+         "Not really breaks"
+        ],
+        "rows": [
+         [
+          "Exercise, short walks",
+          "Answering emails"
+         ],
+         [
+          "Meditation, deep breathing",
+          "Organising work tasks"
+         ],
+         [
+          "Talking with friends",
+          "More screen work or heavy social media"
+         ],
+         [
+          "Relaxing chores",
+          "Exhausting exercise before going back to work"
+         ]
+        ],
+        "lists": true
+       }
+      },
+      {
+       "title": "Your body",
+       "points": [
+        "Sitting too long is linked to back pain, leg pain and heart disease. **Stand up every 30 minutes**.",
+        "Dentists are at high risk of back problems, so look after your posture now.",
+        "Use supportive seating and a raised screen.",
+        "Aim for **150 minutes** of moderate exercise a week and strength training **twice** a week."
+       ]
+      },
+      {
+       "title": "Think long term",
+       "points": [
+        "Study to keep knowledge for your future courses and career, not just to pass.",
+        "Build expertise rather than just earning grades."
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "study-2-1",
+     "l": "study-2",
+     "f": "What are the three requirements for memory?",
+     "b": "Registration, storage and retrieval"
+    },
+    {
+     "id": "study-2-2",
+     "l": "study-2",
+     "f": "What does registration need?",
+     "b": "Input and selective attention"
+    },
+    {
+     "id": "study-2-3",
+     "l": "study-2",
+     "f": "What is retrieval?",
+     "b": "Consciously getting stored information back"
+    },
+    {
+     "id": "study-2-4",
+     "l": "study-2",
+     "f": "Which skill does an exam mainly test?",
+     "b": "Retrieval"
+    },
+    {
+     "id": "study-2-5",
+     "l": "study-2",
+     "f": "What is another word for registration?",
+     "b": "Encoding"
+    },
+    {
+     "id": "study-2-6",
+     "l": "study-2",
+     "f": "Converting a picture or sound into words is which type of registration?",
+     "b": "Semantic"
+    },
+    {
+     "id": "study-2-7",
+     "l": "study-2",
+     "f": "Going back to a place to help you remember is which type of retrieval?",
+     "b": "Context-dependent"
+    },
+    {
+     "id": "study-2-8",
+     "l": "study-2",
+     "f": "Remembering something angry makes you angry again. Which type of retrieval is this?",
+     "b": "State-dependent"
+    },
+    {
+     "id": "study-2-9",
+     "l": "study-2",
+     "f": "Who made the multi-store model?",
+     "b": "Atkinson and Shiffrin"
+    },
+    {
+     "id": "study-2-10",
+     "l": "study-2",
+     "f": "What are the three stores in the multi-store model?",
+     "b": "Sensory, short-term and long-term memory"
+    },
+    {
+     "id": "study-2-11",
+     "l": "study-2",
+     "f": "How long does sensory memory last?",
+     "b": "Up to 4 seconds"
+    },
+    {
+     "id": "study-2-12",
+     "l": "study-2",
+     "f": "How many bits of unrelated information can short-term memory hold?",
+     "b": "7"
+    },
+    {
+     "id": "study-2-13",
+     "l": "study-2",
+     "f": "How long does short-term memory last?",
+     "b": "15–30 seconds"
+    },
+    {
+     "id": "study-2-14",
+     "l": "study-2",
+     "f": "How can you increase short-term memory's capacity?",
+     "b": "Chunking"
+    },
+    {
+     "id": "study-2-15",
+     "l": "study-2",
+     "f": "How can you make short-term memory last longer?",
+     "b": "Rehearsal"
+    },
+    {
+     "id": "study-2-16",
+     "l": "study-2",
+     "f": "How is short-term memory mainly coded?",
+     "b": "Acoustically"
+    },
+    {
+     "id": "study-2-17",
+     "l": "study-2",
+     "f": "What is the capacity of long-term memory?",
+     "b": "Unlimited"
+    },
+    {
+     "id": "study-2-18",
+     "l": "study-2",
+     "f": "What was short-term memory developed into in later models?",
+     "b": "Working memory"
+    },
+    {
+     "id": "study-2-19",
+     "l": "study-2",
+     "f": "What does the central executive do?",
+     "b": "Coordinates attention and decision making"
+    },
+    {
+     "id": "study-2-20",
+     "l": "study-2",
+     "f": "What does the episodic buffer do?",
+     "b": "Integrates information from the phonological loop, visuospatial sketchpad and long-term memory"
+    },
+    {
+     "id": "study-2-21",
+     "l": "study-2",
+     "f": "Which part of working memory is your inner voice?",
+     "b": "The phonological loop"
+    },
+    {
+     "id": "study-2-22",
+     "l": "study-2",
+     "f": "Which part of working memory makes images?",
+     "b": "The visuospatial sketchpad"
+    },
+    {
+     "id": "study-2-23",
+     "l": "study-2",
+     "f": "What are the two types of declarative memory?",
+     "b": "Semantic and episodic"
+    },
+    {
+     "id": "study-2-24",
+     "l": "study-2",
+     "f": "Knowing facts and rules is which type of memory?",
+     "b": "Semantic"
+    },
+    {
+     "id": "study-2-25",
+     "l": "study-2",
+     "f": "Remembering your own experiences is which type of memory?",
+     "b": "Episodic"
+    },
+    {
+     "id": "study-2-26",
+     "l": "study-2",
+     "f": "Why isn't episodic memory always reliable?",
+     "b": "It can be reshaped each time it's recalled"
+    },
+    {
+     "id": "study-2-27",
+     "l": "study-2",
+     "f": "Which type of memory holds motor skills?",
+     "b": "Procedural (non-declarative)"
+    },
+    {
+     "id": "study-2-28",
+     "l": "study-2",
+     "f": "Fear of the dentist is an example of what kind of conditioning?",
+     "b": "Classical (Pavlovian)"
+    },
+    {
+     "id": "study-2-29",
+     "l": "study-2",
+     "f": "Checking your phone for social rewards is an example of what kind of conditioning?",
+     "b": "Operant"
+    },
+    {
+     "id": "study-2-30",
+     "l": "study-2",
+     "f": "What is maintenance rehearsal?",
+     "b": "Going back over what you've learnt, briefly and regularly"
+    },
+    {
+     "id": "study-2-31",
+     "l": "study-2",
+     "f": "What is elaborate rehearsal?",
+     "b": "Focusing on meaning rather than repeating"
+    },
+    {
+     "id": "study-2-32",
+     "l": "study-2",
+     "f": "Why should you practise clinical skills with feedback?",
+     "b": "Because mistakes that become automatic are hard to fix"
+    },
+    {
+     "id": "study-2-33",
+     "l": "study-2",
+     "f": "Which four factors influence procedural learning?",
+     "b": "Timing, practice, duration and sleep"
+    },
+    {
+     "id": "study-2-34",
+     "l": "study-2",
+     "f": "What are the three core executive functions?",
+     "b": "Inhibitory control, working memory, cognitive flexibility"
+    },
+    {
+     "id": "study-2-35",
+     "l": "study-2",
+     "f": "What is inhibitory control?",
+     "b": "Suppressing impulses, distractions and irrelevant information"
+    },
+    {
+     "id": "study-2-36",
+     "l": "study-2",
+     "f": "What is cognitive flexibility also called?",
+     "b": "Set shifting"
+    },
+    {
+     "id": "study-2-37",
+     "l": "study-2",
+     "f": "Which executive function is like reflection on your own thinking?",
+     "b": "Metacognition (self-monitoring)"
+    },
+    {
+     "id": "study-2-38",
+     "l": "study-2",
+     "f": "What is cognitive load?",
+     "b": "The mental effort used in working memory at any moment"
+    },
+    {
+     "id": "study-2-39",
+     "l": "study-2",
+     "f": "Which type of cognitive load should you maximise?",
+     "b": "Germane (good)"
+    },
+    {
+     "id": "study-2-40",
+     "l": "study-2",
+     "f": "Which type of cognitive load should you minimise?",
+     "b": "Extraneous (bad)"
+    },
+    {
+     "id": "study-2-41",
+     "l": "study-2",
+     "f": "Which type of cognitive load is unavoidable?",
+     "b": "Intrinsic"
+    },
+    {
+     "id": "study-2-42",
+     "l": "study-2",
+     "f": "Is explaining a topic to a friend germane, extraneous or intrinsic load?",
+     "b": "Germane"
+    },
+    {
+     "id": "study-2-43",
+     "l": "study-2",
+     "f": "Is a buzzing phone germane, extraneous or intrinsic load?",
+     "b": "Extraneous"
+    },
+    {
+     "id": "study-2-44",
+     "l": "study-2",
+     "f": "How can you manage intrinsic load?",
+     "b": "Break tasks into smaller pieces, build foundations, learn step by step"
+    },
+    {
+     "id": "study-3-1",
+     "l": "study-3",
+     "f": "Is there evidence that human attention spans are shrinking?",
+     "b": "No, but people switch screens more often"
+    },
+    {
+     "id": "study-3-2",
+     "l": "study-3",
+     "f": "How often did people switch screens in 2004, on average?",
+     "b": "Every 150 seconds"
+    },
+    {
+     "id": "study-3-3",
+     "l": "study-3",
+     "f": "How often did people switch screens in 2016, on average?",
+     "b": "Every 47 seconds"
+    },
+    {
+     "id": "study-3-4",
+     "l": "study-3",
+     "f": "Around what age does attention capacity peak?",
+     "b": "43"
+    },
+    {
+     "id": "study-3-5",
+     "l": "study-3",
+     "f": "Which chemical reinforces habits?",
+     "b": "Dopamine"
+    },
+    {
+     "id": "study-3-6",
+     "l": "study-3",
+     "f": "What is the Goldilocks principle for tasks?",
+     "b": "They shouldn't be too easy or too difficult"
+    },
+    {
+     "id": "study-3-7",
+     "l": "study-3",
+     "f": "Name the four factors that decide attention span.",
+     "b": "The task, motivation, task difficulty, mood and physical state"
+    },
+    {
+     "id": "study-3-8",
+     "l": "study-3",
+     "f": "How long does it take on average to form a habit?",
+     "b": "66 days"
+    },
+    {
+     "id": "study-3-9",
+     "l": "study-3",
+     "f": "What range of days can it take to form a habit?",
+     "b": "18 to 254 days"
+    },
+    {
+     "id": "study-3-10",
+     "l": "study-3",
+     "f": "What phrase explains how the brain links cues to focus?",
+     "b": "Neurons that fire together wire together"
+    },
+    {
+     "id": "study-3-11",
+     "l": "study-3",
+     "f": "Around what time does young adults' peak focus often start?",
+     "b": "11 am"
+    },
+    {
+     "id": "study-3-12",
+     "l": "study-3",
+     "f": "Why shouldn't you study in bed?",
+     "b": "It disrupts sleep and reduces focus"
+    },
+    {
+     "id": "study-3-13",
+     "l": "study-3",
+     "f": "What does time blocking need to be to work well?",
+     "b": "Realistic"
+    },
+    {
+     "id": "study-3-14",
+     "l": "study-3",
+     "f": "Where does top-down attention start?",
+     "b": "The prefrontal cortex"
+    },
+    {
+     "id": "study-3-15",
+     "l": "study-3",
+     "f": "Is choosing to focus on a lecture top-down or bottom-up?",
+     "b": "Top-down"
+    },
+    {
+     "id": "study-3-16",
+     "l": "study-3",
+     "f": "Is looking up because of a loud noise top-down or bottom-up?",
+     "b": "Bottom-up"
+    },
+    {
+     "id": "study-3-17",
+     "l": "study-3",
+     "f": "Which system is older in evolution, top-down or bottom-up?",
+     "b": "Bottom-up"
+    },
+    {
+     "id": "study-3-18",
+     "l": "study-3",
+     "f": "Why is it harder to stay focused when tired?",
+     "b": "Top-down control needs mental energy"
+    },
+    {
+     "id": "study-3-19",
+     "l": "study-3",
+     "f": "Is hunger an internal or external distraction?",
+     "b": "Internal"
+    },
+    {
+     "id": "study-3-20",
+     "l": "study-3",
+     "f": "Is a phone notification an internal or external distraction?",
+     "b": "External"
+    },
+    {
+     "id": "study-3-21",
+     "l": "study-3",
+     "f": "When should you take a break to protect your focus?",
+     "b": "Before your attention drifts"
+    },
+    {
+     "id": "study-3-22",
+     "l": "study-3",
+     "f": "What is scheduled \"worry time\" for?",
+     "b": "Dealing with intrusive thoughts at a set time"
+    },
+    {
+     "id": "study-3-23",
+     "l": "study-3",
+     "f": "How often should you review your distraction strategies?",
+     "b": "Monthly"
+    },
+    {
+     "id": "study-3-24",
+     "l": "study-3",
+     "f": "How do people who multitask a lot do on multitasking tests?",
+     "b": "Worst"
+    },
+    {
+     "id": "study-3-25",
+     "l": "study-3",
+     "f": "Why does task-switching harm learning?",
+     "b": "The brain needs sustained attention to form strong neural connections"
+    },
+    {
+     "id": "study-3-26",
+     "l": "study-3",
+     "f": "How long is one Pomodoro work session?",
+     "b": "25 minutes"
+    },
+    {
+     "id": "study-3-27",
+     "l": "study-3",
+     "f": "How long is the short break in the Pomodoro Technique?",
+     "b": "5 minutes"
+    },
+    {
+     "id": "study-3-28",
+     "l": "study-3",
+     "f": "What happens after 4 Pomodoro cycles?",
+     "b": "A longer break of 15–20 minutes"
+    },
+    {
+     "id": "study-4-1",
+     "l": "study-4",
+     "f": "Is attending a lecture enough to learn it well?",
+     "b": "No, learning needs active attention"
+    },
+    {
+     "id": "study-4-2",
+     "l": "study-4",
+     "f": "Which matters more for exams: sleep the night before, or over the weeks before?",
+     "b": "Over the weeks before"
+    },
+    {
+     "id": "study-4-3",
+     "l": "study-4",
+     "f": "Which brain system does curiosity activate?",
+     "b": "The reward system (dopaminergic pathways)"
+    },
+    {
+     "id": "study-4-4",
+     "l": "study-4",
+     "f": "Which brain region does curiosity strengthen activity in?",
+     "b": "The hippocampus"
+    },
+    {
+     "id": "study-4-5",
+     "l": "study-4",
+     "f": "Which brain region creates new memories?",
+     "b": "The hippocampus"
+    },
+    {
+     "id": "study-4-6",
+     "l": "study-4",
+     "f": "Where does consolidation move memories to?",
+     "b": "The cortex"
+    },
+    {
+     "id": "study-4-7",
+     "l": "study-4",
+     "f": "When does memory consolidation mainly happen?",
+     "b": "During sleep"
+    },
+    {
+     "id": "study-4-8",
+     "l": "study-4",
+     "f": "What two kinds of information does memory tagging prioritise?",
+     "b": "Emotionally significant, and new or unusual"
+    },
+    {
+     "id": "study-4-9",
+     "l": "study-4",
+     "f": "How much more did doodlers remember than non-doodlers?",
+     "b": "About 29%"
+    },
+    {
+     "id": "study-4-10",
+     "l": "study-4",
+     "f": "What is the main risk of laptop notes?",
+     "b": "Copying word for word and being distracted"
+    },
+    {
+     "id": "study-4-11",
+     "l": "study-4",
+     "f": "Which kind of notes is linked to stronger brain activation?",
+     "b": "Handwritten"
+    },
+    {
+     "id": "study-4-12",
+     "l": "study-4",
+     "f": "What is retrieval practice?",
+     "b": "Testing yourself, for example with flashcards and practice questions"
+    },
+    {
+     "id": "study-4-13",
+     "l": "study-4",
+     "f": "Why does teaching others help you?",
+     "b": "It strengthens your own understanding"
+    },
+    {
+     "id": "study-4-14",
+     "l": "study-4",
+     "f": "What does the S in SMART stand for?",
+     "b": "Specific"
+    },
+    {
+     "id": "study-4-15",
+     "l": "study-4",
+     "f": "What does the M in SMART stand for?",
+     "b": "Measurable"
+    },
+    {
+     "id": "study-4-16",
+     "l": "study-4",
+     "f": "What does the A in SMART stand for?",
+     "b": "Achievable"
+    },
+    {
+     "id": "study-4-17",
+     "l": "study-4",
+     "f": "What does the R in SMART stand for?",
+     "b": "Relevant"
+    },
+    {
+     "id": "study-4-18",
+     "l": "study-4",
+     "f": "What does the T in SMART stand for?",
+     "b": "Time-bound"
+    },
+    {
+     "id": "study-4-19",
+     "l": "study-4",
+     "f": "In the Eisenhower box, what do you do with important but not urgent tasks?",
+     "b": "Schedule them"
+    },
+    {
+     "id": "study-4-20",
+     "l": "study-4",
+     "f": "In the Eisenhower box, what do you do with urgent but not important tasks?",
+     "b": "Delegate them"
+    },
+    {
+     "id": "study-4-21",
+     "l": "study-4",
+     "f": "In the Eisenhower box, what do you do with urgent and important tasks?",
+     "b": "Do them now"
+    },
+    {
+     "id": "study-4-22",
+     "l": "study-4",
+     "f": "In the Eisenhower box, what do you do with tasks that are neither urgent nor important?",
+     "b": "Minimise them"
+    },
+    {
+     "id": "study-4-23",
+     "l": "study-4",
+     "f": "How does a good organising system help you learn?",
+     "b": "It lowers your cognitive load"
+    },
+    {
+     "id": "study-4-24",
+     "l": "study-4",
+     "f": "What is deep focus?",
+     "b": "Concentrating intensely on demanding tasks"
+    },
+    {
+     "id": "study-4-25",
+     "l": "study-4",
+     "f": "About how many hours of highly productive work do most people manage a day?",
+     "b": "2.5–3 hours"
+    },
+    {
+     "id": "study-4-26",
+     "l": "study-4",
+     "f": "What may be the upper limit of intense focus in a day?",
+     "b": "Around 6 hours"
+    },
+    {
+     "id": "study-4-27",
+     "l": "study-4",
+     "f": "How soon should you first revisit a new topic?",
+     "b": "Within 24 hours"
+    },
+    {
+     "id": "study-4-28",
+     "l": "study-4",
+     "f": "How often should you revisit a topic after the first review?",
+     "b": "Every 1–2 weeks, then more often before exams"
+    },
+    {
+     "id": "study-4-29",
+     "l": "study-4",
+     "f": "What matters more than a perfect study schedule?",
+     "b": "Consistency"
+    },
+    {
+     "id": "study-4-30",
+     "l": "study-4",
+     "f": "What makes a break effective?",
+     "b": "It gives relief, is different from the work and lets you recover"
+    },
+    {
+     "id": "study-4-31",
+     "l": "study-4",
+     "f": "How often should you stand up while studying?",
+     "b": "Every 30 minutes"
+    },
+    {
+     "id": "study-4-32",
+     "l": "study-4",
+     "f": "How often should you do strength training each week?",
+     "b": "Twice"
+    }
+   ],
+   "questions": [
+    {
+     "id": "study-2-q1",
+     "l": "study-2",
+     "q": "A patient complains angrily. The dentist wants to argue but stays calm and listens. Which executive function is this mainly?",
+     "a": "Response inhibition",
+     "x": [
+      "Planning and organisation",
+      "Task initiation",
+      "Working memory",
+      "Time management"
+     ],
+     "why": "Response inhibition is resisting an urge to react."
+    },
+    {
+     "id": "study-2-q2",
+     "l": "study-2",
+     "q": "A student realises their patient looks confused, and swaps technical words for simpler ones. Which executive function is this?",
+     "a": "Metacognition",
+     "x": [
+      "Task initiation",
+      "Goal-directed persistence",
+      "Sustained attention",
+      "Sensory memory"
+     ],
+     "why": "They monitored their own behaviour and adjusted it."
+    },
+    {
+     "id": "study-2-q3",
+     "l": "study-2",
+     "q": "A student revises while messages keep arriving, using notes with lots of decoration. What kind of cognitive load is this adding?",
+     "a": "Extraneous",
+     "x": [
+      "Germane",
+      "Intrinsic",
+      "Acoustic",
+      "Semantic"
+     ],
+     "why": "Unnecessary effort from distractions and poor materials is extraneous load."
+    },
+    {
+     "id": "study-2-q4",
+     "l": "study-2",
+     "q": "A student tries to learn a long list of drugs. Which change best helps them hold more in short-term memory?",
+     "a": "Grouping the names into chunks",
+     "x": [
+      "Reading them once very quickly",
+      "Listening to music with words",
+      "Making the list longer",
+      "Waiting 60 seconds before trying to recall them"
+     ],
+     "why": "Chunking increases short-term memory's capacity of about 7 bits."
+    },
+    {
+     "id": "study-2-q5",
+     "l": "study-2",
+     "q": "A patient had a painful visit to the dentist as a child, and now feels afraid when they smell the clinic. Which type of memory is this?",
+     "a": "Classical conditioning",
+     "x": [
+      "Operant conditioning",
+      "Semantic memory",
+      "Working memory",
+      "Episodic buffer"
+     ],
+     "why": "A fear response linked to a stimulus learnt from experience is classical conditioning."
+    },
+    {
+     "id": "study-2-q6",
+     "l": "study-2",
+     "q": "You remember a patient's story about their holiday last year. Which type of memory is this?",
+     "a": "Episodic",
+     "x": [
+      "Semantic",
+      "Procedural",
+      "Sensory",
+      "Conditioned"
+     ],
+     "why": "Episodic memory holds experiences and events."
+    },
+    {
+     "id": "study-2-q7",
+     "l": "study-2",
+     "q": "A student drives to campus without thinking about each step. Which type of memory are they using?",
+     "a": "Procedural",
+     "x": [
+      "Semantic",
+      "Episodic",
+      "Sensory",
+      "Short-term"
+     ],
+     "why": "Skills practised often enough become automatic in procedural memory."
+    },
+    {
+     "id": "study-2-q8",
+     "l": "study-2",
+     "q": "Which revision method uses mainly germane load?",
+     "a": "Explaining why a wrong answer is wrong",
+     "x": [
+      "Studying in a noisy café",
+      "Copying notes while watching videos",
+      "Checking emails every few minutes",
+      "Using badly designed worksheets"
+     ],
+     "why": "Germane load is effort that deepens understanding."
+    },
+    {
+     "id": "study-2-q9",
+     "l": "study-2",
+     "q": "A student wants to remember a lecture for the January exam. Which plan best fits what the lecture advises?",
+     "a": "Look back at it the next day, then at the end of the week, then regularly",
+     "x": [
+      "Read it once for four hours, then leave it until January",
+      "Make colourful notes and never test yourself",
+      "Memorise it word for word without its meaning",
+      "Leave it until the week before the exam"
+     ],
+     "why": "Regular maintenance rehearsal stops information decaying, and distributed learning beats cramming."
+    },
+    {
+     "id": "study-3-q1",
+     "l": "study-3",
+     "q": "A phone buzzes during revision and the student looks up without meaning to. Which system is this?",
+     "a": "Bottom-up processing",
+     "x": [
+      "Top-down processing",
+      "Metacognition",
+      "Task initiation",
+      "Germane load"
+     ],
+     "why": "Distraction is triggered automatically by an outside stimulus."
+    },
+    {
+     "id": "study-3-q2",
+     "l": "study-3",
+     "q": "A student can't stop worrying about money while revising. Which strategy from the lecture fits best?",
+     "a": "Set aside scheduled worry time",
+     "x": [
+      "Turn up the music",
+      "Study in bed",
+      "Check their bank account every few minutes",
+      "Add more tasks to the evening"
+     ],
+     "why": "Scheduled worry time deals with internal distractions."
+    },
+    {
+     "id": "study-3-q3",
+     "l": "study-3",
+     "q": "A student says, \"I can text, watch a video and revise at the same time.\" What does the evidence suggest?",
+     "a": "They're switching between tasks, so they'll remember less",
+     "x": [
+      "They'll learn faster than other students",
+      "Their attention span has permanently shrunk",
+      "They'll do better on tests of multitasking",
+      "Their working memory has grown"
+     ],
+     "why": "Habitual multitasking is constant task-switching, and it weakens learning."
+    },
+    {
+     "id": "study-3-q4",
+     "l": "study-3",
+     "q": "A topic feels too hard and a student keeps giving up. Which step uses the Goldilocks principle?",
+     "a": "Breaking it into smaller chunks",
+     "x": [
+      "Choosing a harder topic",
+      "Studying for five hours without a break",
+      "Reading it in bed",
+      "Stopping all breaks"
+     ],
+     "why": "Attention is best when a task is neither too easy nor too hard."
+    },
+    {
+     "id": "study-3-q5",
+     "l": "study-3",
+     "q": "A student wants to start a study habit. Which plan follows the advice best?",
+     "a": "\"I'll review one topic for 30 minutes after breakfast each day.\"",
+     "x": [
+      "\"I'll revise more this year.\"",
+      "\"I'll study whenever I feel like it.\"",
+      "\"I'll study for ten hours every day from tomorrow.\"",
+      "\"I'll only study when I'm in the mood.\""
+     ],
+     "why": "Good habits start small, are specific and happen at a consistent time."
+    },
+    {
+     "id": "study-3-q6",
+     "l": "study-3",
+     "q": "Why might a student find it easier to focus when they always sit in the same library seat?",
+     "a": "The place has become a cue for focus",
+     "x": [
+      "The seat raises their attention capacity",
+      "It makes tasks easier",
+      "It lowers their dopamine",
+      "It stops bottom-up processing"
+     ],
+     "why": "Consistent environments teach the brain to enter focus mode quickly."
+    },
+    {
+     "id": "study-4-q1",
+     "l": "study-4",
+     "q": "A student has an essay due in four weeks. Where does it go in the Eisenhower box?",
+     "a": "Important but not urgent",
+     "x": [
+      "Urgent and important",
+      "Urgent but not important",
+      "Neither urgent nor important",
+      "It doesn't belong in the box"
+     ],
+     "why": "Schedule these early. They cause stress if they become urgent."
+    },
+    {
+     "id": "study-4-q2",
+     "l": "study-4",
+     "q": "A student has finished learning a topic on Monday. Which plan follows the advice best?",
+     "a": "Review it on Tuesday, then every week or two, then more often before the exam",
+     "x": [
+      "Review it once, the night before the exam",
+      "Reread it every hour on Monday",
+      "Leave it until January",
+      "Review it only after a poor mark"
+     ],
+     "why": "Revisit within 24 hours, then every one to two weeks."
+    },
+    {
+     "id": "study-4-q3",
+     "l": "study-4",
+     "q": "A student spends their break answering emails. Why isn't this a good break?",
+     "a": "It keeps the brain working on similar tasks",
+     "x": [
+      "It takes too little time",
+      "It makes the reward system too active",
+      "It's too relaxing",
+      "It involves other people"
+     ],
+     "why": "A good break is different from the work and lets you recover."
+    },
+    {
+     "id": "study-4-q4",
+     "l": "study-4",
+     "q": "Which goal is the most SMART?",
+     "a": "\"Complete 20 practice questions on enamel by Friday.\"",
+     "x": [
+      "\"Get better at enamel.\"",
+      "\"Do as many questions as possible.\"",
+      "\"Learn everything in the module.\"",
+      "\"Try harder this term.\""
+     ],
+     "why": "It is specific, measurable, achievable, relevant and time-bound."
+    },
+    {
+     "id": "study-4-q5",
+     "l": "study-4",
+     "q": "A student remembers a patient's touching story from a lecture better than the statistics. What explains this?",
+     "a": "Memory tagging",
+     "x": [
+      "Time blocking",
+      "Chunking",
+      "Spaced repetition",
+      "The Eisenhower box"
+     ],
+     "why": "The brain prioritises emotionally significant and unusual information."
+    },
+    {
+     "id": "study-4-q6",
+     "l": "study-4",
+     "q": "A student finds immunology boring. Which approach best builds curiosity?",
+     "a": "Ask \"why does this happen?\" and look for the answer",
+     "x": [
+      "Copy the slides word for word",
+      "Read it faster so it's over sooner",
+      "Avoid it until the exam",
+      "Listen to it while doing emails"
+     ],
+     "why": "Turning content into questions creates knowledge gaps that you want to fill."
+    },
+    {
+     "id": "study-4-q7",
+     "l": "study-4",
+     "q": "Which study activity is retrieval practice?",
+     "a": "Closing the notes and answering practice questions",
+     "x": [
+      "Rereading the slides",
+      "Highlighting the textbook",
+      "Copying notes neatly",
+      "Watching the recording again"
+     ],
+     "why": "Retrieval practice means testing yourself."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+/* The colours. Mint is the one everyone starts on.
+   To add a theme: copy a light and a dark block here, add its name in js/look.js, then run npm test, which checks the text stays readable. */
+:root, [data-mode='light'] {
+  color-scheme: light;
+  --on-gum: #173b4a;
+  --bug: #7440bd; --bug-soft: #efe5fb;
+  --green: #17683f; --green-soft: #d9f3e2;
+  --new: #2262bf; --learn: #b5362d;
+}
+[data-mode='dark'] {
+  color-scheme: dark;
+  --bug: #c9a4ff; --bug-soft: #3b2f59;
+  --green: #86dba9; --green-soft: #1b4a3c;
+  --new: #8fbcff; --learn: #ff9c90;
+}
+
+[data-theme='mint'] { --bg: #d8f3ec; --surface: #ffffff; --ink: #173b4a; --muted: #41606b; --line: #a9d6cc; --action: #0a6470; --gum: #ff9fb6; --gum-edge: #e2748f; --gum-soft: #ffc9d5; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='mint'], [data-mode='dark'] [data-theme='mint'] { --bg: #12292f; --surface: #1d3a42; --ink: #e8f6f4; --muted: #a8c5c6; --line: #35565e; --action: #8fe3d6; --gum: #ff9fb6; --gum-edge: #c25f78; --gum-soft: #6b3c4b; --tooth: #2c4f58; }
+
+[data-theme='bubblegum'] { --bg: #fedee6; --surface: #ffffff; --ink: #4a2631; --muted: #6d4a53; --line: #e7b5c1; --action: #843753; --gum: #ff8aab; --gum-edge: #db5f83; --gum-soft: #ffadc0; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='bubblegum'], [data-mode='dark'] [data-theme='bubblegum'] { --bg: #301c22; --surface: #452c32; --ink: #f8edef; --muted: #d1b6bc; --line: #684850; --action: #ffbbcf; --gum: #ff8aab; --gum-edge: #b9516f; --gum-soft: #6b3c4b; --tooth: #62434b; }
+
+[data-theme='sky'] { --bg: #d5eeff; --surface: #ffffff; --ink: #13374c; --muted: #3a596e; --line: #a5cce6; --action: #075a8e; --gum: #ffd057; --gum-edge: #dba52a; --gum-soft: #ffc9d5; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='sky'], [data-mode='dark'] [data-theme='sky'] { --bg: #132530; --surface: #213745; --ink: #e8f2f8; --muted: #abc1d0; --line: #3b5669; --action: #a9d7fe; --gum: #ffd057; --gum-edge: #b0821c; --gum-soft: #6b3c4b; --tooth: #355163; }
+
+[data-theme='lavender'] { --bg: #ece3fc; --surface: #ffffff; --ink: #382c4a; --muted: #5a4f6d; --line: #cabce2; --action: #5f4589; --gum: #ffabd6; --gum-edge: #dd7db0; --gum-soft: #ffc4dc; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='lavender'], [data-mode='dark'] [data-theme='lavender'] { --bg: #261f30; --surface: #383044; --ink: #f2eef8; --muted: #c1b9cf; --line: #574d68; --action: #d9c6ff; --gum: #ffabd6; --gum-edge: #b85f8f; --gum-soft: #6b3c4b; --tooth: #514762; }
+
+[data-theme='peach'] { --bg: #fee6d6; --surface: #ffffff; --ink: #482b16; --muted: #6b4e3a; --line: #e7bea3; --action: #873b28; --gum: #ffa17f; --gum-edge: #de7650; --gum-soft: #ffbfc6; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='peach'], [data-mode='dark'] [data-theme='peach'] { --bg: #2f1f14; --surface: #432f21; --ink: #f7eee8; --muted: #cfb9ab; --line: #664c3b; --action: #ffc0af; --gum: #ffa17f; --gum-edge: #b75f3f; --gum-soft: #6b3c4b; --tooth: #614735; }
+
+[data-theme='lemon'] { --bg: #fcf2c0; --surface: #ffffff; --ink: #3a330d; --muted: #5d5635; --line: #dbce8d; --action: #026548; --gum: #8fe0c0; --gum-edge: #59b592; --gum-soft: #ffc9d0; --tooth: #ffffff; }
+[data-mode='dark'][data-theme='lemon'], [data-mode='dark'] [data-theme='lemon'] { --bg: #272310; --surface: #39341d; --ink: #f2f0e7; --muted: #c3bea7; --line: #595336; --action: #9be3c3; --gum: #8fe0c0; --gum-edge: #468f74; --gum-soft: #6b3c4b; --tooth: #534d30; }

@@ -1,0 +1,112 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import * as L from '../js/logic.js';
+
+const modules = ['1252', '1251', '1253', '1254'].map((c) => L.prepare(JSON.parse(readFileSync(new URL(`../content/year1/semester1/${c}.json`, import.meta.url), 'utf8'))));
+const now = new Date(2027, 0, 10, 12).getTime();
+const lectures = L.allLectures(modules).map((x) => x.lecture), named = (id) => lectures.find((l) => l.id === id);
+const know = (x, state) => { x.questions.forEach((q) => { state.q[q.id] = { last: 'right', at: 1 }; }); x.cards.forEach((c) => { state.c[c.id] = { s: 'review', ivl: 4 }; }); };
+
+test('every card and question belongs to one lecture', () => {
+  for (const part of ['cards', 'questions']) assert.equal(lectures.reduce((n, l) => n + l[part].length, 0), L.allTopics(modules).reduce((n, { topic }) => n + topic[part].length, 0), part);
+});
+test('a topic is learned when its questions are right and its cards are remembered', () => {
+  const t = modules[0].topics[0], state = L.emptyState();
+  assert.equal(L.level(t, state), 0); assert.equal(L.started(t, state), false);
+  know(t, state); assert.equal(L.level(t, state), 1); assert.ok(L.learned(t, state)); assert.equal(L.level(t.lectures[0], state), 1);
+  state.q[t.questions[0].id].last = 'wrong';
+  assert.equal(L.mistakes(t, state).length, 1);
+});
+test('the lecture to do next: first the biggest module, then carry on, then the next one, and shaky topics jump the queue', () => {
+  const state = L.emptyState(), next = () => L.suggest(modules, state).lecture.id;
+  assert.equal(next(), 'carbs');
+  state.q['carbs-q1'] = { last: 'right', at: 1 }; const one = modules.slice(0, 1);
+  assert.equal(L.suggest(one, state).lecture.id, 'carbs', 'carries on with what is started');
+  know(named('carbs'), state); assert.equal(L.suggest(one, state).lecture.id, 'lipids');
+  state.conf['ethics-trust'] = { v: 1 }; assert.equal(next(), 'ppd-trust');
+  for (const l of lectures) know(l, state); assert.ok(L.suggest(modules, state), 'still suggests something when all is learned');
+});
+test('new cards come from every module, and from started lectures first', () => {
+  const state = L.emptyState(), of = (cards) => new Set(cards.map((c) => modules.findIndex((m) => m.topics.some((t) => t.cards.includes(c)))));
+  const order = L.newOrder(modules, state); assert.equal(order.length, lectures.reduce((n, l) => n + l.cards.length, 0)); assert.equal(of(order.slice(0, 20)).size, 4);
+  state.c['pop-3-1'] = { s: 'review', ivl: 1 }; assert.ok(L.newOrder(modules, state).slice(0, 34).every((c) => c.l === 'pop-3'));
+});
+test('a quiz asks unseen questions first, then mistakes, then the ones answered longest ago', () => {
+  const list = named('blood').questions, state = L.emptyState();
+  list.slice(0, 5).forEach((q, i) => { state.q[q.id] = { last: i === 0 ? 'wrong' : 'right', at: 100 - i }; });
+  const ids = L.questionSet(list, state, 12).map((q) => q.id);
+  assert.equal(ids.length, 12); assert.ok(!ids.slice(0, 10).some((id) => state.q[id])); assert.deepEqual(ids.slice(10), [list[0].id, list[4].id]);
+});
+test('a full mock is 80 questions, split like the real paper by credits', () => {
+  assert.deepEqual(L.mockCounts(modules, 80), { 1251: 14, 1252: 40, 1253: 13, 1254: 13 });
+  assert.equal(L.mockSize(modules, 40), 40); assert.equal(L.mockSize([modules[3]], 50), 50);
+});
+test('new mocks use questions not seen in earlier mocks first, and keep their own copy', () => {
+  const state = L.emptyState();
+  const one = L.buildMock(modules, state, 80, 120, now); state.mocks.a = one;
+  const two = L.buildMock(modules, state, 80, 120, now + 1);
+  const ids = new Set(one.items.map((i) => i.id));
+  assert.equal(one.n, 1); assert.equal(two.n, 2); assert.equal(one.time, 120 * 60000); assert.equal(one.left, one.time);
+  assert.equal(two.items.filter((i) => ids.has(i.id)).length, 0);
+  for (const i of one.items) { assert.equal(i.o.length, 5); assert.ok(i.a >= 0 && i.q && i.why && i.l && i.c === -1); }
+  assert.ok(JSON.stringify(one).length < 100000, 'fits well inside one saved document');
+});
+test('Progress lists the lectures with the biggest share of mistakes', () => {
+  const state = L.emptyState(); for (const id of ['ecg-q1', 'ecg-q2', 'blood-q1']) state.q[id] = { last: 'wrong', at: 1 }; state.q['carbs-q1'] = { last: 'right', at: 1 };
+  assert.deepEqual(L.weakest(modules, state, 5).map((x) => [x.lecture.id, x.wrong]), [['ecg', 2], ['blood', 1]]);
+});
+test('marking counts right answers for each module', () => {
+  const mock = L.buildMock(modules, L.emptyState(), 20, 30, now);
+  mock.items.forEach((i, n) => { i.c = n % 2 ? i.a : -1; });
+  const { score, by } = L.markMock(mock);
+  assert.equal(score, Math.floor(mock.items.length / 2));
+  assert.equal(Object.values(by).reduce((s, m) => s + m.n, 0), mock.items.length);
+});
+test('the streak survives until the end of today and breaks on a missed day', () => {
+  const day = { c: 1 };
+  assert.equal(L.streak({ '2027-01-09': day, '2027-01-08': day }, now), 2);
+  assert.equal(L.streak({ '2027-01-10': day, '2027-01-09': day, '2027-01-07': day }, now), 2);
+  assert.equal(L.streak({ '2027-01-08': day }, now), 0);
+});
+test('the calendar starts on a Monday and marks today', () => {
+  const days = L.calendar({}, now, 2); // 10 January 2027 is a Sunday
+  assert.equal(days.length, 14); assert.equal(days[0].key, '2026-12-28'); assert.equal(days.findIndex((d) => d.today), 13);
+});
+test('the daily brush has 5 different questions, mistakes included', () => {
+  const state = L.emptyState(); state.q['an-trigem-q1'] = { last: 'wrong', at: 1 };
+  const list = L.dailyQuestions(modules, state);
+  assert.equal(new Set(list.map((q) => q.id)).size, 5); assert.ok(list.some((q) => q.id === 'an-trigem-q1'));
+});
+test('joining progress: the newest item wins and days add up; a backup never doubles days', () => {
+  const a = { q: { x: { at: 1, last: 'wrong' } }, days: { d: { c: 2 } }, settings: { name: 'A' } }, b = { q: { x: { at: 2, last: 'right' } }, days: { d: { c: 3, q: 1 } }, settings: { name: 'B', examDate: 'e' } };
+  const m = L.mergeStates(a, b);
+  assert.equal(m.q.x.last, 'right'); assert.deepEqual(m.days.d, { c: 5, q: 1 }); assert.deepEqual(m.settings, { name: 'A', examDate: 'e' });
+  assert.deepEqual(L.mergeStates(a, b, { addDays: false }).days.d, { c: 3, q: 1 });
+});
+test('backups from elsewhere are refused', () => {
+  assert.equal(L.readBackup('nope'), null); assert.equal(L.readBackup('{"app":"other","state":{}}'), null);
+  assert.deepEqual(L.readBackup('{"app":"thirty-two","state":{"q":[],"c":{"a":1},"evil":{}}}'), { ...L.emptyState(), c: { a: 1 } });
+});
+test('exam countdown uses calendar days', () => { assert.equal(L.daysUntil('2027-01-14', now), 4); assert.equal(L.daysUntil('soon', now), null); });
+test('a change that never reached the account goes back in unless the account has a newer one', () => {
+  const account = { c: { a: { at: 5, ivl: 1 }, b: { at: 9, ivl: 9 } }, days: { d: { c: 4, q: 1 } }, settings: { name: 'Old' } };
+  const held = { c: { a: { at: 5, ivl: 2 }, b: { at: 8, ivl: 1 }, n: { at: 1 } }, days: { d: { c: 3, q: 2 } }, settings: { name: 'New' } };
+  assert.deepEqual(L.lateChanges(account, held), { c: { a: { at: 5, ivl: 2 }, n: { at: 1 } }, days: { d: { c: 4, q: 2 } }, settings: { name: 'New' } });
+});
+test('matching ignores field order but not values', () => {
+  assert.ok(L.same({ a: 1, b: [1, { c: 2 }] }, { b: [1, { c: 2 }], a: 1 }));
+  for (const [a, b] of [[{ a: 1 }, { a: 2 }], [{ a: 1 }, {}], [{ a: undefined }, { b: undefined }], [[1], { 0: 1 }], [null, {}]]) assert.equal(L.same(a, b), false);
+});
+
+test('name that tooth: every tooth gets its right number, with five different answers', async () => {
+  const { toothQuestions } = await import('../js/diagram.js');
+  const all = toothQuestions(32), first = { UR: 1, UL: 2, LL: 3, LR: 4 };
+  assert.equal(new Set(all.map((q) => q.id)).size, 32);
+  for (const q of all) {
+    const side = q.id.slice(6, 8), n = q.id.slice(8);
+    assert.ok([`${side}${n}`, `${first[side]}${n}`].includes(q.a), q.id);
+    assert.equal(new Set([q.a, ...q.x]).size, 5, q.id);
+    assert.ok(q.why.includes(`${side}${n} in Palmer, ${first[side]}${n} in FDI`));
+  }
+});
