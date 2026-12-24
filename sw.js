@@ -1,6 +1,8 @@
 // Keeps a copy of the site so it opens without a connection.
 // Online, it always asks for the newest version first.
-const CACHE = 'thirty-two-11';
+const CACHE = 'thirty-two-12';
+// GitHub Pages lets browsers reuse a file for ten minutes without asking. This asks every time, so an update shows straight away.
+const NEWEST = { cache: 'no-cache' };
 const SHELL = [
   './', 'css/themes.css', 'css/style.css', 'fonts/atkinson-next.woff2', 'fonts/dynapuff.woff2', 'icons/icon.svg', 'manifest.webmanifest', 'vendor/sql-wasm.js', 'vendor/sql-wasm-browser.wasm',
   ...['anki', 'apkg', 'app', 'chart', 'cloud', 'confetti', 'diagram', 'dom', 'firebase-config', 'logic', 'look', 'mascot', 'notes', 'store'].map((f) => `js/${f}.js`),
@@ -9,7 +11,7 @@ const SHELL = [
 
 // Every open year and semester listed in site.json, so new ones need no change here.
 async function contentFiles() {
-  const site = await (await fetch('content/site.json', { cache: 'no-cache' })).json();
+  const site = await (await fetch('content/site.json', NEWEST)).json();
   return ['content/site.json', ...site.years.flatMap((y) => y.semesters.filter((x) => y.open && x.open)
     .flatMap((x) => [...x.upper, ...x.lower].map((code) => `content/year${y.year}/semester${x.semester}/${code}.json`)))];
 }
@@ -19,7 +21,7 @@ const SDK = ['app', 'auth', 'firestore'].map((name) => `${FIREBASE}13.5.1/fireba
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
-  e.waitUntil(Promise.all([caches.open(CACHE), contentFiles()]).then(([c, files]) => c.addAll([...SHELL, ...files, ...SDK])));
+  e.waitUntil(Promise.all([caches.open(CACHE), contentFiles()]).then(([c, files]) => c.addAll([...[...SHELL, ...files].map((file) => new Request(file, NEWEST)), ...SDK])));
 });
 
 self.addEventListener('activate', (e) => {
@@ -40,7 +42,7 @@ self.addEventListener('fetch', (e) => {
     // These files never change for a given version.
     e.respondWith(caches.match(request.url, { ignoreVary: true }).then((hit) => hit || fetch(request).then((r) => keep(request, r))));
   } else if (new URL(request.url).origin === location.origin) {
-    e.respondWith(fetch(request).then((r) => keep(request, r))
+    e.respondWith(fetch(request.url, NEWEST).then((r) => keep(request, r))
       .catch(async () => (await caches.match(request, { ignoreSearch: true })) || (request.mode === 'navigate' ? caches.match('./') : Response.error())));
   }
 });

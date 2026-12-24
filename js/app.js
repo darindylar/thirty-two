@@ -166,4 +166,13 @@ try {
   setStatus({ error: 'Sign-in didn\'t load. Check your connection.' });
 }
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// Moves to a new version by itself: straight away if they haven't touched the page yet, or else when they next change page.
+if ('serviceWorker' in navigator) {
+  const sw = navigator.serviceWorker, first = !sw.controller; // A first visit already has the newest version.
+  let touched = false, waiting = false;
+  for (const type of ['pointerdown', 'keydown']) addEventListener(type, () => { touched = true; }, { capture: true, passive: true });
+  sw.addEventListener('controllerchange', () => { if (first) return; if (touched) waiting = true; else location.reload(); });
+  addEventListener('hashchange', () => { if (waiting) location.reload(); });
+  // A page left open for days looks for a new version whenever they come back to it.
+  sw.register('sw.js').then((reg) => document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); })).catch(() => {});
+}

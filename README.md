@@ -51,7 +51,7 @@ Any number of topics works. Old years stay open and keep their progress.
 
 ## Putting changes online
 
-The site is on GitHub Pages. Commit and push to `main`, and the live site updates by itself in a minute or two. Raise the number in `CACHE` at the top of `sw.js` when files are added, renamed or removed.
+The site is on GitHub Pages. Commit and push to `main`, and the live site updates by itself in a minute or two. Raise the number in `CACHE` at the top of `sw.js` with every update. That makes pages that are already open move to the new version by themselves, and it keeps new files for offline use.
 
 ## Tests
 
@@ -60,6 +60,7 @@ The site is on GitHub Pages. Commit and push to `main`, and the live site update
   - `node tests/pages.mjs <folder>`: layouts, with screenshots.
   - `node tests/flows.mjs <folder>`: every feature. It also saves `one.apkg` and `two.apkg`.
   - `node tests/sync.mjs`: signing in, two devices, offline and privacy rules.
+- `node tests/update.mjs`: an update reaches a browser that still holds the old version. It needs neither the site nor the test database running.
 - `python tests/anki-import.py one.apkg two.apkg` with `EXTRA=1` set: opens the decks with Anki's own code (needs `pip install anki`).
 
 ## Colours and other choices
