@@ -1,10 +1,10 @@
 // Keeps a copy of the site so it opens without a connection.
 // Online, it always asks for the newest version first.
-const CACHE = 'thirty-two-10';
+const CACHE = 'thirty-two-11';
 const SHELL = [
   './', 'css/themes.css', 'css/style.css', 'fonts/atkinson-next.woff2', 'fonts/dynapuff.woff2', 'icons/icon.svg', 'manifest.webmanifest', 'vendor/sql-wasm.js', 'vendor/sql-wasm-browser.wasm',
   ...['anki', 'apkg', 'app', 'chart', 'cloud', 'confetti', 'diagram', 'dom', 'firebase-config', 'logic', 'look', 'mascot', 'notes', 'store'].map((f) => `js/${f}.js`),
-  ...['cards', 'home', 'mocks', 'note-editor', 'notes', 'progress', 'questions', 'settings', 'topic', 'ui', 'welcome'].map((f) => `js/views/${f}.js`),
+  ...['cards', 'home', 'log', 'mocks', 'note-editor', 'notes', 'progress', 'questions', 'settings', 'topic', 'ui', 'welcome'].map((f) => `js/views/${f}.js`),
 ];
 
 // Every open year and semester listed in site.json, so new ones need no change here.

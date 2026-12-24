@@ -95,6 +95,26 @@ test('the daily brush has 5 different questions, mistakes included', () => {
   const list = L.dailyQuestions(modules, state);
   assert.equal(new Set(list.map((q) => q.id)).size, 5); assert.ok(list.some((q) => q.id === 'an-trigem-q1'));
 });
+test('the next exam comes first, and a date saved the old way still counts', () => {
+  const ahead = (s) => L.examsAhead(s, now).map((x) => [x.name, x.days]);
+  assert.deepEqual(ahead({ examDate: '2027-01-14' }), [['', 4]]); assert.deepEqual(ahead({}), []);
+  assert.deepEqual(ahead({ examDate: '2027-01-14', exams: [{ name: 'B', date: '2027-02-10' }, { name: 'Gone', date: '2027-01-09' }, { name: 'A', date: '2027-01-10' }, { name: 'No date', date: '' }] }), [['A', 0], ['B', 31]]);
+  assert.deepEqual(ahead({ examDate: '2027-01-14', exams: [] }), [], 'removed for good');
+});
+test('weeks, best run and card stages are counted right', () => { // now is Sunday 10 January 2027
+  const state = L.emptyState(); state.days = { '2026-12-31': { c: 1 }, '2027-01-01': { q: 1 }, '2027-01-03': { c: 5, n: 2 }, '2027-01-04': { c: 7, n: 3 }, '2027-01-10': { q: 4 } };
+  state.log = { a: { kind: 'study', day: '2027-01-10', mins: 50, at: 1 }, b: { kind: 'study', day: '2027-01-03', mins: 20, at: 1 }, c: { del: true, kind: 'study', day: '2027-01-10', mins: 99, at: 1 } };
+  assert.deepEqual(L.weekTotals(state, now), { days: 2, c: 7, q: 4, n: 3, mins: 50 }); assert.deepEqual(L.weekTotals(state, now, 1), { days: 3, c: 6, q: 1, n: 2, mins: 20 });
+  assert.equal(L.bestStreak(state.days), 2); assert.equal(L.daysRevised(state.days), 5); assert.equal(L.bestStreak({}), 0);
+  const cards = ['a', 'b', 'c', 'd'].map((id) => ({ id })), today = Math.floor(Date.UTC(2027, 0, 10) / 864e5); state.c = { a: { s: 'review', ivl: 30, due: today + 2 }, b: { s: 'review', ivl: 3, due: today - 9 }, c: { s: 'learning', due: now } };
+  assert.deepEqual(L.cardStages(cards, state), { unmet: 1, learning: 1, kept: 1, well: 1 }); assert.deepEqual(L.comingBack(cards, state, now), [2, 0, 1, 0, 0, 0, 0]);
+});
+test('the log: newest first, jobs by date, marks averaged, deleted ones left out', () => {
+  const log = { a: { kind: 'mark', day: '2027-01-02', got: 17, of: 20, at: 1 }, b: { kind: 'mark', day: '2027-01-05', got: 1, of: 2, at: 2 }, c: { kind: 'todo', day: '', at: 3 }, d: { kind: 'todo', day: '2027-02-01', at: 4 }, e: { kind: 'todo', day: '', done: '2027-01-09', at: 5 }, f: { del: true, at: 6 } };
+  assert.deepEqual(L.toDo(log).map((x) => x.id), ['d', 'c']); assert.equal(L.averageMark(log), 68); assert.equal(L.averageMark({}), null); assert.deepEqual(L.logged(log, 'mark').map((x) => x.id), ['b', 'a']);
+  assert.deepEqual([0, 45, 60, 95].map(L.lasted), ['0m', '45m', '1h', '1h 35m']);
+  const joined = L.mergeStates({ ...L.emptyState(), log: { a: { what: 'old', at: 1 } } }, { ...L.emptyState(), log: { a: { del: true, at: 2 }, b: { what: 'new', at: 1 } } }); assert.deepEqual(joined.log, { a: { del: true, at: 2 }, b: { what: 'new', at: 1 } });
+});
 test('joining progress: the newest item wins and days add up; a backup never doubles days', () => {
   const a = { q: { x: { at: 1, last: 'wrong' } }, days: { d: { c: 2 } }, settings: { name: 'A' } }, b = { q: { x: { at: 2, last: 'right' } }, days: { d: { c: 3, q: 1 } }, settings: { name: 'B', examDate: 'e' } };
   const m = L.mergeStates(a, b);

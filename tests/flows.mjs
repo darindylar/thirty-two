@@ -173,6 +173,46 @@ await Promise.all([
     await go(page, '#/settings'); await page.locator('[name=pace][value="100"]').check(); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 400 cards');
     await synced(page); await page.reload(); await page.waitForSelector('.decks'); assert.equal(await page.textContent('.actions .button'), 'Study 400 cards'); assert.deepEqual(page.problems, []);
   }),
+  check('new cards a day: they can write their own number, and a silly one is not saved', async () => {
+    const page = await open(browser); await go(page, '#/settings'); assert.equal(await page.isVisible('#pace-own'), false);
+    await page.getByLabel('My own', { exact: true }).check(); await page.fill('#pace-own', '35'); await page.press('#pace-own', 'Tab'); await page.waitForSelector('text=/At 35 a day/');
+    for (const bad of ['0', '501', '2.5', '']) { await page.fill('#pace-own', bad); await page.press('#pace-own', 'Tab'); await page.waitForSelector('text=Write a whole number from 1 to 500.'); assert.equal((await saved(page)).settings.pace, 35, bad); }
+    await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 140 cards');
+    await synced(page); await page.reload(); await page.waitForSelector('.decks'); await go(page, '#/settings'); assert.ok(await page.getByLabel('My own', { exact: true }).isChecked()); assert.equal(await page.inputValue('#pace-own'), '35');
+    await page.getByLabel('50', { exact: true }).check(); assert.equal(await page.isVisible('#pace-own'), false); await go(page, '#/cards'); assert.equal(await page.textContent('.actions .button'), 'Study 200 cards'); assert.deepEqual(page.problems, []);
+  }),
+  check('exams: several dates, the next one counts down, and one can be removed', async () => {
+    const page = await open(browser), on = (days) => { const d = new Date(Date.now() + days * 864e5); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+    await change(page, `(s) => { s.settings.examDate = '${on(90)}'; }`); await go(page, '#/settings'); assert.equal(await page.inputValue('#exam'), on(90), 'the date saved before is still there');
+    for (const [n, name, days] of [[2, 'Practice exam', 12], [3, 'Last one', -4]]) { await page.click('text=Add another exam'); await page.fill(`#exam-name-${n}`, name); await page.fill(`#exam-${n}`, on(days)); await page.press(`#exam-${n}`, 'Tab'); }
+    await go(page, '#/'); assert.match(await page.textContent('.brush'), /12 days until Practice exam/);
+    await go(page, '#/progress'); assert.deepEqual(await page.locator('.countdown li > :last-child').allTextContents(), ['12 days', '90 days']);
+    await synced(page); await page.reload(); await page.waitForSelector('.countdown'); await go(page, '#/settings'); assert.equal(await page.locator('.exam').count(), 3);
+    await page.click('[aria-label="Remove exam 2"]'); assert.equal(await page.locator('.exam').count(), 2); await go(page, '#/'); assert.match(await page.textContent('.brush'), /90 days until your exam/);
+    await go(page, '#/settings'); await page.click('[aria-label="Remove exam 2"]'); await page.click('[aria-label="Remove exam 1"]'); assert.equal(await page.inputValue('#exam'), ''); await go(page, '#/'); assert.doesNotMatch(await page.textContent('.brush'), /days? until|is today/); assert.deepEqual(page.problems, []);
+  }),
+  check('my log: study time, marks, practicals and a to-do list can be added, changed, deleted and brought back', async () => {
+    const page = await open(browser), kind = (name) => page.getByLabel(name, { exact: true }).check(), numbers = () => page.locator('.numbers strong').allTextContents(); await go(page, '#/progress'); await page.click('text="My log"');
+    await kind('Study time'); await page.fill('#what', 'Read <b>chapter 1</b>'); await page.fill('#mins', '95'); await page.selectOption('#module', '1252'); await page.click('text="Add to my log"'); await page.waitForSelector('.log >> text=Read <b>chapter 1</b>'); await page.waitForSelector('text=/1h 35m, .*Dental and Biomedical/');
+    await kind('Mark'); await page.fill('#what', 'Quiz'); await page.fill('#got', '21'); await page.fill('#of', '20'); await page.click('text="Add to my log"'); await page.waitForSelector("text=Your mark can't be more than the total."); await page.fill('#got', '17'); await page.fill('#note', 'Sugars'); await page.click('text="Add to my log"'); await page.waitForSelector('text=/17 out of 20/');
+    await kind('Practical'); await page.fill('#what', 'Hand washing'); await page.click('text="Add to my log"'); await kind('To do'); assert.equal(await page.inputValue('#day'), ''); await page.fill('#what', 'Email my tutor'); await page.click('text="Add to my list"'); await page.waitForSelector('.to-do >> text=Email my tutor');
+    assert.deepEqual(await numbers(), ['1h 35m', '1h 35m', '85%', '1']);
+    await page.click('[aria-label="Tick off Email my tutor"]'); assert.equal(await page.locator('.to-do').count(), 0); await page.click('text="Not done yet"'); await page.waitForSelector('.to-do >> text=Email my tutor');
+    await page.click('[aria-label="Edit Quiz"]'); assert.equal(await page.inputValue('#note'), 'Sugars'); await page.fill('#got', '10'); await page.click('text="Save changes"'); await page.waitForSelector('text=/10 out of 20/'); assert.equal(await page.locator('.log >> text="Quiz"').count(), 1);
+    await page.click('[aria-label="Delete Quiz"]'); assert.equal(await page.locator('.log >> text="Quiz"').count(), 0); await page.click('text="Undo"'); await page.waitForSelector('text=/10 out of 20/'); await page.waitForSelector('text="Sugars"'); await page.click('[aria-label="Delete Hand washing"]');
+    await synced(page); await page.reload(); await page.waitForSelector('.log'); assert.deepEqual(await numbers(), ['1h 35m', '1h 35m', '50%', '1']); assert.equal(await page.locator('.log li').count(), 3);
+    await go(page, '#/progress'); assert.match(await page.textContent('.weeks'), /Study time logged1h 35m0/); assert.match(await page.textContent('.meters'), /1h 35m logged/); assert.deepEqual(page.problems, []);
+  }),
+  check('search: cards and questions are found, opened, and practised on their own', async () => {
+    const page = await open(browser);
+    await go(page, '#/cards'); await page.fill('#find', 'zzzz'); await page.waitForSelector('text=/Nothing found/'); await page.fill('#find', 'peritubular dentine'); await page.waitForSelector('text=/Found \\d+ cards?/');
+    const found = await page.locator('.found li').count(); assert.equal(await page.locator('.decks').isVisible().catch(() => false), false); assert.equal(await page.locator('.told').first().isVisible(), false); await page.locator('.found summary').first().click(); assert.ok(await page.locator('.told').first().isVisible());
+    await page.click('text="Study these cards"'); await page.waitForSelector('.card-front'); assert.match(await page.textContent('.totals'), new RegExp(`^${found} new`)); await page.goBack(); await page.waitForSelector('.found li'); assert.equal(await page.inputValue('#find'), 'peritubular dentine', 'the search is still there');
+    await page.fill('#find', ''); await page.waitForSelector('.decks');
+    await go(page, '#/questions'); await page.fill('#find', 'peritubular'); await page.waitForSelector('text=/Found \\d+ questions?/'); const asked = await page.locator('.found summary strong').allTextContents();
+    await page.click('text="Answer these questions"'); await page.waitForSelector('.option'); assert.ok(asked.includes((await page.locator('h1').first().textContent()).trim()), 'it asks one that was found');
+    await go(page, '#/quiz/find/zzzz'); await page.waitForTimeout(200); await go(page, '#/cards/study/find/zzzz'); await page.waitForTimeout(200); assert.deepEqual(page.problems, []);
+  }),
   check('own cards: add, edit, study and delete', async () => {
     const page = await open(browser); await go(page, '#/cards/mine');
     await page.fill('#front', 'Why?'); await page.fill('#back', 'Because <i>so</i>'); await page.click('button:text-is("Add card")'); await page.waitForSelector('text=Because <i>so</i>');

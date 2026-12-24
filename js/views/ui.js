@@ -1,8 +1,8 @@
 // Pieces shared by the pages.
-import { h, put } from '../dom.js';
+import { h, plural, put, tally } from '../dom.js';
 import { mascot } from '../mascot.js';
 import * as L from '../logic.js';
-import { bestPart, slug } from '../notes.js';
+import { bestPart, slug, wordsIn } from '../notes.js';
 import { dayKey } from '../anki.js';
 import { getState, save } from '../store.js';
 
@@ -59,6 +59,43 @@ export function sortSwitch() {
     h('input', { type: 'radio', name: 'sort', value: id, checked: id === now, onchange: () => choose(id) }), h('span', {}, h('span', {}, name))))));
 }
 
+/* Searching */
+
+// Marks the words that were searched for.
+export function lit(text, look) {
+  const out = [], low = text.toLowerCase();
+  let at = 0;
+  while (at < text.length) {
+    const next = look.map((w) => [low.indexOf(w, at), w.length]).filter(([i]) => i >= 0).sort((x, y) => x[0] - y[0] || y[1] - x[1])[0];
+    if (!next) break;
+    out.push(text.slice(at, next[0]), h('mark', {}, text.slice(next[0], next[0] + next[1])));
+    at = next[0] + next[1];
+  }
+  return [...out, text.slice(at)];
+}
+
+// A search box and what it finds. "all" is what the page shows when nothing is being searched for.
+// find(asked) gives { hits, total }, show(hit, look) draws one of them, and more(asked) goes above them.
+// "memory" keeps the last search while the site is open, so coming back from a result shows the others again.
+export function finder({ label, example, noun, memory, all, find, show, more }) {
+  let timer = null;
+  const said = h('p', { class: 'hint', role: 'status' }), above = h('div', {}), found = h('ul', { class: 'found' });
+  const input = h('input', { type: 'search', id: 'find', value: memory.asked, placeholder: `For example, ${example}`, autocomplete: 'off', enterkeyhint: 'search',
+    oninput: () => { clearTimeout(timer); timer = setTimeout(run, 120); }, onkeydown: (e) => { if (e.key === 'Enter') { run(); input.blur(); } } });
+  function run() {
+    clearTimeout(timer);
+    memory.asked = input.value.trim();
+    const look = wordsIn(memory.asked), { hits, total } = look.length ? find(memory.asked) : { hits: [], total: 0 };
+    all.hidden = look.length > 0;
+    said.textContent = !look.length ? '' : !total ? 'Nothing found. Try fewer words, or a shorter one.'
+      : total > hits.length ? `The best ${hits.length} of ${tally(total)} ${noun}s` : `Found ${noun === 'place' ? 'in ' : ''}${plural(total, noun)}`;
+    put(above, total > 0 && more?.(memory.asked));
+    put(found, hits.map((x) => show(x, look)));
+  }
+  if (memory.asked) run();
+  return { parts: [h('div', { class: 'find' }, h('label', { for: 'find' }, label), input), said, above, found], stop: () => clearTimeout(timer) };
+}
+
 // A short hint from the tooth. "Got it" hides it for good, on every device.
 export function tip(id, text) {
   if (getState().settings.tips?.[id]) return null;
@@ -68,6 +105,12 @@ export function tip(id, text) {
 }
 
 export const pageHead = (title, text) => h('header', { class: 'page-head' }, h('h1', { tabindex: '-1' }, title), text && h('p', {}, text));
+
+// One number with a few words under it, for a list of them.
+export const big = (value, text) => h('li', {}, h('strong', {}, value), h('span', {}, text));
+
+export const progressTabs = (now) => h('nav', { class: 'place-row', 'aria-label': 'Progress pages' }, [['', 'Overview'], ['log', 'My log']].map(([id, name]) =>
+  h('a', { class: 'place', href: `#/progress${id && `/${id}`}`, 'aria-current': id === now ? 'page' : undefined }, name)));
 
 export const runHead = (back, text, value, max) => h('div', { class: 'run-head' }, link(back, 'Leave', 'back'), h('p', {}, text),
   h('progress', { max, value, 'aria-label': 'Progress' }));

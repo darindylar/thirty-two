@@ -92,7 +92,7 @@ function route() {
     quiz: () => quiz(course, rest[0], rest[1]),
     cards: () => cardsPage(course, ...rest),
     mocks: () => mocksPage(course, ...rest),
-    progress: () => progressPage(course),
+    progress: () => progressPage(course, ...rest),
     settings: () => settings(cloud, course),
   };
   view = Object.hasOwn(pages, page) ? pages[page]() : missing();

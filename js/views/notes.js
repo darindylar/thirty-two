@@ -1,30 +1,18 @@
 import { h, put, plural } from '../dom.js';
 import { toothStatus } from '../chart.js';
 import { allLectures, taughtOrder, wasRead } from '../logic.js';
-import { MAX_SECTION, indexNotes, newSection, noteToSave, searchNotes, sectionsOf, slug, wordsIn } from '../notes.js';
+import { MAX_SECTION, indexNotes, newSection, noteToSave, searchNotes, sectionsOf, slug } from '../notes.js';
 import { getState, save } from '../store.js';
 import { noteEditor } from './note-editor.js';
-import { byLecture, findLecture, link, markRead, missing, pageHead, readTick, rich, sortSwitch, tip } from './ui.js';
+import { byLecture, finder, findLecture, link, lit, markRead, missing, pageHead, readTick, rich, sortSwitch, tip } from './ui.js';
 
 export const notesPage = (course, id, at) => (id ? reading(course, id, at) : list(course));
 
 /* Every lecture, by module, then by topic or by the uni's own lectures, with a search */
 
 const opened = new Map(); // Which modules are folded open, kept while the site is open.
-let asked = ''; // The last search, so coming back from a result shows the others again.
+const memory = { asked: '' }; // The last search.
 
-// Marks the words that were searched for.
-function lit(text, look) {
-  const out = [], low = text.toLowerCase();
-  let at = 0;
-  while (at < text.length) {
-    const next = look.map((w) => [low.indexOf(w, at), w.length]).filter(([i]) => i >= 0).sort((x, y) => x[0] - y[0] || y[1] - x[1])[0];
-    if (!next) break;
-    out.push(text.slice(at, next[0]), h('mark', {}, text.slice(next[0], next[0] + next[1])));
-    at = next[0] + next[1];
-  }
-  return [...out, text.slice(at)];
-}
 // Keeps a long line short, around the first word that matched.
 function snippet(text, look, most = 150) {
   if (text.length <= most) return text;
@@ -34,10 +22,7 @@ function snippet(text, look, most = 150) {
 }
 
 function list(course) {
-  let index = null, timer = null;
-  const input = h('input', { type: 'search', id: 'find', value: asked, placeholder: 'For example, sternal angle', autocomplete: 'off', enterkeyhint: 'search',
-    oninput: () => { clearTimeout(timer); timer = setTimeout(find, 120); }, onkeydown: (e) => { if (e.key === 'Enter') { find(); input.blur(); } } });
-  const said = h('p', { class: 'hint', role: 'status' }), found = h('ul', { class: 'found' });
+  let index = null;
   const all = h('div', {});
   const lecture = (x, state, name = x.name) => h('li', {}, readTick(x, state), link(`#/notes/${x.id}`, name));
   const topics = (m, state) => m.topics.map((t) => h('section', {}, h('h3', {}, link(`#/topic/${t.id}`, t.name)), h('ul', { class: 'rows' }, t.lectures.map((x) => lecture(x, state)))));
@@ -55,22 +40,14 @@ function list(course) {
       return box;
     }));
   }
-  function find() {
-    asked = input.value.trim();
-    const look = wordsIn(asked);
-    all.hidden = look.length > 0;
-    if (!look.length) { said.textContent = ''; put(found); return; }
-    index ??= indexNotes(allLectures(course.modules), getState().notes);
-    const { hits, total } = searchNotes(index, asked);
-    said.textContent = !total ? 'Nothing found. Try fewer words, or a shorter one.' : total > hits.length ? `The best ${hits.length} of ${total} places` : `Found in ${plural(total, 'place')}`;
-    put(found, hits.map((x) => h('li', { 'data-colour': x.module.colour }, link(`#/notes/${x.lecture.id}/${x.section.key}`,
-      [h('span', { class: 'key' }, x.lecture.name), h('strong', {}, lit(x.section.name, look)), x.line && h('span', { class: 'line' }, lit(snippet(x.line, look), look))]))));
-  }
   draw();
-  if (asked) find();
+  const search = finder({ label: 'Search all the notes', example: 'sternal angle', noun: 'place', memory, all,
+    find: (asked) => searchNotes(index ??= indexNotes(allLectures(course.modules), getState().notes), asked),
+    show: (x, look) => h('li', { 'data-colour': x.module.colour }, link(`#/notes/${x.lecture.id}/${x.section.key}`,
+      [h('span', { class: 'key' }, x.lecture.name), h('strong', {}, lit(x.section.name, look)), x.line && h('span', { class: 'line' }, lit(snippet(x.line, look), look))])) });
   const el = h('div', { class: 'narrow' }, pageHead('Notes', 'Every lecture, in the order it\'s taught. Tap one to read it.'),
-    h('div', { class: 'find' }, h('label', { for: 'find' }, 'Search all the notes'), input), said, found, all);
-  return { el, title: 'Notes', onData() { index = null; draw(); }, leave: () => clearTimeout(timer) };
+    search.parts, all);
+  return { el, title: 'Notes', onData() { index = null; draw(); }, leave: search.stop };
 }
 
 /* One lecture's notes */

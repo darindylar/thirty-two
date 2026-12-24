@@ -41,11 +41,11 @@ export async function startCloud() {
 // Every change sends its whole document to each device, and one document can hold 1 MB at most,
 // so saved data is split up under users/{uid}:
 //   data/progress    settings, how sure they feel, lectures read and days
-//   data/mine        cards they wrote
+//   data/mine        cards they wrote, and their log
 //   learn/{lecture}  answers and card timings for one lecture ("my" for their own cards)
 //   notes/{section}  one changed part of the notes
 //   mocks/{mock}     one mock
-const PROGRESS = ['settings', 'conf', 'days'];
+const PROGRESS = ['settings', 'conf', 'days'], MINE = ['mine', 'log'];
 const lectureOf = (id) => (id.startsWith('my-') ? 'my' : id.replace(/-q?\d+$/, ''));
 
 function connect(uid) {
@@ -56,7 +56,7 @@ function connect(uid) {
     async write(change) {
       // Writing an empty group would wipe that group in the account, so only filled ones are sent.
       const sets = [];
-      for (const [name, parts] of [['progress', PROGRESS], ['mine', ['mine']]]) {
+      for (const [name, parts] of [['progress', PROGRESS], ['mine', MINE]]) {
         const data = filled(change, parts);
         if (Object.keys(data).length) sets.push([at('data', name), data, { merge: true }]);
       }
@@ -77,7 +77,7 @@ function connect(uid) {
       const state = () => {
         const c = {}, q = {};
         for (const lecture of got.learn.values()) { Object.assign(c, lecture.c); Object.assign(q, lecture.q); }
-        return { ...filled(got.progress, PROGRESS), ...filled(got.mine, ['mine']), c, q, notes: Object.fromEntries(got.notes), mocks: Object.fromEntries(got.mocks) };
+        return { ...filled(got.progress, PROGRESS), ...filled(got.mine, MINE), c, q, notes: Object.fromEntries(got.notes), mocks: Object.fromEntries(got.mocks) };
       };
       const update = (name) => (snap) => {
         if (snap.docChanges) snap.docChanges().forEach(({ type, doc }) => (type === 'removed' ? got[name].delete(doc.id) : got[name].set(doc.id, doc.data())));

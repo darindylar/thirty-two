@@ -4,9 +4,10 @@ import { celebrate } from '../confetti.js';
 import { labelQuestions, toothQuestions } from '../diagram.js';
 import * as L from '../logic.js';
 import { sortDeck } from '../anki.js';
+import { indexItems, searchItems } from '../notes.js';
 import { getState, save } from '../store.js';
 import { everyCard, newLeft, studyRun } from './cards.js';
-import { LETTERS, bump, byLecture, empty, findLecture, findSeries, findTopic, keys, link, livePage, missing, mistakesIn, notesFor, options, pageHead, record, runHead, sortSwitch, tip } from './ui.js';
+import { LETTERS, bump, byLecture, empty, findLecture, findSeries, findTopic, finder, keys, link, lit, missing, mistakesIn, notesFor, options, pageHead, record, runHead, sortSwitch, tip } from './ui.js';
 
 const MIXED = 10;
 const opened = new Set(); // Which modules are folded open, kept while the site is open.
@@ -17,16 +18,25 @@ function known(course, state) {
   return going.length >= MIXED ? going : L.allQuestions(course.modules);
 }
 
+const memory = { asked: '' }; // The last search.
+const questionIndex = (course) => indexItems(L.allLectures(course.modules).flatMap(({ lecture, module }) => lecture.questions.map((q) => ({ q, module, name: lecture.name, head: q.q, body: `${q.a}\n${q.why}` }))));
+const LAST = { right: 'You got this right last time', wrong: 'You got this wrong last time' };
+// A question that was found. The answer stays folded away, so they can test themselves first.
+const foundQuestion = (course) => ({ q, module, name }, look) => h('li', { 'data-colour': module.colour }, h('details', {},
+  h('summary', {}, h('span', { class: 'key' }, name), h('strong', {}, lit(q.q, look))),
+  h('div', { class: 'told' }, h('p', { class: 'review-a' }, lit(q.a, look)), h('p', {}, lit(q.why, look)), h('p', { class: 'hint' }, LAST[getState().q[q.id]?.last] || 'Not answered yet'), notesFor(course, q))));
+
 export function questionsPage(course) {
-  return livePage('Questions', 'narrow', () => {
+  const all = h('div', {});
+  let index = null;
+  function draw() {
     const state = getState(), wrong = mistakesIn(course).length, going = known(course, state).length < L.allQuestions(course.modules).length;
     const right = (questions) => { const n = questions.filter((q) => state.q[q.id]?.last === 'right').length; return n ? `${n} of ${questions.length} right` : plural(questions.length, 'question'); };
     const row = (href, name, questions) => h('li', {}, link(href, name), h('span', {}, right(questions)));
     const topics = (m) => m.topics.filter((t) => t.questions.length).map((t) => row(`#/quiz/topic/${t.id}`, t.name, t.questions));
     const lectures = (one) => one.lectures.filter((x) => x.questions.length).map((x) => row(`#/quiz/series/${x.id}`, x.heading, x.questions));
     const series = (m) => m.series.filter((one) => one.questions.length).map((one) => h('section', {}, h('h4', {}, link(`#/quiz/series/${one.id}`, one.name)), h('ul', { class: 'rows' }, lectures(one))));
-    return [
-      pageHead('Questions', 'Pick the best answer. You\'ll see why straight away.'),
+    put(all,
       h('div', { class: 'choices two' },
         link('#/quiz/mixed', [h('strong', {}, 'Mixed'), h('span', {}, `${MIXED} questions from ${going ? 'the lectures you\'ve started' : 'everywhere'}`)], 'choice main'),
         link('#/quiz/mistakes', [h('strong', {}, bugIcon(), 'Sugar bugs'), h('span', {}, wrong ? `${plural(wrong, 'mistake')} to fix` : 'No mistakes to fix')], 'choice'),
@@ -42,8 +52,13 @@ export function questionsPage(course) {
         box.addEventListener('toggle', () => { if (box.open) opened.add(m.code); else opened.delete(m.code); });
         return box;
       }),
-      tip('questions', 'Mixed is the best one for remembering. Jumping between topics feels harder, and that\'s why it works.')];
-  });
+      tip('questions', 'Mixed is the best one for remembering. Jumping between topics feels harder, and that\'s why it works.'));
+  }
+  draw();
+  const search = finder({ label: 'Search all the questions', example: 'dentine', noun: 'question', memory, all, show: foundQuestion(course),
+    find: (asked) => searchItems(index ??= questionIndex(course), asked),
+    more: (asked) => h('div', { class: 'actions' }, link(`#/quiz/find/${encodeURIComponent(asked)}`, 'Answer these questions', 'button')) });
+  return { el: h('div', { class: 'narrow' }, pageHead('Questions', 'Pick the best answer. You\'ll see why straight away.'), search.parts, all), title: 'Questions', onData: draw, leave: search.stop };
 }
 
 const CHEERS = ['Correct!', 'Spotless!', 'Yes, that\'s it!', 'Sparkling!'];
@@ -102,6 +117,7 @@ export function quiz(course, kind, id) {
     module: () => { const m = course.modules.find((x) => x.code === id); return m && [m.name, pick(m.topics.flatMap((t) => t.questions)), '#/questions']; },
     topic: () => { const t = findTopic(course, id); return t && [t.topic.name, pick(t.topic.questions), `#/topic/${id}`]; },
     series: () => { const x = findSeries(course, id); return x && [x.title, pick(x.questions), '#/questions']; },
+    find: () => id && [`Questions about "${id}"`, pick(searchItems(questionIndex(course), id, Infinity).hits.map((x) => x.q)), '#/questions'],
     lecture: () => { const x = findLecture(course, id); return x && [x.lecture.name, pick(x.lecture.questions), `#/topic/${x.topic.id}`]; },
   };
   const set = Object.hasOwn(sets, kind || '') && sets[kind]();

@@ -3,8 +3,9 @@ import { mascot } from '../mascot.js';
 import { celebrate } from '../confetti.js';
 import * as A from '../anki.js';
 import { allLectures, keyFirst, newOrder } from '../logic.js';
+import { indexItems, searchItems } from '../notes.js';
 import { getState, save } from '../store.js';
-import { bump, byLecture, download, empty, findLecture, findSeries, findTopic, keys, link, livePage, missing, pageHead, runHead, sortSwitch, tip, today } from './ui.js';
+import { bump, byLecture, download, empty, findLecture, findSeries, findTopic, finder, keys, link, lit, missing, notesFor, pageHead, runHead, sortSwitch, tip, today } from './ui.js';
 
 // New cards a day. Each module has its own count, and so do the student's own cards ("mine").
 export const perDay = () => getState().settings.pace || A.NEW_PER_DAY;
@@ -41,6 +42,10 @@ function deckFor(course, kind, id) {
     const x = findSeries(course, id);
     return x && { title: x.title, back: '#/cards', cards: () => x.cards, quiz: x.questions.length > 0 && `#/quiz/series/${id}` };
   }
+  if (kind === 'find' && id) {
+    const found = searchItems(cardIndex(course), id, Infinity).hits.map((x) => x.card);
+    return { title: `Cards about "${id}"`, back: '#/cards', cards: () => found };
+  }
   const hit = kind === 'topic' && findTopic(course, id);
   return hit ? { title: hit.topic.name, back: `#/topic/${id}`, cards: () => hit.topic.cards } : null;
 }
@@ -57,9 +62,27 @@ export function cardsPage(course, page = '', kind, id) {
 
 const number = (cls, n, label) => h('td', { class: `${n ? cls : 'zero'}` }, h('span', { class: 'unseen' }, `${label} `), n);
 
+const memory = { asked: '' }; // The last search.
+const cardIndex = (course) => indexItems([...ownCards(course).map((card) => ({ card, name: 'My cards' })),
+  ...allLectures(course.modules).flatMap(({ lecture, module }) => lecture.cards.map((card) => ({ card, module, name: lecture.name })))]
+  .map((x) => ({ ...x, head: x.card.f, body: x.card.b })));
+
+function whenNext(card) {
+  if (!card?.s || card.s === 'new') return 'Not met yet';
+  if (card.s !== 'review') return 'Still learning';
+  const days = card.due - A.dayNumber(Date.now());
+  return days <= 0 ? 'Due today' : days === 1 ? 'Comes back tomorrow' : `Comes back in ${days} days`;
+}
+// A card that was found. The answer stays folded away, so they can test themselves first.
+const foundCard = (course) => ({ card, module, name }, look) => h('li', { 'data-colour': module?.colour }, h('details', {},
+  h('summary', {}, h('span', { class: module ? 'key' : 'hint' }, name), h('strong', {}, lit(card.f, look))),
+  h('div', { class: 'told' }, h('p', {}, lit(card.b, look)), h('p', { class: 'hint' }, whenNext(getState().c[card.id])),
+    module ? notesFor(course, { l: card.l, q: card.f, a: card.b, why: '' }) : h('p', { class: 'go-over' }, link('#/cards/mine', 'Change it')))));
+
 function deckList(course) {
-  const open = new Set();
-  return livePage('Cards', 'narrow', (draw) => {
+  const open = new Set(), head = h('div', {}), page = h('div', {});
+  let index = null;
+  function draw() {
     const now = Date.now(), { c } = getState();
     const row = (href, name, cards, { colour, cls = '', toggle, most = newLeft } = {}) => {
       const n = A.counts(A.sortDeck(cards, c, now, most));
@@ -77,8 +100,8 @@ function deckList(course) {
     const series = (m) => (m.series.length === 1 ? lectures(m.series[0]) : m.series.filter((one) => one.cards.length).map((one) => [
       row(`#/cards/study/series/${one.id}`, one.name, one.cards, { cls: 'sub', most: set, toggle: folder(one.id, `Lectures in ${one.name}`) }), open.has(one.id) && lectures(one)]));
     const waiting = Object.values(A.counts(A.sortDeck(all, c, now, newLeft))).reduce((a, b) => a + b, 0);
-    return [
-      pageHead('Cards', waiting ? 'Think of the answer, flip the card, say how it went.' : 'You\'re all caught up. More cards will come back soon.'),
+    put(head, pageHead('Cards', waiting ? 'Think of the answer, flip the card, say how it went.' : 'You\'re all caught up. More cards will come back soon.'));
+    put(page,
       h('div', { class: 'actions' }, link('#/cards/study/all', waiting ? `Study ${plural(waiting, 'card')}` : 'Study all cards', 'button big')),
       sortSwitch(),
       h('table', { class: 'decks' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Deck'), ['New', 'Learn', 'Due'].map((x) => h('th', { scope: 'col' }, x)))),
@@ -89,8 +112,13 @@ function deckList(course) {
       tip('cards', `New cards are blue, ones you're still learning are red, and green ones are due for another look. You get ${set} new ones a day from each module, key cards first. Tap a deck to study just that one, or the arrow to see what's inside.`),
       h('div', { class: 'choices two' },
         link('#/cards/mine', [h('strong', {}, 'Make your own'), h('span', {}, mine.length ? `${plural(mine.length, 'card')} so far` : 'Add cards in your own words')], 'choice'),
-        link('#/cards/export', [h('strong', {}, 'Take them to Anki'), h('span', {}, 'Download a ready-made deck')], 'choice'))];
-  });
+        link('#/cards/export', [h('strong', {}, 'Take them to Anki'), h('span', {}, 'Download a ready-made deck')], 'choice')));
+  }
+  draw();
+  const search = finder({ label: 'Search all the cards', example: 'enamel', noun: 'card', memory, all: page, show: foundCard(course),
+    find: (asked) => searchItems(index ??= cardIndex(course), asked),
+    more: (asked) => h('div', { class: 'actions' }, link(`#/cards/study/find/${encodeURIComponent(asked)}`, 'Study these cards', 'button')) });
+  return { el: h('div', { class: 'narrow' }, head, search.parts, page), title: 'Cards', onData() { index = null; draw(); }, leave: search.stop };
 }
 
 /* Studying */

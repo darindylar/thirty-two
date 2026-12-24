@@ -3,7 +3,7 @@ import { mkdirSync } from 'node:fs';
 import { launch, open, go, check, assert, change, inside } from './lib.mjs';
 const out = process.argv[2]; mkdirSync(out, { recursive: true });
 const sizes = { phone: { width: 375, height: 812, }, small: { width: 320, height: 640 }, tablet: { width: 820, height: 1180 }, laptop: { width: 1366, height: 768 } };
-const routes = { home: '#/', brush: '#/brush', topic: '#/topic/mouth-neck', topic2: '#/topic/staying-safe', questions: '#/questions', quiz: '#/quiz/topic/mouth-neck', label: '#/quiz/label', teeth: '#/quiz/teeth', notes: '#/notes', reading: '#/notes/an-trigem', reading2: '#/notes/perio', reading3: '#/notes/blood', cards: '#/cards', study: '#/cards/study/all', mine: '#/cards/mine', export: '#/cards/export', mocks: '#/mocks', paper: '#/mocks/2', review: '#/mocks/1', progress: '#/progress', settings: '#/settings', missing: '#/nope' };
+const routes = { home: '#/', brush: '#/brush', topic: '#/topic/mouth-neck', topic2: '#/topic/staying-safe', questions: '#/questions', quiz: '#/quiz/topic/mouth-neck', label: '#/quiz/label', teeth: '#/quiz/teeth', notes: '#/notes', reading: '#/notes/an-trigem', reading2: '#/notes/perio', reading3: '#/notes/blood', cards: '#/cards', study: '#/cards/study/all', mine: '#/cards/mine', export: '#/cards/export', mocks: '#/mocks', paper: '#/mocks/2', review: '#/mocks/1', log: '#/progress/log', progress: '#/progress', settings: '#/settings', missing: '#/nope' };
 import { seed } from './seed.mjs';
 const browser = await launch();
 // The things that go wrong on some screens: too wide, tab names or tables cut off, buttons too small to tap.
@@ -15,7 +15,7 @@ const faults = (page) => page.evaluate(() => {
   const bar = document.querySelector('.bar'); if (bar.scrollWidth > bar.clientWidth) bad.push('the top bar overflows');
   const cut = [...document.querySelectorAll('.table-box')].filter((b) => b.scrollWidth > b.clientWidth).length;
   if (cut) bad.push(`${cut} tables cut off`);
-  const tiny = [...document.querySelectorAll('main button, main .button, .tabs a, .gear, main summary, .look label, .sort label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
+  const tiny = [...document.querySelectorAll('main button, main .button, main select, .place-row a, .tabs a, .gear, main summary, .look label:has(input[type=radio]), .segments label')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 40 || x.width < 40); }).map((b) => b.textContent.slice(0, 20));
   if (tiny.length) bad.push(`small buttons: ${tiny}`);
   return bad;
 });
@@ -25,6 +25,9 @@ async function unfold(page) {
   await page.evaluate(() => document.querySelectorAll('.notes-module').forEach((x) => { x.open = true; }));
   for (const id of ['1252', 'anatomy', '1251']) if (await page.locator(`.toggle[data-id="${id}"][aria-expanded=false]`).count()) await page.click(`.toggle[data-id="${id}"]`);
 }
+// A search with one answer open, and each kind of log entry being written.
+const typed = { 'cards-found': ['#/cards', 'enamel'], 'questions-found': ['#/questions', 'dentine'], 'notes-found': ['#/notes', 'nerve'] };
+async function look(page, words) { await page.fill('#find', words); await page.waitForSelector('.found li'); if (await page.locator('.found summary').count()) await page.locator('.found summary').first().click(); }
 // Every page on every common screen, at the normal and the biggest text size.
 const screens = [[320, 568], [360, 740], [390, 844], [430, 932], [844, 390], [600, 960], [744, 1133], [768, 1024], [820, 1180], [1024, 768], [1180, 820], [1280, 720], [1536, 864], [1920, 1080]];
 const sweep = ['normal', 'biggest'].map((size) => check(`every page fits ${screens.length} screen sizes with ${size} text`, async () => {
@@ -39,6 +42,17 @@ const sweep = ['normal', 'biggest'].map((size) => check(`every page fits ${scree
     await go(page, hash); await unfold(page);
     for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `${r} at ${width}: ${x}`)); }
   }
+  for (const [r, [hash, words]] of Object.entries(typed)) {
+    await go(page, hash); await look(page, words);
+    for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `${r} at ${width}: ${x}`)); }
+  }
+  await go(page, '#/progress/log');
+  for (const kind of ['Study time', 'Mark', 'Practical', 'To do']) {
+    await page.getByLabel(kind, { exact: true }).check();
+    for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `logging ${kind} at ${width}: ${x}`)); }
+  }
+  await go(page, '#/settings'); await page.getByLabel('My own', { exact: true }).check(); assert.ok(await page.isVisible('#pace-own'));
+  for (const [width, height] of screens) { await page.setViewportSize({ width, height }); bad.push(...(await faults(page)).map((x) => `own number at ${width}: ${x}`)); }
   assert.deepEqual([...bad, ...page.problems], []);
 }));
 const themes = ['bubblegum', 'sky', 'lavender', 'peach', 'lemon'].map((theme, i) => check(`theme pictures: ${theme}`, async () => {

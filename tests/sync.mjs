@@ -87,6 +87,13 @@ await Promise.all([
     await b.click('text=Finish the mock'); await b.click('.confirm .button'); await b.waitForSelector('text=Your answers'); await synced(b);
     await go(a, '#/mocks'); await a.waitForSelector('text=/Mock 1/'); await a.click('.rows a:text-is("Mock 1")'); await a.waitForSelector('text=Your answers');
   }),
+  check('the log and exam dates reach the second device, and so does deleting', async () => {
+    const [a, b] = await pair();
+    await go(a, '#/settings'); await a.fill('#exam-name', 'Practice'); await a.fill('#exam', '2099-01-01'); await a.press('#exam', 'Tab');
+    await go(a, '#/progress/log'); await a.getByLabel('To do', { exact: true }).check(); await a.fill('#what', 'Shared job'); await a.click('text="Add to my list"'); await synced(a);
+    await go(b, '#/progress/log'); await b.waitForSelector('.to-do >> text=Shared job'); await go(b, '#/progress'); await b.waitForSelector('.countdown >> text=Practice'); await go(b, '#/progress/log');
+    await b.click('[aria-label="Delete Shared job"]'); await synced(b); await a.waitForSelector('.to-do', { state: 'detached' });
+  }),
   check('it only says saved once a full account has really been saved, and a new device gets all of it', async () => {
     const email = who(), a = await open(browser, {}, { email: null }); await enter(a, email, { create: true }); await inside(a); await synced(a);
     const size = await a.evaluate(async () => {

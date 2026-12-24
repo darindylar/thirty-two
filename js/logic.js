@@ -1,7 +1,7 @@
 // Pure functions: no page, no network. Tested in tests/logic.test.js.
 import { DAY, dayKey, dayNumber } from './anki.js';
 
-export const PARTS = ['settings', 'q', 'c', 'conf', 'notes', 'mine', 'mocks', 'days'];
+export const PARTS = ['settings', 'q', 'c', 'conf', 'notes', 'mine', 'log', 'mocks', 'days'];
 export const emptyState = () => Object.fromEntries(PARTS.map((p) => [p, {}]));
 
 export const keyFirst = (cards) => [...cards].sort((a, b) => (b.k || 0) - (a.k || 0));
@@ -149,6 +149,81 @@ export function daysUntil(dateText, now) {
   return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / DAY);
 }
 
+// Their exam dates. At first the site kept only one, without a name.
+export const examsOf = (settings) => settings.exams || (settings.examDate ? [{ id: 'first', name: '', date: settings.examDate }] : []);
+// The ones still to come, soonest first.
+export const examsAhead = (settings, now) => examsOf(settings).map((x) => ({ ...x, days: daysUntil(x.date, now) }))
+  .filter((x) => x.days !== null && x.days >= 0).sort((a, b) => a.days - b.days);
+
+/* What Progress shows */
+
+const dayOf = (key) => Date.parse(key) / DAY; // The day number of a yyyy-mm-dd date.
+
+// The most days in a row they've ever managed.
+export function bestStreak(days) {
+  let best = 0, run = 0, last = null;
+  for (const at of Object.keys(days).filter((k) => active(days[k])).map(dayOf).sort((a, b) => a - b)) {
+    run = at === last + 1 ? run + 1 : 1;
+    last = at;
+    best = Math.max(best, run);
+  }
+  return best;
+}
+export const daysRevised = (days) => Object.values(days).filter(active).length;
+
+// Everything done in one week, Monday to Sunday. back = 1 is last week.
+export function weekTotals(state, now, back = 0) {
+  const today = dayNumber(now), first = today - ((today + 3) % 7) - back * 7, inWeek = (key) => dayOf(key) >= first && dayOf(key) < first + 7;
+  const out = { days: 0, c: 0, q: 0, n: 0, mins: 0 };
+  for (const [key, day] of Object.entries(state.days)) {
+    if (!inWeek(key)) continue;
+    if (active(day)) out.days++;
+    for (const k of ['c', 'q', 'n']) out[k] += day[k] || 0;
+  }
+  out.mins = minutes(logged(state.log, 'study').filter((x) => inWeek(x.day)));
+  return out;
+}
+
+// How many of every answer they've given were right.
+export function answers(questions, state) {
+  const seen = questions.map((q) => state.q[q.id]).filter(Boolean), sum = (k) => seen.reduce((n, x) => n + (x[k] || 0), 0);
+  return { n: sum('n'), r: sum('r') };
+}
+
+// How far along each card is. Like Anki, one that comes back after 3 weeks or more is known well.
+export const KNOWN_WELL = 21;
+export function cardStages(cards, state) {
+  const out = { unmet: 0, learning: 0, kept: 0, well: 0 };
+  for (const { id } of cards) {
+    const card = state.c[id];
+    out[!card?.s || card.s === 'new' ? 'unmet' : card.s !== 'review' ? 'learning' : card.ivl >= KNOWN_WELL ? 'well' : 'kept']++;
+  }
+  return out;
+}
+
+// How many cards come back on each of the next few days. Late ones, and ones still being learned, count for today.
+export function comingBack(cards, state, now, count = 7) {
+  const today = dayNumber(now), out = Array(count).fill(0);
+  for (const { id } of cards) {
+    const card = state.c[id];
+    if (!card?.s || card.s === 'new') continue;
+    const at = card.s === 'review' ? Math.max(0, card.due - today) : 0;
+    if (at < count) out[at]++;
+  }
+  return out;
+}
+
+/* The student's own log: study time, marks, practicals and things to do */
+
+// Newest first. Deleted ones stay as a marker, so they go from every device.
+export const logged = (log, kind) => Object.entries(log).filter(([, x]) => !x.del && (!kind || x.kind === kind)).map(([id, x]) => ({ ...x, id }))
+  .sort((a, b) => (b.done || b.day).localeCompare(a.done || a.day) || b.at - a.at);
+export const minutes = (entries) => entries.reduce((sum, x) => sum + (x.mins || 0), 0);
+export const lasted = (mins) => (mins < 60 ? `${mins}m` : `${Math.floor(mins / 60)}h${mins % 60 ? ` ${mins % 60}m` : ''}`);
+// Things still to do, the soonest first and the ones without a date last.
+export const toDo = (log) => logged(log, 'todo').filter((x) => !x.done).sort((a, b) => (a.day || '9').localeCompare(b.day || '9') || a.at - b.at);
+export const averageMark = (log) => { const marks = logged(log, 'mark').filter((x) => x.of > 0); return marks.length ? Math.round(mean(marks.map((x) => x.got / x.of)) * 100) : null; };
+
 export function shuffle(list, random = Math.random) {
   const out = [...list];
   for (let i = out.length - 1; i > 0; i--) {
@@ -212,7 +287,7 @@ export function markMock(mock) {
 // separate work (signing in), and not when they may be the same work (a backup).
 export function mergeStates(account, device, { addDays = true } = {}) {
   const out = structuredClone({ ...emptyState(), ...account });
-  for (const part of ['q', 'c', 'conf', 'notes', 'mine', 'mocks']) {
+  for (const part of ['q', 'c', 'conf', 'notes', 'mine', 'log', 'mocks']) {
     for (const [id, item] of Object.entries(device[part] || {})) {
       if (!out[part][id] || (item.at || 0) > (out[part][id].at || 0)) out[part][id] = item;
     }

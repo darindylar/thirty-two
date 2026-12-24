@@ -47,30 +47,78 @@ function lookSection() {
   return { el, draw };
 }
 
-// How many new cards to meet each day, and how long that takes.
+// How many new cards to meet each day, and how long that takes. They can pick a number or write their own.
+const PACES = [20, 50, 75, 100], MOST = 500;
 function paceSection(course) {
   const said = h('p', { class: 'hint', role: 'status' });
-  const pick = h('fieldset', { class: 'segments' }, h('legend', {}, 'New cards a day for each module'), h('div', {}, [20, 50, 75, 100].map((n) => h('label', {},
-    h('input', { type: 'radio', name: 'pace', value: n, onchange: () => { save({ settings: { pace: n } }); draw(); } }), h('span', {}, h('span', {}, n))))));
+  let own = false, last = null; // Whether their own number is on show, and the number it was drawn for.
+  const choose = (n) => { last = n; save({ settings: { pace: n } }); draw(); };
+  const option = (value, name, onchange) => h('label', {}, h('input', { type: 'radio', name: 'pace', value, onchange }), h('span', {}, h('span', {}, name)));
+  const pick = h('fieldset', { class: 'segments' }, h('legend', {}, 'New cards a day for each module'), h('div', {},
+    PACES.map((n) => option(n, n, () => { own = false; choose(n); })), option('own', 'My own', () => { own = true; draw(); number.focus(); number.select(); })));
+  const number = h('input', { id: 'pace-own', type: 'number', inputmode: 'numeric', min: 1, max: MOST, step: 1, onchange: () => {
+    const n = Number(number.value);
+    if (Number.isInteger(n) && n >= 1 && n <= MOST) choose(n); else said.textContent = `Write a whole number from 1 to ${MOST}.`;
+  } });
+  const box = h('div', { class: 'own-number' }, h('label', { for: 'pace-own' }, 'Your own number'), number);
   function draw() {
+    if (perDay() !== last) { last = perDay(); own = !PACES.includes(last); }
     const { c } = getState(), left = {};
     for (const x of everyCard(course)) if (!c[x.id]?.s || c[x.id].s === 'new') left[groupOf(x)] = (left[groupOf(x)] || 0) + 1;
     const all = Object.values(left).reduce((a, b) => a + b, 0), most = Math.max(...Object.values(left)); // The biggest module takes the longest.
-    pick.querySelector(`[value="${perDay()}"]`).checked = true;
+    pick.querySelector(`[value="${own ? 'own' : perDay()}"]`).checked = true;
+    box.hidden = !own;
+    if (number !== document.activeElement) number.value = perDay();
     said.textContent = all ? `${plural(all, 'card')} not met yet. At ${perDay()} a day for each module, that takes about ${plural(Math.ceil(most / perDay() / 7), 'week')}. Key cards come first. Each new card also comes back for a few reviews.` : 'You\'ve met every card.';
   }
   draw();
-  return { el: h('section', { class: 'look' }, h('h2', {}, 'Your pace'), pick, said), draw };
+  return { el: h('section', { class: 'look' }, h('h2', {}, 'Your pace'), pick, box, said), draw };
+}
+
+// Any number of exams, each with a date and a name if they like.
+function examSection() {
+  const list = h('div', { class: 'exams' }), said = h('p', { class: 'form-message', role: 'status' });
+  const blank = () => ({ id: `exam-${Date.now().toString(36)}`, name: '', date: '' }), filled = () => rows.filter((x) => x.name || x.date);
+  const saved = () => L.examsOf(getState().settings);
+  let rows = [];
+  const keep = (text) => { save({ settings: { exams: filled() } }); said.textContent = text; };
+  function draw() {
+    put(list, rows.map((x, i) => {
+      const at = i ? `-${i + 1}` : '', nth = rows.length > 1 ? `, exam ${i + 1}` : '';
+      const input = (key, props) => h('input', { ...props, value: x[key], onchange: (e) => { x[key] = e.target.value.trim(); keep('Saved'); remove.hidden = !worth(); } });
+      const worth = () => rows.length > 1 || x.name || x.date;
+      const remove = h('button', { class: 'text-button', 'aria-label': `Remove exam ${i + 1}`, hidden: !worth(), onclick: () => {
+        rows.splice(i, 1);
+        if (!rows.length) rows.push(blank());
+        keep('Exam removed');
+        draw();
+        add.focus();
+      } }, 'Remove');
+      return h('div', { class: 'exam' },
+        h('div', {}, h('label', { for: `exam-name${at}` }, 'Which exam?', h('span', { class: 'unseen' }, nth)), input('name', { id: `exam-name${at}`, maxlength: 60, autocomplete: 'off', placeholder: 'For example, practice exam' })),
+        h('div', {}, h('label', { for: `exam${at}` }, 'Date', h('span', { class: 'unseen' }, nth)), input('date', { id: `exam${at}`, type: 'date' })),
+        remove);
+    }));
+  }
+  const add = h('button', { class: 'button quiet', onclick: () => { rows.push(blank()); draw(); said.textContent = ''; list.lastChild.querySelector('input').focus(); } }, 'Add another exam');
+  // A change from another device waits until they've finished typing.
+  function refresh() {
+    if (list.contains(document.activeElement) || (rows.length && L.same(saved(), filled()))) return;
+    rows = saved().map((x) => ({ ...x }));
+    if (!rows.length) rows.push(blank());
+    draw();
+  }
+  refresh();
+  return { el: h('section', {}, h('h2', {}, 'Your exams'), h('p', {}, 'Home counts down to the next one, and Progress shows them all.'), list, add, said), draw: refresh };
 }
 
 export function settings(cloud, course) {
-  const look = lookSection(), pace = paceSection(course);
+  const look = lookSection(), pace = paceSection(course), exams = examSection();
   const el = h('div', { class: 'narrow settings' });
   function draw() {
     const { settings: now } = getState();
     const said = h('p', { class: 'form-message', role: 'status' });
     const name = h('input', { id: 'name', value: now.name || '', autocomplete: 'given-name', maxlength: 40, onchange: () => { save({ settings: { name: name.value.trim() } }); said.textContent = 'Saved'; } });
-    const date = h('input', { id: 'exam', type: 'date', value: now.examDate || '', onchange: () => { save({ settings: { examDate: date.value } }); said.textContent = 'Saved'; } });
     const backupSaid = h('p', { class: 'form-message', role: 'status' });
     const file = h('input', { id: 'backup', type: 'file', accept: '.json,application/json', onchange: async () => {
       const data = file.files[0] && L.readBackup(await file.files[0].text());
@@ -81,7 +129,8 @@ export function settings(cloud, course) {
     put(el,
       pageHead('Settings'),
       h('section', {}, ...accountSection(cloud)),
-      h('section', {}, h('h2', {}, 'About you'), h('label', { for: 'name' }, 'First name'), name, h('label', { for: 'exam' }, 'Exam date'), date, said),
+      h('section', {}, h('h2', {}, 'About you'), h('label', { for: 'name' }, 'First name'), name, said),
+      exams.el,
       pace.el,
       look.el,
       h('section', {}, h('h2', {}, 'Backup'), h('p', {}, 'Download a copy of your progress and notes to keep somewhere safe.'),
@@ -97,9 +146,8 @@ export function settings(cloud, course) {
   return { el, title: 'Settings', onData() {
     look.draw();
     pace.draw();
-    for (const [id, key] of [['name', 'name'], ['exam', 'examDate']]) {
-      const input = el.querySelector(`#${id}`);
-      if (input !== document.activeElement) input.value = getState().settings[key] || '';
-    }
+    exams.draw();
+    const name = el.querySelector('#name');
+    if (name !== document.activeElement) name.value = getState().settings.name || '';
   } };
 }

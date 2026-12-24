@@ -25,7 +25,13 @@ Run `npm run check` after every change. It finds missing answers, repeated ids a
 
 ## New cards a day
 
-Each module gives 50 new cards a day, key cards first. The student can pick another number in Settings, or press "Learn 20 more" at the end of a deck. The 50 is `NEW_PER_DAY` in `js/anki.js`.
+Each module gives 50 new cards a day, key cards first. The student can pick another number in Settings or write their own (1 to 500), or press "Learn 20 more" at the end of a deck. The 50 is `NEW_PER_DAY` in `js/anki.js`.
+
+## Exams, search and the log
+
+- Settings holds any number of exams, each with a date and a name. Home counts down to the next one and Progress lists them all. They are saved as `settings.exams`.
+- Notes, Cards and Questions each have a search box. The searching is `searchItems` in `js/notes.js`, and the box is `finder` in `js/views/ui.js`.
+- Progress has two pages: Overview (`js/views/progress.js`) and My log (`js/views/log.js`), where the student writes down study time, marks, practicals and things to do. The log is saved with their own cards, in `data/mine`.
 
 ## Opening a new semester or year
 

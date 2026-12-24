@@ -85,6 +85,25 @@ export const indexNotes = (lectures, notes) => lectures.flatMap(({ lecture, modu
   return { lecture, module, section, lines, body, name: plain(lecture.name), heading: plain(section.name), whole: body.join('\n') };
 }));
 
+// Cards and questions, ready to search. Each has a head (what's asked), a body (the answer) and the name of its lecture.
+export const indexItems = (items) => items.map((x) => ({ ...x, low: { head: plain(x.head), body: plain(x.body), name: plain(x.name) } }));
+
+// Finds the ones that have every word. What's asked counts for more than the answer, and whole words for more than bits of them.
+export function searchItems(index, query, most = 30) {
+  const look = wordsIn(query), phrase = plain(query).trim();
+  if (!look.length) return { hits: [], total: 0 };
+  const found = [], begins = (text, w) => text.split(/[^a-z0-9+]+/).some((x) => x.startsWith(w));
+  for (const x of index) {
+    const { head, body, name } = x.low;
+    if (!look.every((w) => head.includes(w) || body.includes(w) || name.includes(w)) || !look.some((w) => head.includes(w) || body.includes(w))) continue;
+    const score = look.reduce((sum, w) => sum + (head.includes(w) ? (begins(head, w) ? 4 : 2) : 0) + (body.includes(w) ? (begins(body, w) ? 2 : 1) : 0), 0)
+      + (look.length > 1 ? (head.includes(phrase) ? 4 : body.includes(phrase) ? 2 : 0) : 0);
+    found.push({ ...x, score });
+  }
+  found.sort((a, b) => b.score - a.score);
+  return { hits: found.slice(0, most), total: found.length };
+}
+
 // Finds the parts that have every word. A match in the heading counts most, then one in the lecture's name.
 export function searchNotes(index, query, most = 30) {
   const look = wordsIn(query);

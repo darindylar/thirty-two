@@ -30,10 +30,11 @@ function week(state) {
     h('span', { class: 'unseen' }, `${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'][i]}${d.active ? ', revised' : ''}`))));
 }
 
-function examLine({ examDate }) {
-  const days = L.daysUntil(examDate, Date.now());
-  if (days === null || days < 0) return link('#/settings', 'Add your exam date');
-  return days === 0 ? 'Your exam is today. Good luck!' : `${plural(days, 'day')} until your exam`;
+// Counts down to the next exam.
+function examLine(settings) {
+  const [next] = L.examsAhead(settings, Date.now());
+  if (!next) return link('#/settings', 'Add your exam date');
+  return next.days === 0 ? `${next.name || 'Your exam'} is today. Good luck!` : `${plural(next.days, 'day')} until ${next.name || 'your exam'}`;
 }
 
 // The first few things to do, ticked off as they happen. It goes once they're all done or it's put away.
